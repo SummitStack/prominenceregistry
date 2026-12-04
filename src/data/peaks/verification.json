@@ -1011,5 +1011,20 @@
       ],
       "notes": "Elevation: published page value 14,318 ft (LiDAR); USGS/topographic maps commonly list 14,309 ft; prior registry value 14,321 ft. Prominence: published page value 4,249 ft (LiDAR); map-based sources commonly list 4,242 ft; prior registry value 4,277 ft. Summit coordinates N 38.07168 W 107.46211; Nellie Creek Trailhead N 38.11361 W 107.44528. Standard South Ridge stats: 7.5 miles round-trip and 3,000 ft gain from 4WD trailhead; 2WD start adds approximately 8 miles and 2,500 ft gain. Confirm current GMUG forest orders, road conditions, stream crossings, group limits, and fire restrictions before travel."
     }
+  },
+  {
+    "slug": "south-yolla-bolly-mountain",
+    "dataSource": "Mendocino National Forest, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-04",
+      "checkedAgainst": [
+        "Mendocino National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 8,093 ft (LiDAR, ListsOfJohn); USGS/GNIS and the Forest Service list 8,092 ft; prior registry value 8,091.9 ft. Prominence: published value 4,812 ft (LiDAR; key saddle 3,281 ft); map-based value 4,853 ft; prior registry value 4,872.8 ft had no matching source. Summit (Mount Linn) N 40.03640 W 122.85434; GNIS names a lower 7,312-ft eastern point South Yolla Bolly. Ides Cove Backpacker Trailhead N 40.03809 W 122.82912 (approximately 6,900 ft). East Ridge stats: about 3 miles round-trip (straight-line round trip alone is 2.68 mi) and about 1,200 ft net gain; SummitPost's 2.6 mi / 1,400 ft assumes a 6,700-ft trailhead. Not the Tehama County high point. Hero image: \"Mount Linn (South Yolla Bolly)\" by AnonymousEditor95, Wikimedia Commons, CC BY-SA 4.0, credited in the page footnote. Confirm road conditions on M2/M22, fire restrictions, and post-2020 fire hazards before travel."
+    }
   }
 ]

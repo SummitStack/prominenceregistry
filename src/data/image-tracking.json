@@ -438,6 +438,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Miller_Canyon.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "south-yolla-bolly-mountain",
+      "name": "South Yolla Bolly Mountain",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mount_Linn_(South_Yolla_Bolly).jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

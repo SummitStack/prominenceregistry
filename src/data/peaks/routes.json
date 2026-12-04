@@ -4762,5 +4762,76 @@
         "href": "https://www.fs.usda.gov/r02/gmug"
       }
     ]
+  },
+  {
+    "slug": "south-yolla-bolly-mountain",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "2–3 hours",
+    "distance": 3,
+    "distanceMin": 3,
+    "distanceMax": 3,
+    "distanceDisplay": "About 3 miles round-trip",
+    "gain": 1200,
+    "gainMin": 1200,
+    "gainMax": 1200,
+    "gainDisplay": "About 1,200 ft",
+    "season": "June-October",
+    "bestRoute": "East Ridge from Ides Cove",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No wilderness permit or fee; sign in at the trailhead. California Campfire Permit required for campfires or stoves outside developed recreation areas.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/south-yolla-bolly-mountain.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "trekking_poles",
+      "water_capacity",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "compass",
+        "shell-jacket",
+        "insulating-layer",
+        "sunscreen",
+        "hat"
+      ],
+      "secondary": [
+        "emergency-comm",
+        "gloves",
+        "sunglasses"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": false,
+    "safetyNote": "",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Ides Cove Backpacker Trailhead",
+        "description": "Trailhead location, campsites, and facilities from the Mendocino National Forest.",
+        "href": "https://www.fs.usda.gov/r05/mendocino/recreation/ides-cove-backpacker-trailhead"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Yolla Bolly-Middle Eel Wilderness",
+        "description": "Wilderness regulations, campfire permits, group limits, and current alerts.",
+        "href": "https://www.fs.usda.gov/r05/mendocino/recreation/yolla-bolly-middle-eel-wilderness"
+      }
+    ]
   }
 ]
