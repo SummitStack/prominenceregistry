@@ -783,14 +783,14 @@
     "slug": "south-yolla-bolly-mountain",
     "name": "South Yolla Bolly Mountain",
     "state": "CA",
-    "elevation": 8091.9,
-    "prominence": 4872.8,
-    "latitude": 40.0365,
-    "longitude": -122.8542,
-    "isolation": 61.5,
+    "elevation": 8093,
+    "prominence": 4812,
+    "latitude": 40.0364,
+    "longitude": -122.85434,
+    "isolation": 61.65,
     "mountainRange": "Northwest U.S. Coast Ranges",
-    "easiestYdsClass": "1",
-    "published": false
+    "easiestYdsClass": "2",
+    "published": true
   },
   {
     "slug": "mount-tobin",

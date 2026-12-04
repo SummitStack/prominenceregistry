@@ -1240,5 +1240,23 @@
       "webp": "/images/peaks/optimized/uncompahgre-peak-card-300.webp",
       "jpg": "/images/peaks/optimized/uncompahgre-peak-card-300.jpg"
     }
+  },
+  "south-yolla-bolly-mountain": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/south-yolla-bolly-mountain-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/south-yolla-bolly-mountain-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/south-yolla-bolly-mountain-hero-768.webp",
+      "jpg": "/images/peaks/optimized/south-yolla-bolly-mountain-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/south-yolla-bolly-mountain-card-400.webp",
+      "jpg": "/images/peaks/optimized/south-yolla-bolly-mountain-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/south-yolla-bolly-mountain-card-300.webp",
+      "jpg": "/images/peaks/optimized/south-yolla-bolly-mountain-card-300.jpg"
+    }
   }
 }
