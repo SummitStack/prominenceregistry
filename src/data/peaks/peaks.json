@@ -809,14 +809,14 @@
     "slug": "hole-in-the-mountain-peak",
     "name": "Hole in the Mountain Peak",
     "state": "NV",
-    "elevation": 11311,
-    "prominence": 4849,
-    "latitude": 40.9508,
-    "longitude": -115.1224,
-    "isolation": 26.6,
+    "elevation": 11308,
+    "prominence": 4844,
+    "latitude": 40.95072,
+    "longitude": -115.12215,
+    "isolation": 26.8,
     "mountainRange": "East Humboldt Range",
-    "easiestYdsClass": "2",
-    "published": false
+    "easiestYdsClass": "2+",
+    "published": true
   },
   {
     "slug": "culebra-peak",

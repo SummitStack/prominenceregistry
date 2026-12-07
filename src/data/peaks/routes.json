@@ -4833,5 +4833,88 @@
         "href": "https://www.fs.usda.gov/r05/mendocino/recreation/yolla-bolly-middle-eel-wilderness"
       }
     ]
+  },
+  {
+    "slug": "hole-in-the-mountain-peak",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "5–8 hours",
+    "distance": 7,
+    "distanceMin": 7,
+    "distanceMax": 7,
+    "distanceDisplay": "7 miles round-trip",
+    "gain": 4700,
+    "gainMin": 4500,
+    "gainMax": 4800,
+    "gainDisplay": "4,700 ft",
+    "season": "July-September",
+    "bestRoute": "Lizzies Basin from Weeks Access",
+    "ydsClass": "2+",
+    "permitRequired": false,
+    "permitSeason": "No wilderness permit or fee.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/hole-in-the-mountain-peak.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "avalanche",
+      "lightning-exposure",
+      "wind-extreme-weather",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav",
+      "rock-scrambling-loose",
+      "snow-travel"
+    ],
+    "gear": [
+      "trekking_poles",
+      "helmet",
+      "ice_axe",
+      "crampons",
+      "insulating_layer",
+      "waterproof_shell",
+      "water_capacity"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "helmet",
+        "ice-axe",
+        "crampons",
+        "water-capacity",
+        "shell-jacket",
+        "insulating-layer",
+        "compass"
+      ],
+      "secondary": [
+        "gloves",
+        "sunscreen",
+        "hat",
+        "emergency-comm",
+        "gaiters"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "The path into Lizzies Basin fades and lower cairns lead off-route, so confirm the line to the base of the north-side chute before leaving the road end. The chute holds snow into July and in some years into August; while it does, carry an ice axe and crampons or wait for it to melt out.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Mountain City-Ruby Mountains-Jarbidge Ranger District",
+        "description": "East Humboldt Wilderness access, Angel Creek Campground, and district contacts from Humboldt-Toiyabe National Forest.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/mountain-city-ruby-mountains-jarbidge-ranger-district"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Humboldt-Toiyabe Fire Restrictions",
+        "description": "Current campfire and stove restrictions for the forest.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+      }
+    ]
   }
 ]
