@@ -445,6 +445,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mount_Linn_(South_Yolla_Bolly).jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "hole-in-the-mountain-peak",
+      "name": "Hole in the Mountain Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:2014-06-11_15_27_42_View_west_towards_Hole_in_the_Mountain_Peak_from_Nevada_State_Route_232_(Clover_Valley_Road)_6.1_miles_north_of_the_southern_terminus_in_Clover_Valley,_Nevada-cropped.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }
