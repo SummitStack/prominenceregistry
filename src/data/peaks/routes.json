@@ -4916,5 +4916,83 @@
         "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
       }
     ]
+  },
+  {
+    "slug": "hyndman-peak",
+    "difficulty": 4,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "7–10 hours",
+    "distance": 13,
+    "distanceMin": 12,
+    "distanceMax": 13,
+    "distanceDisplay": "13 miles round-trip",
+    "gain": 5000,
+    "gainMin": 5000,
+    "gainMax": 5000,
+    "gainDisplay": "5,000 ft",
+    "season": "July-October",
+    "bestRoute": "East Ridge via Hyndman Basin",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/hyndman-peak.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "exposure",
+      "lightning-exposure",
+      "wind-extreme-weather",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav",
+      "rock-scrambling-loose",
+      "snow-travel",
+      "alpine-start"
+    ],
+    "gear": [
+      "trekking_poles",
+      "water_capacity",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "water-capacity",
+        "shell-jacket",
+        "insulating-layer",
+        "compass"
+      ],
+      "secondary": [
+        "gloves",
+        "sunscreen",
+        "hat",
+        "emergency-comm",
+        "microspikes"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "The trail ends at the pond and the path through Hyndman Basin is faint, so confirm the line to the Hyndman–Old Hyndman saddle before leaving the trail. North of the saddle the ground drops steeply into Wildhorse Canyon; on the east ridge, stay near the crest on its south-side talus.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Ketchum Ranger District",
+        "description": "Pioneer Mountains access, nearby trailheads and campgrounds, and current alerts from Sawtooth National Forest.",
+        "href": "https://www.fs.usda.gov/r04/sawtooth/recreation/ketchum-ranger-district-1"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Federal Gulch Campground",
+        "description": "Free first-come sites on the East Fork of the Wood River, facilities, and stay limit.",
+        "href": "https://www.fs.usda.gov/r04/sawtooth/recreation/federal-gulch-campground-and-trailhead"
+      }
+    ]
   }
 ]
