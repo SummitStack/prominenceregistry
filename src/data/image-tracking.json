@@ -454,6 +454,13 @@
       "needs_image": "no"
     },
     {
+      "slug": "hyndman-peak",
+      "name": "Hyndman Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Hyndman_Peak,_aerial.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "mount-pinos",
       "name": "Mount Pinos",
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Summit_of_Mount_Pinos.jpg",

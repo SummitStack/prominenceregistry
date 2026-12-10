@@ -835,14 +835,14 @@
     "slug": "hyndman-peak",
     "name": "Hyndman Peak",
     "state": "ID",
-    "elevation": 12008,
-    "prominence": 4810,
-    "latitude": 43.7495,
-    "longitude": -114.1311,
+    "elevation": 12014,
+    "prominence": 4848,
+    "latitude": 43.74938,
+    "longitude": -114.13118,
     "isolation": 30.2,
     "mountainRange": "Pioneer Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "round-mountain-washington",

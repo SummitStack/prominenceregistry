@@ -1043,6 +1043,21 @@
     }
   },
   {
+    "slug": "hyndman-peak",
+    "dataSource": "Sawtooth National Forest, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-10",
+      "checkedAgainst": [
+        "Sawtooth National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 12,014 ft (LiDAR, ListsOfJohn); NGS (NAVD88) and the Forest Service list 12,012 ft; USGS maps 12,009 ft; prior registry value 12,008 ft. Prominence: published value 4,848 ft (LiDAR; key saddle 7,166 ft); map-based 4,829 ft; prior registry value 4,810 ft. Isolation 30.22 mi; line parent Borah Peak. Ranks (ListsOfJohn): Idaho elevation 9, Idaho prominence 4. Highest point of Sawtooth National Forest (Ketchum Ranger District page; ListsOfJohn) and Blaine County (ListsOfJohn). Not in designated wilderness or the Sawtooth NRA. Old Hyndman Peak 11,780 ft LiDAR, 0.93 mi at bearing 130°. Hyndman–Old Hyndman saddle 10,809 ft LiDAR (Old Hyndman key saddle, ListsOfJohn). Trailhead 7,045 ft (Blaine County Recreation District, Trail 166). Route stats: 13 mi round-trip (trip reports 12.9 to 13.0 mi), 5,000 ft (computed net 4,969). First ascent credited to Griswold and Perkins in 1889, possibly as late as 1895 (Lopez). Federal Gulch Campground: 3 non-fee sites, vault toilet, no potable water, 16-day limit (USFS). Dispersed stay limits on the Ketchum Ranger District conflict between sources (10 vs 16 days); page defers to the district. No agency source found for a trailhead fee either way. Hero image: BLMIdaho, Wikimedia Commons, CC BY 2.5, credited in the page footnote. Confirm road conditions on Forest Road 203 and snow in Hyndman Basin before travel."
+    }
+  },
+  {
     "slug": "mount-pinos",
     "dataSource": "Los Padres National Forest, USGS, ListsOfJohn, route documentation",
     "verification": {
