@@ -1,5 +1,5 @@
 import peaksData from '../src/data/peaks';
-import { peakListDefinitions } from '../src/data/peakLists';
+import { curatedPeakLists, peakListDefinitions } from '../src/data/peakLists';
 import {
   ABOUT_META_DESCRIPTION,
   ABOUT_META_TITLE,
@@ -67,7 +67,12 @@ for (const list of peakListDefinitions) {
   checkTitle(`lists/${list.slug}`, `${list.title} | Prominence Registry`);
 }
 
-const pageCount = publishedPeaks.length + 4 + peakListDefinitions.length;
+for (const list of curatedPeakLists) {
+  checkDescription(`lists/${list.slug}`, list.description);
+  checkTitle(`lists/${list.slug}`, `${list.title} | Prominence Registry`);
+}
+
+const pageCount = publishedPeaks.length + 4 + peakListDefinitions.length + curatedPeakLists.length;
 
 if (errors.length > 0) {
   console.error('\n❌ SEO meta validation failed:\n');

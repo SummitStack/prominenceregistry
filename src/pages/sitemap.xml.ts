@@ -1,5 +1,5 @@
 import peaksData from '../data/peaks';
-import { peakListDefinitions } from '../data/peakLists';
+import { getAllPeakListCards } from '../data/peakLists';
 import { SITE_URL } from '../lib/constants';
 
 function escapeXml(value: string): string {
@@ -64,7 +64,7 @@ export async function GET() {
       changefreq: 'weekly',
       priority: '0.8',
     }),
-    ...peakListDefinitions.map((list) =>
+    ...getAllPeakListCards().map((list) =>
       urlEntry({
         loc: `${SITE_URL}/lists/${list.slug}/`,
         changefreq: 'weekly',

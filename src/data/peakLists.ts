@@ -1,4 +1,10 @@
 import peaks, { type Peak } from './peaks';
+import {
+  NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION,
+  NEW_ENGLAND_FIFTY_FINEST_SLUG,
+  NEW_ENGLAND_FIFTY_FINEST_TITLE,
+  newEnglandFiftyFinest,
+} from './lists/newEnglandFiftyFinest';
 
 export type PeakListDefinition = {
   slug: string;
@@ -71,6 +77,40 @@ export const peakListDefinitions: PeakListDefinition[] = [
     getPeaks: getCalifornia3000Prominence,
   },
 ];
+
+/**
+ * Curated regional lists. These have their own page and data file because
+ * most of their peaks sit below the registry's 5,000 ft floor.
+ */
+export type CuratedPeakList = {
+  slug: string;
+  title: string;
+  description: string;
+  peakCount: number;
+};
+
+export const curatedPeakLists: CuratedPeakList[] = [
+  {
+    slug: NEW_ENGLAND_FIFTY_FINEST_SLUG,
+    title: NEW_ENGLAND_FIFTY_FINEST_TITLE,
+    description: NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION,
+    peakCount: newEnglandFiftyFinest.length,
+  },
+];
+
+export type PeakListCard = CuratedPeakList;
+
+export function getAllPeakListCards(): PeakListCard[] {
+  return [
+    ...peakListDefinitions.map((definition) => ({
+      slug: definition.slug,
+      title: definition.title,
+      description: definition.description,
+      peakCount: definition.getPeaks().length,
+    })),
+    ...curatedPeakLists,
+  ];
+}
 
 export function getPeakListDefinition(slug: string): PeakListDefinition | undefined {
   return peakListDefinitions.find((definition) => definition.slug === slug);
