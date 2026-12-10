@@ -874,14 +874,14 @@
     "slug": "mount-pinos",
     "name": "Mount Pinos",
     "state": "CA",
-    "elevation": 8847,
-    "prominence": 4800,
-    "latitude": 34.8128,
-    "longitude": -119.1454,
-    "isolation": 82.9,
+    "elevation": 8839,
+    "prominence": 4806,
+    "latitude": 34.81283,
+    "longitude": -119.14542,
+    "isolation": 83.1,
     "mountainRange": "San Emigdio Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true
   },
   {
     "slug": "mount-spickard",

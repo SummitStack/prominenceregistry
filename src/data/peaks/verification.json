@@ -1056,5 +1056,20 @@
       ],
       "notes": "Elevation: published value 12,014 ft (LiDAR, ListsOfJohn); NGS (NAVD88) and the Forest Service list 12,012 ft; USGS maps 12,009 ft; prior registry value 12,008 ft. Prominence: published value 4,848 ft (LiDAR; key saddle 7,166 ft); map-based 4,829 ft; prior registry value 4,810 ft. Isolation 30.22 mi; line parent Borah Peak. Ranks (ListsOfJohn): Idaho elevation 9, Idaho prominence 4. Highest point of Sawtooth National Forest (Ketchum Ranger District page; ListsOfJohn) and Blaine County (ListsOfJohn). Not in designated wilderness or the Sawtooth NRA. Old Hyndman Peak 11,780 ft LiDAR, 0.93 mi at bearing 130°. Hyndman–Old Hyndman saddle 10,809 ft LiDAR (Old Hyndman key saddle, ListsOfJohn). Trailhead 7,045 ft (Blaine County Recreation District, Trail 166). Route stats: 13 mi round-trip (trip reports 12.9 to 13.0 mi), 5,000 ft (computed net 4,969). First ascent credited to Griswold and Perkins in 1889, possibly as late as 1895 (Lopez). Federal Gulch Campground: 3 non-fee sites, vault toilet, no potable water, 16-day limit (USFS). Dispersed stay limits on the Ketchum Ranger District conflict between sources (10 vs 16 days); page defers to the district. No agency source found for a trailhead fee either way. Hero image: BLMIdaho, Wikimedia Commons, CC BY 2.5, credited in the page footnote. Confirm road conditions on Forest Road 203 and snow in Hyndman Basin before travel."
     }
+  },
+  {
+    "slug": "mount-pinos",
+    "dataSource": "Los Padres National Forest, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-10",
+      "checkedAgainst": [
+        "Los Padres National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 8,839 ft (LiDAR, ListsOfJohn); USGS map 8,831 ft; NGS 8,847 ft; prior registry value 8,847 ft. Prominence: published value 4,806 ft (LiDAR; key saddle 4,033 ft); map-based 4,800 ft; prior registry value 4,800 ft. Isolation 83.07 mi (prior registry value 82.9; line parent Peak 9220). California prominence rank 11 (ListsOfJohn). Los Padres NF highpoint per ListsOfJohn. Route: FS 9N24 from Chula Vista (about 8,350 ft; USFS lists 8,360 and 8,340), 3 to 4 mi round-trip, 500 to 600 ft gain (route sources vary). Adventure Pass: not required for summer parking at Chula Vista; required when snow is present (USFS 21W03); Winter Sports page also requires a pass along Cuddy Valley Road in winter. Stay limits: forest order 05-07-00-26-02 (14 consecutive days in developed campgrounds, 7 elsewhere). Chumash Wilderness: 38,150 acres, 1992. mountainRange field left as 'San Emigdio Mountains'; Wikipedia places Mount Pinos in the Transverse Ranges, separate from the San Emigdio Mountains, so the range field needs review. Hero image: Vahe Martirosyan, Wikimedia Commons, CC BY-SA 2.0, credited in the page footnote. Confirm road status and chain requirements before winter travel."
+    }
   }
 ]
