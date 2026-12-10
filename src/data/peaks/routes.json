@@ -4916,5 +4916,80 @@
         "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
       }
     ]
+  },
+  {
+    "slug": "mount-pinos",
+    "difficulty": 1,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "1.5–2 hours",
+    "distance": 3.5,
+    "distanceMin": 3,
+    "distanceMax": 4,
+    "distanceDisplay": "3–4 miles round-trip",
+    "gain": 550,
+    "gainMin": 500,
+    "gainMax": 600,
+    "gainDisplay": "500–600 ft",
+    "season": "May-November",
+    "bestRoute": "Summit Road from Chula Vista",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit. Adventure Pass or Interagency pass required to park when snow is present.",
+    "permitFee": "Free; $5/day parking in snow",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/mount-pinos.jpg",
+    "hazards": [
+      "hypothermia",
+      "bears",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "snow-travel"
+    ],
+    "gear": [
+      "insulating_layer",
+      "waterproof_shell",
+      "water_capacity",
+      "trekking_poles"
+    ],
+    "requiredGear": {
+      "priority": [
+        "insulating-layer",
+        "shell-jacket",
+        "water-capacity"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "sunglasses",
+        "microspikes"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Mt. Pinos Highway may close without notice in snow and when the parking lots fill, and chains may be required at any time in winter, with 4WD and AWD vehicles required to carry them. From November through April, carry chains and check road status before driving up.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "East Tumamait Trailhead (21W03)",
+        "description": "Chula Vista parking, the summit road, the condor observation site and Adventure Pass rules from Los Padres National Forest.",
+        "href": "https://www.fs.usda.gov/r05/lospadres/recreation/east-tumamait-trailhead-21w03"
+      },
+      {
+        "section": "route-details",
+        "label": "Los Padres Winter Sports",
+        "description": "Mt. Pinos winter road conditions, chain requirements and Chula Vista winter parking.",
+        "href": "https://www.fs.usda.gov/r05/lospadres/recreation/opportunities/winter-sports"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Mt. Pinos Campground",
+        "description": "Reservations for the 19-site campground at 7,800 feet, open May through November.",
+        "href": "https://www.recreation.gov/camping/campgrounds/273875"
+      }
+    ]
   }
 ]

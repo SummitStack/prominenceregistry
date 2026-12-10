@@ -1041,5 +1041,20 @@
       ],
       "notes": "Elevation: published value 11,308 ft (LiDAR, ListsOfJohn); USGS and the Forest Service list 11,306 ft; prior registry value 11,311 ft (NAVD88 via Peakbagger). Prominence: published value 4,844 ft (LiDAR; key saddle 6,464 ft); map-based 4,846 ft; prior registry value 4,849 ft. Isolation 26.8 mi. Arch: GNIS 'Hole in the Mountain', class Arch, 11,010 ft, about 0.26 mi SSW of the summit; 'Lizzie's Window' is local usage, not a GNIS variant. Hole-in-the-Mountain RNA (USFS): 1999, 1,676 acres, 9,800 to 11,306 ft. Wilderness: P.L. 101-195 (1989), 36,900 acres. Stay limit: forest order 04-17-24-04 (14 days in 30). Weeks access road: first 2.8 mi private; access allowed per 2020-2021 reports, no agency easement record found; upper road reported nearly impassable 2019-2021. Route stats from the forest boundary (about 6,850 ft): 7 mi round-trip, about 4,700 ft including the Lizzies Basin dip (computed 4,760; SummitPost 4,500; 2020 report 4,800). All route and hazard sources are east-side (Weeks/Lizzies Basin) reports; the 1963 Angel Lake report is used only to name that approach. Hero image: Famartin, Wikimedia Commons, CC BY-SA 3.0, credited in the page footnote. Confirm road condition, private-land access, and snow in the chute before travel."
     }
+  },
+  {
+    "slug": "mount-pinos",
+    "dataSource": "Los Padres National Forest, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-10",
+      "checkedAgainst": [
+        "Los Padres National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 8,839 ft (LiDAR, ListsOfJohn); USGS map 8,831 ft; NGS 8,847 ft; prior registry value 8,847 ft. Prominence: published value 4,806 ft (LiDAR; key saddle 4,033 ft); map-based 4,800 ft; prior registry value 4,800 ft. Isolation 83.07 mi (prior registry value 82.9; line parent Peak 9220). California prominence rank 11 (ListsOfJohn). Los Padres NF highpoint per ListsOfJohn. Route: FS 9N24 from Chula Vista (about 8,350 ft; USFS lists 8,360 and 8,340), 3 to 4 mi round-trip, 500 to 600 ft gain (route sources vary). Adventure Pass: not required for summer parking at Chula Vista; required when snow is present (USFS 21W03); Winter Sports page also requires a pass along Cuddy Valley Road in winter. Stay limits: forest order 05-07-00-26-02 (14 consecutive days in developed campgrounds, 7 elsewhere). Chumash Wilderness: 38,150 acres, 1992. mountainRange field left as 'San Emigdio Mountains'; Wikipedia places Mount Pinos in the Transverse Ranges, separate from the San Emigdio Mountains, so the range field needs review. Hero image: Vahe Martirosyan, Wikimedia Commons, CC BY-SA 2.0, credited in the page footnote. Confirm road status and chain requirements before winter travel."
+    }
   }
 ]
