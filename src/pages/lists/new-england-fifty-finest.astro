@@ -1,0 +1,445 @@
+---
+import FathomAnalytics from '../../components/FathomAnalytics.astro';
+import OrganizationSchema from '../../components/OrganizationSchema.astro';
+import SeoMeta from '../../components/SeoMeta.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import { SITE_URL } from '../../lib/constants';
+import peaksData from '../../data/peaks';
+import {
+  NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION,
+  NEW_ENGLAND_FIFTY_FINEST_SLUG,
+  NEW_ENGLAND_FIFTY_FINEST_TITLE,
+  newEnglandFiftyFinest,
+} from '../../data/lists/newEnglandFiftyFinest';
+
+const canonical = `${SITE_URL}/lists/${NEW_ENGLAND_FIFTY_FINEST_SLUG}/`;
+const title = `${NEW_ENGLAND_FIFTY_FINEST_TITLE} | Prominence Registry`;
+const description = NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION;
+
+const publishedSlugs = new Set(
+  peaksData.filter((peak) => peak.published === true).map((peak) => peak.slug)
+);
+
+const rows = newEnglandFiftyFinest.map((peak) => ({
+  ...peak,
+  href:
+    peak.registrySlug && publishedSlugs.has(peak.registrySlug) ? `/${peak.registrySlug}/` : null,
+}));
+
+const notedRows = rows.filter((peak) => peak.note);
+const stateOrder = ['ME', 'VT', 'NH', 'MA'];
+const stateCounts = stateOrder
+  .map((state) => [state, rows.filter((peak) => peak.state === state).length] as const)
+  .filter(([, count]) => count > 0);
+const fourThousandFooters = rows.filter((peak) => peak.elevation >= 4000).length;
+const linkedCount = rows.filter((peak) => peak.href).length;
+
+const itemListStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: NEW_ENGLAND_FIFTY_FINEST_TITLE,
+  description,
+  url: canonical,
+  numberOfItems: rows.length,
+  itemListOrder: 'https://schema.org/ItemListOrderDescending',
+  itemListElement: rows.map((peak) => ({
+    '@type': 'ListItem',
+    position: peak.rank,
+    name: peak.name,
+    ...(peak.href ? { url: `${SITE_URL}${peak.href}` } : {}),
+  })),
+};
+
+function getRankLabel(rank: number): string {
+  return String(rank).padStart(2, '0');
+}
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <FathomAnalytics />
+  <SeoMeta title={title} description={description} canonical={canonical} />
+  <OrganizationSchema />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData)} />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #0f1419; color: #f0f1f3; font-family: system-ui; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 64px 0 48px; }
+    .breadcrumb { margin-bottom: 32px; font-size: 14px; color: #8b92a1; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64b5f6;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 52px;
+      line-height: 1.05;
+      margin-bottom: 20px;
+      color: #e0e2e8;
+    }
+    .subtitle {
+      max-width: 760px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #c0c7d1;
+      margin-bottom: 24px;
+    }
+    .summary { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; }
+    .summary-card {
+      background: #1a1f27;
+      border: 1px solid #2a3139;
+      border-radius: 10px;
+      padding: 16px 20px;
+      min-width: 160px;
+    }
+    .summary-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #8b92a1;
+      margin-bottom: 6px;
+    }
+    .summary-value {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      color: #64b5f6;
+      font-size: 18px;
+    }
+    a { color: #64b5f6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .table-wrapper {
+      background: #1a1f27;
+      border: 1px solid #2a3139;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 80px;
+    }
+    .table-header { padding: 24px; border-bottom: 1px solid #2a3139; }
+    .table-header h2 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 30px;
+      color: #e0e2e8;
+      margin-bottom: 8px;
+    }
+    .table-desc { color: #8b92a1; font-size: 14px; }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 24px;
+      border-bottom: 1px solid #2a3139;
+      background: rgba(15, 20, 25, 0.35);
+    }
+    .filter-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+    }
+    .filter-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 120px;
+      flex: 1 1 140px;
+    }
+    .filter-field-search { flex: 2 1 180px; min-width: 160px; }
+    .filter-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #8b92a1;
+    }
+    .filter-input,
+    .filter-select {
+      background: #0f1419;
+      border: 1px solid #2a3139;
+      border-radius: 6px;
+      color: #f0f1f3;
+      font-size: 13px;
+      padding: 8px 10px;
+      width: 100%;
+    }
+    .filter-input:focus,
+    .filter-select:focus {
+      border-color: #64b5f6;
+      outline: none;
+    }
+    .filter-count {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      color: #8b92a1;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .table-overflow { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 920px; }
+    th {
+      padding: 16px;
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #8b92a1;
+      border-bottom: 1px solid #2a3139;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+    }
+    th:hover, th.active { color: #64b5f6; }
+    .sort-indicator { margin-left: 4px; color: #64b5f6; font-size: 10px; }
+    td { padding: 16px; border-bottom: 1px solid #2a3139; font-size: 14px; }
+    tr[data-slug]:hover { background: rgba(100, 181, 246, 0.05); }
+    tr.empty-state td {
+      text-align: center;
+      color: #8b92a1;
+      font-style: italic;
+      padding: 32px 16px;
+    }
+    .range-cell { color: #8b92a1; font-size: 13px; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; }
+    .intro { max-width: 760px; margin-top: 8px; }
+    .intro p { font-size: 16px; line-height: 1.7; color: #c0c7d1; }
+    .intro p + p { margin-top: 16px; }
+    .note-marker { color: #64b5f6; margin-left: 2px; font-size: 12px; }
+    .notes {
+      max-width: 760px;
+      padding: 0 0 80px;
+    }
+    .notes h2 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 26px;
+      color: #e0e2e8;
+      margin-bottom: 16px;
+    }
+    .notes p { font-size: 15px; line-height: 1.7; color: #c0c7d1; }
+    .notes p + p { margin-top: 14px; }
+    .table-wrapper { margin-bottom: 48px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="breadcrumb"><a href="/">Prominence Registry</a> / <a href="/lists/">Lists</a> / {NEW_ENGLAND_FIFTY_FINEST_TITLE}</div>
+      <div class="eyebrow">Regional Peak List</div>
+      <h1>{NEW_ENGLAND_FIFTY_FINEST_TITLE}</h1>
+      <p class="subtitle">{description}</p>
+
+      <div class="intro">
+        <p>
+          The New England Fifty Finest are the 50 summits in Maine, New Hampshire, Vermont, Massachusetts, Connecticut and Rhode Island with the greatest topographic prominence. Roy Schweiker and Andy Martin compiled the list, starting from Edward Earl's computer-generated prominence list and refining each key col by hand from paper topographic maps.
+        </p>
+        <p>
+          Ranking by prominence instead of height produces a very different list from the New England 4,000-footers. Only {fourThousandFooters} of the 50 summits reach 4,000 feet, and five stand below 3,000 feet, the lowest being Belknap Mountain at 2,382 feet. Many higher White Mountain summits miss the cut because they sit on long ridges joined by high cols.
+        </p>
+        <p>
+          Maine holds 20 of the peaks, Vermont 15, New Hampshire 14 and Massachusetts one, Mount Greylock. Connecticut and Rhode Island have none. Mount Washington leads with about 6,150 feet of prominence, and the cutoff falls near 1,820 feet at Moxie Mountain.
+        </p>
+      </div>
+
+      <div class="summary" aria-label="List summary">
+        <div class="summary-card">
+          <div class="summary-label">Peaks</div>
+          <div class="summary-value">{rows.length}</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Top Peak</div>
+          <div class="summary-value">{rows[0]?.name ?? '—'}</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">By State</div>
+          <div class="summary-value">{stateCounts.map(([state, count]) => `${state} ${count}`).join(' · ')}</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">4,000-Footers</div>
+          <div class="summary-value">{fourThousandFooters} of {rows.length}</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="table-wrapper" aria-labelledby="list-table-heading">
+      <div class="table-header">
+        <h2 id="list-table-heading">Ranked Peaks</h2>
+        <p class="table-desc">Published guide pages are linked. Other summits are shown as plain text.</p>
+      </div>
+      <div class="filter-bar">
+        <div class="filter-controls">
+          <label class="filter-field filter-field-search">
+            <span class="filter-label">Search</span>
+            <input
+              type="search"
+              id="peakFilterSearch"
+              class="filter-input"
+              placeholder="Peak name…"
+              autocomplete="off"
+            />
+          </label>
+          <label class="filter-field">
+            <span class="filter-label">State</span>
+            <select id="peakFilterState" class="filter-select">
+              <option value="all">All states</option>
+              {stateCounts.map(([state]) => (
+                <option value={state}>{state}</option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <p class="filter-count" id="peakFilterCount" aria-live="polite">
+          Showing {rows.length} of {rows.length} peaks
+        </p>
+      </div>
+      <div class="table-overflow">
+        <table id="peakListTable">
+          <thead>
+            <tr>
+              <th data-sort="rank" class="active">List Rank <span class="sort-indicator">↑</span></th>
+              <th data-sort="name">Peak <span class="sort-indicator"></span></th>
+              <th data-sort="state">State <span class="sort-indicator"></span></th>
+              <th data-sort="elevation">Elevation <span class="sort-indicator"></span></th>
+              <th data-sort="prominence">Prominence <span class="sort-indicator"></span></th>
+            </tr>
+          </thead>
+          <tbody id="peakListTableBody">
+            {rows.map((peak) => (
+              <tr data-rank={peak.rank}>
+                <td class="mono">{getRankLabel(peak.rank)}</td>
+                <td>
+                  {peak.href ? <a href={peak.href}>{peak.name}</a> : peak.name}
+                  {peak.note && <span class="note-marker" title={peak.note}>*</span>}
+                </td>
+                <td>{peak.state}</td>
+                <td>{peak.elevation.toLocaleString('en-US')} ft</td>
+                <td>{peak.prominence.toLocaleString('en-US')} ft</td>
+              </tr>
+            ))}
+            <tr id="peakListEmptyState" class="empty-state" hidden>
+              <td colspan="5">No peaks match the current filters.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="notes" aria-labelledby="list-notes-heading">
+      <h2 id="list-notes-heading">About the Figures</h2>
+      {notedRows.map((peak) => (
+        <p><span class="note-marker">*</span> {peak.name}: {peak.note}</p>
+      ))}
+      <p>
+        Most key col elevations on this list come from map contours, so prominence is less precise than summit elevation. Values are rounded to the nearest 10 feet or 5 meters and fall between optimistic and clean prominence. More precise figures would swap some neighboring entries, mostly in the lower half of the list, but the 50 summits are the same across the published versions of the list.
+      </p>
+      <p>
+        Order and figures follow Schweiker and Martin's published list, cross-checked against Peakery and other published versions. Elevations from newer lidar surveys can differ by a few feet. {linkedCount === 1 ? 'One summit has' : `${linkedCount} summits have`} a full Prominence Registry guide so far.
+      </p>
+    </section>
+  </main>
+  <SiteFooter />
+  <script define:vars={{ peaks: rows.map(({ rank, name, state, elevation, prominence }) => ({ rank, name, state, elevation, prominence })), totalPeaks: rows.length }}>
+    let sortColumn = 'rank';
+    let sortDir = 'asc';
+
+    const searchInput = document.getElementById('peakFilterSearch');
+    const stateSelect = document.getElementById('peakFilterState');
+    const countEl = document.getElementById('peakFilterCount');
+    const emptyRow = document.getElementById('peakListEmptyState');
+
+    function getSortValue(peak, column) {
+      switch (column) {
+        case 'rank':
+          return peak.rank;
+        case 'name':
+          return peak.name.toLowerCase();
+        case 'state':
+          return peak.state;
+        case 'elevation':
+          return peak.elevation;
+        case 'prominence':
+          return peak.prominence;
+        default:
+          return 0;
+      }
+    }
+
+    function comparePeaks(a, b) {
+      const aVal = getSortValue(a, sortColumn);
+      const bVal = getSortValue(b, sortColumn);
+      let result = typeof aVal === 'string' ? aVal.localeCompare(bVal) : aVal - bVal;
+      if (result === 0) result = a.rank - b.rank;
+      return sortDir === 'asc' ? result : -result;
+    }
+
+    function getFilteredPeaks() {
+      const search = searchInput.value.trim().toLowerCase();
+      const state = stateSelect.value;
+
+      return peaks.filter((peak) => {
+        if (search && !peak.name.toLowerCase().includes(search)) return false;
+        if (state !== 'all' && peak.state !== state) return false;
+        return true;
+      });
+    }
+
+    function updateSortIndicators() {
+      document.querySelectorAll('#peakListTable th[data-sort]').forEach((th) => {
+        const isActive = th.dataset.sort === sortColumn;
+        th.classList.toggle('active', isActive);
+        th.querySelector('.sort-indicator').textContent = isActive ? (sortDir === 'asc' ? '↑' : '↓') : '';
+      });
+    }
+
+    function applyFiltersAndSort() {
+      const sorted = [...getFilteredPeaks()].sort(comparePeaks);
+      const tbody = document.getElementById('peakListTableBody');
+      const rowByRank = new Map();
+
+      tbody.querySelectorAll('tr[data-rank]').forEach((row) => {
+        rowByRank.set(Number(row.dataset.rank), row);
+        row.hidden = true;
+      });
+
+      emptyRow.hidden = sorted.length !== 0;
+      sorted.forEach((peak) => {
+        const row = rowByRank.get(peak.rank);
+        if (row) {
+          row.hidden = false;
+          tbody.appendChild(row);
+        }
+      });
+      tbody.appendChild(emptyRow);
+
+      countEl.textContent = `Showing ${sorted.length} of ${totalPeaks} peaks`;
+      updateSortIndicators();
+    }
+
+    document.querySelectorAll('#peakListTable th[data-sort]').forEach((th) => {
+      th.addEventListener('click', () => {
+        const col = th.dataset.sort;
+        if (sortColumn === col) {
+          sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+        } else {
+          sortColumn = col;
+          sortDir = col === 'rank' || col === 'name' || col === 'state' ? 'asc' : 'desc';
+        }
+        applyFiltersAndSort();
+      });
+    });
+
+    [searchInput, stateSelect].forEach((control) => {
+      control.addEventListener('input', applyFiltersAndSort);
+      control.addEventListener('change', applyFiltersAndSort);
+    });
+  </script>
+</body>
+</html>
