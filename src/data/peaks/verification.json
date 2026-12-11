@@ -1071,5 +1071,20 @@
       ],
       "notes": "Elevation: published value 8,839 ft (LiDAR, ListsOfJohn); USGS map 8,831 ft; NGS 8,847 ft; prior registry value 8,847 ft. Prominence: published value 4,806 ft (LiDAR; key saddle 4,033 ft); map-based 4,800 ft; prior registry value 4,800 ft. Isolation 83.07 mi (prior registry value 82.9; line parent Peak 9220). California prominence rank 11 (ListsOfJohn). Los Padres NF highpoint per ListsOfJohn. Route: FS 9N24 from Chula Vista (about 8,350 ft; USFS lists 8,360 and 8,340), 3 to 4 mi round-trip, 500 to 600 ft gain (route sources vary). Adventure Pass: not required for summer parking at Chula Vista; required when snow is present (USFS 21W03); Winter Sports page also requires a pass along Cuddy Valley Road in winter. Stay limits: forest order 05-07-00-26-02 (14 consecutive days in developed campgrounds, 7 elsewhere). Chumash Wilderness: 38,150 acres, 1992. mountainRange field left as 'San Emigdio Mountains'; Wikipedia places Mount Pinos in the Transverse Ranges, separate from the San Emigdio Mountains, so the range field needs review. Hero image: Vahe Martirosyan, Wikimedia Commons, CC BY-SA 2.0, credited in the page footnote. Confirm road status and chain requirements before winter travel."
     }
+  },
+  {
+    "slug": "mount-spickard",
+    "dataSource": "North Cascades National Park, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-11",
+      "checkedAgainst": [
+        "North Cascades National Park",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 8,983 ft (LiDAR, ListsOfJohn); USGS maps 8,979 ft; NGS lists the station Glacier at 8,980 ft; prior registry value 8,980 ft. Prominence: published value 4,821 ft (LiDAR; key saddle 4,162 ft); map-based 4,799 ft (prior registry value); Wikipedia 4,779 ft. Isolation 18.78 mi; proximate parent Jack Mountain, line parent Mount Shuksan. Ranks (ListsOfJohn): Washington prominence 9, Washington elevation 22. Easiest class changed from 3 to 3+ (summit chimney and loose gullies per trip reports). Geology: Skagit Volcanics over gneiss (USGS Bulletin 1359, 1972). First ascent 1904 by Raeburn with a survey signal, second 1905 by the boundary survey under Thomas Riggs (Riggs, AAJ 1949). Named for Warren B. Spickard, killed on Mox Peak in 1961 (ANAM 1962); rename given as 1963 (Wikipedia) and 1964 (Skoog), so the page says the 1960s. Border: the Depot Creek approach enters the U.S. on foot with no port of entry (no CBP port between Sumas and Oroville); 19 CFR 123.1 and 8 CFR 235.1 require entry at a port; Canada Customs Act s.11 requires reporting on entry. NPS Hozomeen alert (Feb 13, 2025) says foot traffic across the border there is prohibited; that alert is about Hozomeen, not Depot Creek. Permits: Depot and Spickard cross-country zones walk-up only (NPS Cross-country Zones, updated 2024-05-01); fees per NPS Backcountry Reservations (updated 2026-10-20). Not confirmed whether Ouzel Lake falls in the Depot or Spickard zone; page names both. Route stats from trip reports (2003, 2012 with 2021 road update, about 2014, Aug 2024): about 19 mi round trip (18 to 24) and 7,000 ft gain (6,600 to 7,700); Aug 2024 party found ice below the col and retreated. WTA's Class 5 rating is generic and was not used. BC Chilliwack road page checked 2026-12-08, no notice for Depot Creek Road. Trailhead coordinates not sourced, so not given. Hero image: Silver-Glacier.jpg, NPS photo of Mount Spickard with Silver Lake (Wikimedia Commons; source NPS NOCA glacier mass balance page), public domain, credited in the footnote. Original is 285 x 222 px, upscaled for the hero at the owner's request. Confirm Depot Creek Road condition, border rules, and snow at the col before travel."
+    }
   }
 ]

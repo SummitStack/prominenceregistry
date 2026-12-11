@@ -5069,5 +5069,85 @@
         "href": "https://www.recreation.gov/camping/campgrounds/273875"
       }
     ]
+  },
+  {
+    "slug": "mount-spickard",
+    "difficulty": 6,
+    "days": 2,
+    "daysMin": 2,
+    "daysMax": 3,
+    "daysDisplay": "2–3 days",
+    "distance": 19,
+    "distanceMin": 18,
+    "distanceMax": 24,
+    "distanceDisplay": "~19 miles round-trip",
+    "gain": 7000,
+    "gainMin": 6600,
+    "gainMax": 7700,
+    "gainDisplay": "~7,000 ft",
+    "season": "July-September",
+    "bestRoute": "Depot Creek and South Ridge",
+    "ydsClass": "3+",
+    "permitRequired": true,
+    "permitSeason": "Overnight backcountry permit required year-round in North Cascades National Park; Depot and Spickard cross-country zones are walk-up only, issued by email or at the Wilderness Information Center or Glacier Public Service Center",
+    "permitFee": "$10 per person plus $6 fee",
+    "permitStatus": "limited",
+    "heroImage": "/images/peaks/mount-spickard.jpg",
+    "hazards": [
+      "loose-rock-scree",
+      "rockfall",
+      "off-trail-navigation",
+      "crevasse-fall",
+      "wind-extreme-weather",
+      "whiteout-conditions"
+    ],
+    "technicalRequirements": [
+      "snow-travel",
+      "rock-scrambling-loose",
+      "off-trail-nav",
+      "alpine-start"
+    ],
+    "gear": [
+      "ice_axe",
+      "crampons",
+      "helmet",
+      "mountaineering_boots",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "ice-axe",
+        "crampons",
+        "helmet",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "gloves",
+        "sunglasses",
+        "compass",
+        "emergency-comm",
+        "gaiters"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "The standard approach begins in British Columbia. The Depot Creek trail crosses into the United States on foot at the border swath, where there is no port of entry, and U.S. rules require everyone entering the country, including U.S. citizens, to enter at a designated port and report their arrival. Canadian law likewise requires people entering Canada to report at a customs office, which the walk back does not pass. The Washington-side approaches usually start with a water taxi on Ross Lake and are considerably longer.",
+    "hasSafetyNote": true,
+    "safetyNote": "The handlines at Depot Creek Falls are old and the slabs stay wet from spray, and parties report the descent is harder than the ascent. By August the snow below the south ridge col can melt to hard ice, so carry an ice axe and crampons and set a turnaround time.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Planning a Climb",
+        "description": "Climbing permits, cross-country travel rules, and current conditions from North Cascades National Park.",
+        "href": "https://www.nps.gov/noca/planyourvisit/planning-a-climb.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Cross-country Zones",
+        "description": "Zone rules, party limits, and how walk-up backcountry permits are issued for the Depot and Spickard zones.",
+        "href": "https://www.nps.gov/noca/planyourvisit/cross-country-zones.htm"
+      }
+    ]
   }
 ]
