@@ -1312,5 +1312,23 @@
       "webp": "/images/peaks/optimized/mount-pinos-card-300.webp",
       "jpg": "/images/peaks/optimized/mount-pinos-card-300.jpg"
     }
+  },
+  "mount-spickard": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/mount-spickard-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/mount-spickard-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/mount-spickard-hero-768.webp",
+      "jpg": "/images/peaks/optimized/mount-spickard-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/mount-spickard-card-400.webp",
+      "jpg": "/images/peaks/optimized/mount-spickard-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/mount-spickard-card-300.webp",
+      "jpg": "/images/peaks/optimized/mount-spickard-card-300.jpg"
+    }
   }
 }

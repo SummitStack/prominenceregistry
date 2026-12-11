@@ -887,14 +887,14 @@
     "slug": "mount-spickard",
     "name": "Mount Spickard",
     "state": "WA",
-    "elevation": 8980,
-    "prominence": 4799,
-    "latitude": 48.9697,
-    "longitude": -121.2405,
+    "elevation": 8983,
+    "prominence": 4821,
+    "latitude": 48.96969,
+    "longitude": -121.24051,
     "isolation": 18.78,
     "mountainRange": "Skagit Range",
-    "easiestYdsClass": "3",
-    "published": false
+    "easiestYdsClass": "3+",
+    "published": true
   },
   {
     "slug": "troy-peak",
