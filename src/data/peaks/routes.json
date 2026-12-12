@@ -5149,5 +5149,81 @@
         "href": "https://www.nps.gov/noca/planyourvisit/cross-country-zones.htm"
       }
     ]
+  },
+  {
+    "slug": "kuwohi",
+    "difficulty": 1,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "About 1 hour",
+    "distance": 1,
+    "distanceMin": 1,
+    "distanceMax": 1,
+    "distanceDisplay": "1 mile round-trip",
+    "gain": 330,
+    "gainMin": 330,
+    "gainMax": 330,
+    "gainDisplay": "330 ft",
+    "season": "April-November",
+    "bestRoute": "Kuwohi Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No hiking permit. Parking tag required to park longer than 15 minutes.",
+    "permitFee": "$5/day vehicle parking tag",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/kuwohi.jpg",
+    "hazards": [
+      "hypothermia",
+      "wind-extreme-weather",
+      "lightning-exposure"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "insulating_layer",
+      "waterproof_shell",
+      "insulating_hat"
+    ],
+    "requiredGear": {
+      "priority": [
+        "insulating-layer",
+        "shell-jacket",
+        "insulating-hat"
+      ],
+      "secondary": [
+        "gloves",
+        "microspikes"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Kuwohi Road is closed to vehicles from about December 1 through March 31 and whenever snow or ice make it unsafe; in that season the summit is a 15- to 16-mile round trip on foot from Newfound Gap, by the closed road or the Appalachian Trail, and Newfound Gap Road itself often closes in winter storms. Summit temperatures run 10 to 20 degrees Fahrenheit colder than the lowlands, so carry a warm layer and a shell even in summer.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Hike to Kuwohi",
+        "description": "The paved summit trail, tower, visitor center and parking from the National Park Service.",
+        "href": "https://www.nps.gov/thingstodo/kuwohi.htm"
+      },
+      {
+        "section": "route-details",
+        "label": "Seasonal Road Schedule",
+        "description": "Opening and closing dates for Kuwohi Road and other seasonal park roads.",
+        "href": "https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Fees & Passes",
+        "description": "Parking tag prices, where to buy tags and which vehicles need one.",
+        "href": "https://www.nps.gov/grsm/planyourvisit/fees.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Backcountry Camping",
+        "description": "Permits, reservations and fees for Appalachian Trail shelters and backcountry campsites.",
+        "href": "https://www.nps.gov/grsm/planyourvisit/backcountry-camping.htm"
+      }
+    ]
   }
 ]
