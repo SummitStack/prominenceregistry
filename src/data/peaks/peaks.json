@@ -1095,14 +1095,14 @@
     "slug": "kuwohi",
     "name": "Kuwohi",
     "state": "NC",
-    "elevation": 6643,
-    "prominence": 4513,
-    "latitude": 35.5629,
-    "longitude": -83.4986,
+    "elevation": 6645,
+    "prominence": 4512,
+    "latitude": 35.56285,
+    "longitude": -83.49855,
     "isolation": 70.7,
     "mountainRange": "Great Smoky Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true
   },
   {
     "slug": "three-fingers",
