@@ -5225,5 +5225,93 @@
         "href": "https://www.nps.gov/grsm/planyourvisit/backcountry-camping.htm"
       }
     ]
+  },
+  {
+    "slug": "troy-peak",
+    "difficulty": 4,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "6–10 hours",
+    "distance": 11,
+    "distanceMin": 10,
+    "distanceMax": 12,
+    "distanceDisplay": "11 miles round-trip",
+    "gain": 4800,
+    "gainMin": 4500,
+    "gainMax": 5000,
+    "gainDisplay": "4,800 ft",
+    "season": "May-October",
+    "bestRoute": "Scofield Canyon",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No wilderness permit or fee.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/troy-peak.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "dehydration",
+      "lightning-exposure",
+      "heat-exhaustion"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav",
+      "rock-scrambling-loose"
+    ],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "helmet",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "helmet",
+        "shell-jacket",
+        "insulating-layer",
+        "compass"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "gloves",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "There is no reliable water on the route, so carry all of it from the vehicle. At the cliff band near 9,700 feet, traverse right along its base rather than climbing the cliffs, and go up the gully where they end.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Grant Range Wilderness",
+        "description": "Designation, acreage, access and wilderness regulations from Wilderness Connect.",
+        "href": "https://wilderness.net/visit-wilderness/?ID=216"
+      },
+      {
+        "section": "route-details",
+        "label": "Troy Peak Research Natural Area",
+        "description": "Elevation range, vegetation and wildlife of the research natural area around the summit, from the Forest Service.",
+        "href": "https://research.fs.usda.gov/rmrs/rnas/locations/troy-peak"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Ely Ranger District",
+        "description": "Campgrounds, road information and district contacts from Humboldt-Toiyabe National Forest.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/ely-ranger-district"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Humboldt-Toiyabe Fire Restrictions",
+        "description": "Current campfire and stove restrictions for the forest.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+      }
+    ]
   }
 ]

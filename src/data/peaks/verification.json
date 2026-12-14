@@ -1100,5 +1100,20 @@
       ],
       "notes": "Elevation: published value 6,645 ft (LiDAR, ListsOfJohn); USGS map and NPS 6,643 ft; prior registry value 6,643 ft. Prominence: published value 4,512 ft (LiDAR; key saddle 2,133 ft LiDAR, 2,130 ft map); map-based 4,513 ft; Wikipedia 4,503 ft; prior registry value 4,513 ft. Coordinates updated to ListsOfJohn precision. Isolation 70.71 mi; parent and nearest higher ground Mount Mitchell, bearing about 78 degrees (ENE). ListsOfJohn ranks: North Carolina elevation 3, prominence 2; Tennessee elevation 1, prominence 1. Name: Board on Geographic Names restored Kuwohi on 2024-09-18 (NPS release). Kuwohi Road: 2026 season April 1 to November 29 per NPS Seasonal Road Schedule (updated 2026-04-20); closed December 1 to March 31 per NPS Newfound Gap Road page. Winter foot and ski access on the closed road when Newfound Gap Road is open per NPS winter page (2019). Appalachian Trail from Newfound Gap (5,046 ft, NPS) 7.9 mi by trail signs (trip reports 2019, 2007). Summit trail 0.5 mi and about 330 ft (NPS: summit 330 ft above the lot; another source gives 332 ft at 13 percent). Parking tags per NPS Fees & Passes (updated 2026-11-19). Backcountry $8 per person per night plus $6 permit fee per NPS Backcountry Camping (updated 2026-11-03). Tower 45 ft, 1959, 375-ft ramp, NRHP per NPS (updated 2026-08-20); NPS does not state current tower status. Shelter mileages omitted because sources disagree. Lightning and wind hazards are editorial judgment, not from an agency source. Standard route is the paved Kuwohi Trail; the Appalachian Trail from Newfound Gap is given as the hiking alternative. permitStatus set to fee for the parking tag, following other parking-pass peaks. Hero image: \"15 19 224 clingmans dome\" by Dsdugan (May 2015), Wikimedia Commons, CC BY-SA 4.0, credited in the page footnote; resized and cropped only."
     }
+  },
+  {
+    "slug": "troy-peak",
+    "dataSource": "Humboldt-Toiyabe National Forest, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-14",
+      "checkedAgainst": [
+        "Humboldt-Toiyabe National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 11,300 ft (LiDAR, ListsOfJohn; map 11,298); USFS RMRS and Wilderness Connect 11,298; GNIS 11,295; prior registry value 11,302 ft (NGS datasheet via Wikipedia). Prominence: 4,790 ft (LiDAR and map; key saddle 6,510 ft LiDAR; parent Eagle Feather Peak), unchanged. Isolation 40.23 mi (was 40.0). Nevada prominence rank 14. Troy Peak RNA (USFS RMRS): 1996, 2,500 acres, 9,600 to 11,298 ft. Wilderness: P.L. 101-195 (1989), about 50,000 acres per statute and Wilderness Connect; the Ely Ranger District wilderness management plan gives 52,600. Group limit 15 people and 15 stock and RNA no-camping direction from the same plan. Stay limit: forest order 04-17-24-04 (14 days in 30). Name: no source states the origin; page says only that it shares the name of the Troy mining district. Standard route: Scofield Canyon per Wikipedia (southeast ridge), SummitPost and route-confirmed reports 2007 to 2014; a 2021 report calls a spur road north of Scofield the standard eastern trailhead. Forest Road 412: rough and rutted in 2013 and 2014, washed out per an April 2015 report; vehicles stopped at about 6,300 to 6,700 ft; no newer road report found. Crux: SummitPost rates the gully Class 2+; a 2013 report describes a short Class 3 step. 2014 fire along the approach is from a single 2015 comment. Cherry Creek Campground is absent from the current USFS Ely Ranger District campground list. Hero image: Chris M Morris, Wikimedia Commons (Flickr), CC BY 2.0, credited in the page footnote. Confirm road condition and carry all water before travel."
+    }
   }
 ]
