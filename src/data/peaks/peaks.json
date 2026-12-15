@@ -900,14 +900,14 @@
     "slug": "troy-peak",
     "name": "Troy Peak",
     "state": "NV",
-    "elevation": 11302,
+    "elevation": 11300,
     "prominence": 4790,
-    "latitude": 38.3194,
-    "longitude": -115.5019,
-    "isolation": 40.0,
+    "latitude": 38.31936,
+    "longitude": -115.50195,
+    "isolation": 40.2,
     "mountainRange": "Grant Range",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "granite-peak-montana",
