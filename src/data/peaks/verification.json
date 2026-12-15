@@ -1115,5 +1115,20 @@
       ],
       "notes": "Elevation: published value 11,300 ft (LiDAR, ListsOfJohn; map 11,298); USFS RMRS and Wilderness Connect 11,298; GNIS 11,295; prior registry value 11,302 ft (NGS datasheet via Wikipedia). Prominence: 4,790 ft (LiDAR and map; key saddle 6,510 ft LiDAR; parent Eagle Feather Peak), unchanged. Isolation 40.23 mi (was 40.0). Nevada prominence rank 14. Troy Peak RNA (USFS RMRS): 1996, 2,500 acres, 9,600 to 11,298 ft. Wilderness: P.L. 101-195 (1989), about 50,000 acres per statute and Wilderness Connect; the Ely Ranger District wilderness management plan gives 52,600. Group limit 15 people and 15 stock and RNA no-camping direction from the same plan. Stay limit: forest order 04-17-24-04 (14 days in 30). Name: no source states the origin; page says only that it shares the name of the Troy mining district. Standard route: Scofield Canyon per Wikipedia (southeast ridge), SummitPost and route-confirmed reports 2007 to 2014; a 2021 report calls a spur road north of Scofield the standard eastern trailhead. Forest Road 412: rough and rutted in 2013 and 2014, washed out per an April 2015 report; vehicles stopped at about 6,300 to 6,700 ft; no newer road report found. Crux: SummitPost rates the gully Class 2+; a 2013 report describes a short Class 3 step. 2014 fire along the approach is from a single 2015 comment. Cherry Creek Campground is absent from the current USFS Ely Ranger District campground list. Hero image: Chris M Morris, Wikimedia Commons (Flickr), CC BY 2.0, credited in the page footnote. Confirm road condition and carry all water before travel."
     }
+  },
+  {
+    "slug": "crestone-peak",
+    "dataSource": "USDA Forest Service, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-15",
+      "checkedAgainst": [
+        "USDA Forest Service",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Summit: ListsOfJohn ranks East Crestone (N 37.96724 W 105.58401) after differential GPS surveys (Gilbertson, Oct 2025 and Jun 2026) found it 0.3-0.4 ft above the traditional west summit (N 37.96688 W 105.58538); both 14,299 ft. 14ers.com and GNIS still place Crestone Peak on the west summit. Elevation: 14,299 (dGPS; 14ers LiDAR 14,299); older map value 14,294 (west), 14,260 (east); GNIS 14,304; prior registry value 14,300 (matched only the uncited Wikipedia Crestones infobox). Prominence: 4,584 ft LiDAR (key saddle 9,715 ft at Mosca Pass; parent Blanca Peak); prior registry value 4,554 was the west summit's map value. Isolation 27.49 mi (was 27.4). Colorado elevation rank 7. Wilderness: P.L. 103-77 (1993); acreage differs (USFS 220,803, Wilderness Connect 226,455), not stated on page. Orders: Sangre de Cristo Wilderness occupancy order 02-12-00-24-11 (to 2027-07-31); PSICC food storage order 02-12-00-23-07; South Colony Lakes fire order 2021-17 expired 2025-12-31, no successor found as of 2026-12-14. Road: USFS 2.5 mi of 4WD beyond lower parking; 14ers.com 2.7 mi; 2009 closure at the upper trailhead per 14ers.com and SummitPost (no USFS document found). Lower lot overnight-parking signs (landowner) per route sites and a Sep 2026 trip report. Route stats 13.5 mi / 6,200 ft and 19 mi / 7,400 ft per 14ers.com; elevations alone account for about 5,700 ft. Red Gully about 1,100 vertical ft (13,100 to the 14,190 ft col, LoJ). First ascent July 24, 1916 (Ellingwood, Davis) per secondary sources. Hero image: NPS/Patrick Myers, public domain. Confirm road and fire restrictions before travel."
+    }
   }
 ]

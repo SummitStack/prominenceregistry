@@ -1069,14 +1069,14 @@
     "slug": "crestone-peak",
     "name": "Crestone Peak",
     "state": "CO",
-    "elevation": 14300,
-    "prominence": 4554,
-    "latitude": 37.9669,
-    "longitude": -105.5855,
-    "isolation": 27.4,
+    "elevation": 14299,
+    "prominence": 4584,
+    "latitude": 37.96724,
+    "longitude": -105.58401,
+    "isolation": 27.5,
     "mountainRange": "Sangre de Cristo Range",
     "easiestYdsClass": "3",
-    "published": false
+    "published": true
   },
   {
     "slug": "swasey-peak",

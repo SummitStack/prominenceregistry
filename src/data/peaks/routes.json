@@ -5313,5 +5313,96 @@
         "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
       }
     ]
+  },
+  {
+    "slug": "crestone-peak",
+    "difficulty": 6,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 2,
+    "daysDisplay": "1–2 days",
+    "distance": 13.5,
+    "distanceMin": 13.5,
+    "distanceMax": 19,
+    "distanceDisplay": "13.5 miles round-trip",
+    "gain": 6200,
+    "gainMin": 6200,
+    "gainMax": 7400,
+    "gainDisplay": "6,200 ft",
+    "season": "July-September",
+    "bestRoute": "South Face (Red Gully)",
+    "ydsClass": "3",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/crestone-peak.jpg",
+    "hazards": [
+      "rockfall",
+      "loose-rock-scree",
+      "scrambling-exposed",
+      "exposure",
+      "lightning-exposure",
+      "altitude-sickness",
+      "off-trail-navigation"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling",
+      "rock-scrambling-loose",
+      "alpine-start",
+      "altitude-acclimatization"
+    ],
+    "gear": [
+      "helmet",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "helmet",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "gloves"
+      ],
+      "secondary": [
+        "ice-axe",
+        "crampons",
+        "microspikes",
+        "compass",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Descend the Red Gully by the same line you climbed; other gullies off the upper mountain lead into cliffs or steep snow. Start early and keep spacing from parties above you, since rockfall in the gully and afternoon thunderstorms on the upper face are the main hazards.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "South Colony Basin",
+        "description": "Trailhead directions, road access and basin facilities from Pike and San Isabel National Forests.",
+        "href": "https://www.fs.usda.gov/r02/psicc/recreation/south-colony-basin"
+      },
+      {
+        "section": "route-details",
+        "label": "Sangre de Cristo Wilderness",
+        "description": "Designation, acreage and management from Wilderness Connect.",
+        "href": "https://www.wilderness.net/visit-wilderness/?ID=529"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Sangre de Cristo Wilderness Occupancy and Use Order",
+        "description": "Group size, camping and campfire setbacks, and dog rules for the wilderness, from the Forest Service.",
+        "href": "https://www.fs.usda.gov/r02/psicc/alerts/sangre-de-cristo-wilderness-area-occupancy-and-use-regulations"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Pike-San Isabel Alerts and Fire Restrictions",
+        "description": "Current forest orders, closures and fire restrictions.",
+        "href": "https://fs.usda.gov/r02/psicc/alerts"
+      }
+    ]
   }
 ]
