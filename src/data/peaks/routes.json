@@ -5563,5 +5563,94 @@
         "href": "https://fs.usda.gov/r03/apache-sitgreaves/alerts"
       }
     ]
+  },
+  {
+    "slug": "delano-peak",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "2–4 hours",
+    "distance": 3,
+    "distanceMin": 3,
+    "distanceMax": 3.2,
+    "distanceDisplay": "3 miles round-trip",
+    "gain": 1700,
+    "gainMin": 1650,
+    "gainMax": 1700,
+    "gainDisplay": "1,700 ft",
+    "season": "July-October",
+    "bestRoute": "West Ridge",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/delano-peak.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "altitude-sickness",
+      "off-trail-navigation",
+      "wind-extreme-weather",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "alpine-start"
+    ],
+    "gear": [
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell",
+      "water_capacity"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "shell-jacket",
+        "insulating-layer"
+      ],
+      "secondary": [
+        "trekking-poles",
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Utah State Route 153 through Beaver Canyon, the paved approach from Beaver, has been closed between gates near mileposts 3 and 14.5 since July 2026 after floods off the Cottonwood Fire burn scar. The Forest Road 123 turnoff, near milepost 16, cannot be reached from Beaver while the closure stands. UDOT's goal is to reopen the highway in fall 2028, subject to change. When the forest reopened in August 2026, Forest Road 123 stayed closed to motor vehicles below Big John's Flat; confirm current access with the Beaver Ranger District.",
+    "hasSafetyNote": true,
+    "safetyNote": "There is no water on the route, so carry all of it from the vehicle. The ridge above treeline is open to lightning; start early in July and August and be off the summit before afternoon thunderstorms build.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Bosman-Big John's Flat Trailhead",
+        "description": "Trailhead facilities and current status on Forest Road 123 from Fishlake National Forest.",
+        "href": "https://www.fs.usda.gov/r04/fishlake/recreation/bosman-big-johns-flat-trailhead"
+      },
+      {
+        "section": "route-details",
+        "label": "Beaver Canyon Corridor (SR-153) Road Status",
+        "description": "Fishlake National Forest updates on the State Route 153 closure and access to the Tushars.",
+        "href": "https://www.fs.usda.gov/r04/fishlake/alerts/beaver-canyon-corridor-sr-153-road-status"
+      },
+      {
+        "section": "route-details",
+        "label": "UDOT SR-153 Beaver Canyon Project",
+        "description": "UDOT's repair project and reopening timeline for State Route 153.",
+        "href": "https://udotinput.utah.gov/v42122"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Fishlake 16-Day Camping Limit Order",
+        "description": "Stay limits for dispersed camping on Fishlake National Forest.",
+        "href": "https://fs.usda.gov/r04/fishlake/alerts/16-day-camping-limit-occupancy-and-use-order-0408-25-01"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Fishlake Alerts",
+        "description": "Current closures, fire restrictions and burn-area notices.",
+        "href": "https://www.fs.usda.gov/r04/fishlake/alerts"
+      }
+    ]
   }
 ]

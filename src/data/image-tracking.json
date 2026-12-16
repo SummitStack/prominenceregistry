@@ -509,6 +509,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mount_Baldy_Arizona.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "delano-peak",
+      "name": "Delano Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:2015-11-03_10_36_03_View_southeast_towards_the_Tushar_Mountains_of_Utah_from_an_airplane.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }
