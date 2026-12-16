@@ -1160,5 +1160,22 @@
       ],
       "notes": "Access: summit on the Fort Apache Indian Reservation, closed to all non-tribal members by the White Mountain Apache Tribal Council (USFS West Baldy Trail page, updated 2026-03-02; USFS Springerville RD trail guide, Sept 2010; Wilderness Connect: last half mile to the top closed). Route described ends at the West Baldy/East Baldy junction. Arizona Highways (June 2015) says the 11,420 ft point north of Baldy Peak is on Forest Service land, and a June 1977 article mentions a tribal permit; both conflict with current USFS wording and are not used. Elevation: 11,405 ft dGPS (ListsOfJohn; Surgent reports a Hensley dGPS survey finding the south summit 3 ft higher); map 11,420 (LoJ), 11,403 (Baldy Peak, Wilderness Connect), GNIS 11,391 DEM, USFS 11,421, Wikipedia 11,409; prior registry value 11,409. Which summit (north or south) LoJ's point represents is unresolved: LoJ N 33.91239 W 109.56569 is 0.46 mi NNW of GNIS Mount Baldy/Baldy Peak (N 33.90616 W 109.56287); prior registry coordinates were the GNIS point. Prominence 4,733 ft LiDAR (map 4,745; key col 6,672 ft at 35.91293, -107.44366 in New Mexico; line parent Chicoma Mountain); prior registry value 4,728. Isolation 153.75 mi (was 154.0). Arizona elevation rank 5, prominence rank 6 (LoJ). LoJ class 2 for the summit; legal route Class 1, easiestYdsClass kept at 1. Route: USFS 7 mi each way; trailhead 9,263 ft (HikeArizona) or 9,287 ft (Arizona Highways); junction about 11,200 ft (SummitPost, Surgent; USFS profile chart ~11,100); gain computed ~1,940 ft net plus ~200 ft lost early (Surgent) = ~2,140; trip sources 2,145-2,400. Time 7 hours from one trip report (Surgent, 2000). Camping setbacks from the 2010 USFS trail guide. AZ 273 winter gate at the reservation boundary 5.48 mi from AZ 260 (Wikipedia) with the trailhead 7.6 mi in (USFS); ADOT closure dates late Dec to mid-Apr 2016-2025. Wheeler 1873 / Mount Thomas naming not used (uncited and contradicted). Greer Fire closure order 03-01-25-06-001 expired 2025-09-30; no current alert names the Baldy trails (2026-12-16). Hero image: U.S. Forest Service webcam, public domain (Commons File:Mount_Baldy_Arizona.jpg, date unknown, uploaded 2007), 1080 px original upscaled. Confirm road status, fire restrictions and the closure before travel."
     }
+  },
+  {
+    "slug": "delano-peak",
+    "dataSource": "Fishlake National Forest, UDOT, USGS, ListsOfJohn, Utah Division of Wildlife Resources, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-16",
+      "checkedAgainst": [
+        "Fishlake National Forest",
+        "UDOT",
+        "USGS",
+        "ListsOfJohn",
+        "Utah Division of Wildlife Resources",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 12,178 ft (LiDAR, ListsOfJohn); USGS map 12,169 ft; prior registry value 12,174 ft (Wikipedia/NGS). Prominence: published value 4,722 ft (LiDAR; key col about 7,456 ft near Long Valley Junction, about 61 mi south); map-based 4,709 ft; prior registry value 4,709 ft. Isolation 112.54 mi (ListsOfJohn; prior registry value 112.1). Utah prominence rank 9 (ListsOfJohn). High point of Beaver and Piute counties and Fishlake NF. Route: West Ridge from a pullout about 5.5 mi up FR 123 (about 10,515 ft, trip reports), about 3 mi round-trip, 1,650 to 1,700 ft gain, Class 1 (trip reports and VisitUtah). Access: SR-153 closed between gates near MP 3 (USFS; UDOT says 3.5) and MP 14.5 since July 2026 after Cottonwood Fire burn-scar floods; UDOT goal to reopen fall 2028 (udotinput.utah.gov/v42122). FR 123 closure to motor vehicles below Big John's Flat after the August 2026 forest reopening comes from KUTV (Aug 22, 2026) only; USFS trailhead page (updated July 15, 2026) still says temporarily closed. Camping: Fishlake 16-day order 0408-25-01; LeBaron the only Beaver RD developed campground open after the fire (USFS). Goats: UDWR estimate 174 (Aug 2019). Geology: USFS Intermountain Region volcanic activity page (35 to 19 million years ago). Hero image: Famartin, Wikimedia Commons, CC BY-SA 4.0, aerial range view, credited in the page footnote. Confirm SR-153 and FR 123 access with the Beaver Ranger District before any trip."
+    }
   }
 ]

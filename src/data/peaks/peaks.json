@@ -952,14 +952,14 @@
     "slug": "delano-peak",
     "name": "Delano Peak",
     "state": "UT",
-    "elevation": 12174,
-    "prominence": 4709,
+    "elevation": 12178,
+    "prominence": 4722,
     "latitude": 38.3692,
-    "longitude": -112.3714,
-    "isolation": 112.1,
+    "longitude": -112.37141,
+    "isolation": 112.5,
     "mountainRange": "Tushar Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true
   },
   {
     "slug": "matterhorn-nevada",
