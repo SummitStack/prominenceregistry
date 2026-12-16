@@ -1368,14 +1368,14 @@
     "slug": "katahdin",
     "name": "Katahdin",
     "state": "ME",
-    "elevation": 5270,
-    "prominence": 4293,
-    "latitude": 45.9044,
-    "longitude": -68.9213,
-    "isolation": 158.3,
+    "elevation": 5267,
+    "prominence": 4295,
+    "latitude": 45.90436,
+    "longitude": -68.92127,
+    "isolation": 158.4,
     "mountainRange": "Longfellow Mountains",
-    "easiestYdsClass": "1",
-    "published": false
+    "easiestYdsClass": "2",
+    "published": true
   },
   {
     "slug": "chicoma-mountain",

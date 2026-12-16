@@ -1177,5 +1177,25 @@
       ],
       "notes": "Elevation: published value 12,178 ft (LiDAR, ListsOfJohn); USGS map 12,169 ft; prior registry value 12,174 ft (Wikipedia/NGS). Prominence: published value 4,722 ft (LiDAR; key col about 7,456 ft near Long Valley Junction, about 61 mi south); map-based 4,709 ft; prior registry value 4,709 ft. Isolation 112.54 mi (ListsOfJohn; prior registry value 112.1). Utah prominence rank 9 (ListsOfJohn). High point of Beaver and Piute counties and Fishlake NF. Route: West Ridge from a pullout about 5.5 mi up FR 123 (about 10,515 ft, trip reports), about 3 mi round-trip, 1,650 to 1,700 ft gain, Class 1 (trip reports and VisitUtah). Access: SR-153 closed between gates near MP 3 (USFS; UDOT says 3.5) and MP 14.5 since July 2026 after Cottonwood Fire burn-scar floods; UDOT goal to reopen fall 2028 (udotinput.utah.gov/v42122). FR 123 closure to motor vehicles below Big John's Flat after the August 2026 forest reopening comes from KUTV (Aug 22, 2026) only; USFS trailhead page (updated July 15, 2026) still says temporarily closed. Camping: Fishlake 16-day order 0408-25-01; LeBaron the only Beaver RD developed campground open after the fire (USFS). Goats: UDWR estimate 174 (Aug 2019). Geology: USFS Intermountain Region volcanic activity page (35 to 19 million years ago). Hero image: Famartin, Wikimedia Commons, CC BY-SA 4.0, aerial range view, credited in the page footnote. Confirm SR-153 and FR 123 access with the Beaver Ranger District before any trip."
     }
+  },
+  {
+    "slug": "katahdin",
+    "dataSource": "Baxter State Park, Appalachian Trail Conservancy, Friends of Baxter State Park, Maine Secretary of State, USGS, ListsOfJohn, Appalachian Mountain Club, Bangor Daily News, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-16",
+      "checkedAgainst": [
+        "Baxter State Park",
+        "Appalachian Trail Conservancy",
+        "Friends of Baxter State Park",
+        "Maine Secretary of State",
+        "USGS",
+        "ListsOfJohn",
+        "Appalachian Mountain Club",
+        "Bangor Daily News",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 5,267 ft (LiDAR, ListsOfJohn); USGS map 5,268 ft; Wikipedia/AMC/Maine atlas 5,269 ft; prior registry value 5,270 ft. Prominence: published value 4,295 ft (LiDAR; key col 972 ft at 46.1845, -69.3714); map-based 4,293 ft; prior registry value 4,293 ft. Isolation 158.41 mi (ListsOfJohn; prior 158.3), line parent Mount Adams. Maine high point and highest prominence in Maine (ListsOfJohn). Route: Hunt Trail (Appalachian Trail) 5.2 mi one way (ATC, Friends of Baxter, BDN), 4,188 ft gain (BDN), trailhead about 1,118 ft (GNIS), Class 2 (ListsOfJohn; some reports call the Hunt Spur Class 3), 8-12 hours (Friends of Baxter). Landmark mileages from BDN. Access: Katahdin Trailhead Pass rules from baxterstatepark.org/general-info (June-October, 2 per calendar month, 7 a.m. Togue Pond Gate); $10 pass, $20 non-resident entry and $38 tent sites from 2025 schedule (BDN Jan 2025, ATC); Sept 2026 BSPA proposal to raise non-resident entry by $5 and camping 5% not confirmed adopted. Birches and long-distance permit from baxterstatepark.org/general-info/the-at and ATC. History: Turner 1804 (AMC), Thoreau 1846 (Maine Woods), Baxter purchase 1930 and gift 1931 (Maine SOS), park 209,644 acres (Maine SOS). Geology: Katahdin Granite, Middle Devonian (USGS Geolex). Hero image: Michael Sipos, Wikimedia Commons, CC BY-SA 4.0, credited in the page footnote. Check trail status and fees with Baxter State Park before any trip."
+    }
   }
 ]
