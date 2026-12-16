@@ -5652,5 +5652,90 @@
         "href": "https://www.fs.usda.gov/r04/fishlake/alerts"
       }
     ]
+  },
+  {
+    "slug": "katahdin",
+    "difficulty": 6,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "8–12 hours",
+    "distance": 10.4,
+    "distanceMin": 10.4,
+    "distanceMax": 10.4,
+    "distanceDisplay": "10.4 miles round-trip",
+    "gain": 4200,
+    "gainMin": 4150,
+    "gainMax": 4200,
+    "gainDisplay": "4,200 ft",
+    "season": "June-Mid-October",
+    "bestRoute": "Hunt Trail",
+    "ydsClass": "2",
+    "permitRequired": true,
+    "permitSeason": "No hiking permit; Katahdin Trailhead Pass required to reserve day parking at Katahdin trailheads June–October.",
+    "permitFee": "$10 per vehicle (Trailhead Pass); $20 non-resident entrance fee",
+    "permitStatus": "limited",
+    "heroImage": "/images/peaks/katahdin.jpg",
+    "hazards": [
+      "wind-extreme-weather",
+      "lightning-exposure",
+      "hypothermia",
+      "scrambling-exposed",
+      "whiteout-conditions"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling"
+    ],
+    "gear": [
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell",
+      "water_capacity",
+      "insulating_hat"
+    ],
+    "requiredGear": {
+      "priority": [
+        "shell-jacket",
+        "insulating-layer",
+        "water-capacity",
+        "insulating-hat"
+      ],
+      "secondary": [
+        "trekking-poles",
+        "gloves",
+        "compass",
+        "high-calorie-food"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Day hikers who did not camp in Baxter State Park the night before need a Katahdin Trailhead Pass to reserve parking at Katahdin Stream, Abol or Roaring Brook from June through October. Passes open April 1, and a pass is forfeited if the vehicle is not in line at Togue Pond Gate by 7 a.m. The park closes the Katahdin trails between seasons and can close them at any time for weather or trail conditions.",
+    "hasSafetyNote": true,
+    "safetyNote": "Katahdin Stream is the last reliable water, and the Tableland and summit cone are exposed to wind and storms. Check the forecast posted at 7 a.m. at the ranger stations and set a turnaround time before starting.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Baxter State Park General Information",
+        "description": "Park hours, Katahdin Trailhead Pass rules and hiking safety from Baxter State Park.",
+        "href": "https://baxterstatepark.org/general-info/"
+      },
+      {
+        "section": "route-details",
+        "label": "Hiker's Guide to Katahdin",
+        "description": "Appalachian Trail Conservancy guide to the Hunt Trail, fees and seasonal closures.",
+        "href": "https://appalachiantrail.org/experience/hike-the-trail/thru-hiking/finish-well/hikers-guide-to-katahdin/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Baxter State Park and the Appalachian Trail",
+        "description": "Long-distance hiker permits, The Birches and Katahdin trail closures.",
+        "href": "https://baxterstatepark.org/general-info/the-at/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Baxter State Park Reservations",
+        "description": "Book Katahdin Trailhead Passes and campsites.",
+        "href": "https://reservation.baxterstatepark.org/"
+      }
+    ]
   }
 ]
