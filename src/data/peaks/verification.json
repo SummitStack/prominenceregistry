@@ -1130,5 +1130,35 @@
       ],
       "notes": "Summit: ListsOfJohn ranks East Crestone (N 37.96724 W 105.58401) after differential GPS surveys (Gilbertson, Oct 2025 and Jun 2026) found it 0.3-0.4 ft above the traditional west summit (N 37.96688 W 105.58538); both 14,299 ft. 14ers.com and GNIS still place Crestone Peak on the west summit. Elevation: 14,299 (dGPS; 14ers LiDAR 14,299); older map value 14,294 (west), 14,260 (east); GNIS 14,304; prior registry value 14,300 (matched only the uncited Wikipedia Crestones infobox). Prominence: 4,584 ft LiDAR (key saddle 9,715 ft at Mosca Pass; parent Blanca Peak); prior registry value 4,554 was the west summit's map value. Isolation 27.49 mi (was 27.4). Colorado elevation rank 7. Wilderness: P.L. 103-77 (1993); acreage differs (USFS 220,803, Wilderness Connect 226,455), not stated on page. Orders: Sangre de Cristo Wilderness occupancy order 02-12-00-24-11 (to 2027-07-31); PSICC food storage order 02-12-00-23-07; South Colony Lakes fire order 2021-17 expired 2025-12-31, no successor found as of 2026-12-14. Road: USFS 2.5 mi of 4WD beyond lower parking; 14ers.com 2.7 mi; 2009 closure at the upper trailhead per 14ers.com and SummitPost (no USFS document found). Lower lot overnight-parking signs (landowner) per route sites and a Sep 2026 trip report. Route stats 13.5 mi / 6,200 ft and 19 mi / 7,400 ft per 14ers.com; elevations alone account for about 5,700 ft. Red Gully about 1,100 vertical ft (13,100 to the 14,190 ft col, LoJ). First ascent July 24, 1916 (Ellingwood, Davis) per secondary sources. Hero image: NPS/Patrick Myers, public domain. Confirm road and fire restrictions before travel."
     }
+  },
+  {
+    "slug": "copper-butte",
+    "dataSource": "Colville National Forest, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-16",
+      "checkedAgainst": [
+        "Colville National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 7,146 ft (LiDAR, ListsOfJohn; map 7,140); GNIS 7,136.2; Wikipedia 7,142; prior registry value 7,150 (matched no source). Prominence: 4,745 ft LiDAR (map 4,760, the prior registry value); key saddle 2,401 ft LiDAR (map 2,380) at about 48.681, -118.667, roughly 9 mi west of the summit; parent Mount Bonaparte. Isolation 30.49 mi (was 30.2). Summit coordinates to ListsOfJohn (were 48.7025, -118.4656). Washington prominence rank 10; Ferry County high point; ListsOfJohn YDS 1 (registry easiest class was 2). Old Stage Trail #75 page (USFS, updated 2025-08-26): 7.1 mi on Albian Hill Road 2030, Three Rivers Ranger District; Old Stage #1 (2025-09-04): first state highway segment, 6,050 ft, Republic Ranger District; Kettle Crest North #13 (2025-09-09): PNT, Sno-Park permit Dec 1 to Mar 31. Third-party mileages to the trailhead are 7.3 to 7.4. Trailhead about 5,500 ft per a 2004 report and WTA figures (junction 6,048 ft less 553 ft gain); no agency elevation. Route 6 mi round trip, 1,615 to 1,700 ft (WTA, Romano 2024, Surgent 2004); fast parties about 2 hours (2010, 2012 logs). Summit spur unsigned per a July 2022 report; signed in 2004. Lookout: built 1921, 12 x 12 ft with a cupola (1925 USGS description), per a lookout-history site citing contemporary newspapers. 1994 Copper Butte fire: lightning start July 23, 1994 (Spokesman-Review); about 11,000 acres final per two secondary sources; no USFS figure found. Orders: occupancy 06-21-00-25-01 (to 2027-05-18), food storage 06-21-00-26-01 (Mar 1 to Dec 31 through 2031). Summit ranger district not confirmed. Hero image: none yet; no free-licensed photo of the peak found on Wikimedia Commons or Flickr (2026-12-16), so the page stays unpublished. Check road snow and fire restrictions before travel."
+    }
+  },
+  {
+    "slug": "mount-baldy-arizona",
+    "dataSource": "USDA Forest Service, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-16",
+      "checkedAgainst": [
+        "USDA Forest Service",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Access: summit on the Fort Apache Indian Reservation, closed to all non-tribal members by the White Mountain Apache Tribal Council (USFS West Baldy Trail page, updated 2026-03-02; USFS Springerville RD trail guide, Sept 2010; Wilderness Connect: last half mile to the top closed). Route described ends at the West Baldy/East Baldy junction. Arizona Highways (June 2015) says the 11,420 ft point north of Baldy Peak is on Forest Service land, and a June 1977 article mentions a tribal permit; both conflict with current USFS wording and are not used. Elevation: 11,405 ft dGPS (ListsOfJohn; Surgent reports a Hensley dGPS survey finding the south summit 3 ft higher); map 11,420 (LoJ), 11,403 (Baldy Peak, Wilderness Connect), GNIS 11,391 DEM, USFS 11,421, Wikipedia 11,409; prior registry value 11,409. Which summit (north or south) LoJ's point represents is unresolved: LoJ N 33.91239 W 109.56569 is 0.46 mi NNW of GNIS Mount Baldy/Baldy Peak (N 33.90616 W 109.56287); prior registry coordinates were the GNIS point. Prominence 4,733 ft LiDAR (map 4,745; key col 6,672 ft at 35.91293, -107.44366 in New Mexico; line parent Chicoma Mountain); prior registry value 4,728. Isolation 153.75 mi (was 154.0). Arizona elevation rank 5, prominence rank 6 (LoJ). LoJ class 2 for the summit; legal route Class 1, easiestYdsClass kept at 1. Route: USFS 7 mi each way; trailhead 9,263 ft (HikeArizona) or 9,287 ft (Arizona Highways); junction about 11,200 ft (SummitPost, Surgent; USFS profile chart ~11,100); gain computed ~1,940 ft net plus ~200 ft lost early (Surgent) = ~2,140; trip sources 2,145-2,400. Time 7 hours from one trip report (Surgent, 2000). Camping setbacks from the 2010 USFS trail guide. AZ 273 winter gate at the reservation boundary 5.48 mi from AZ 260 (Wikipedia) with the trailhead 7.6 mi in (USFS); ADOT closure dates late Dec to mid-Apr 2016-2025. Wheeler 1873 / Mount Thomas naming not used (uncited and contradicted). Greer Fire closure order 03-01-25-06-001 expired 2025-09-30; no current alert names the Baldy trails (2026-12-16). Hero image: U.S. Forest Service webcam, public domain (Commons File:Mount_Baldy_Arizona.jpg, date unknown, uploaded 2007), 1080 px original upscaled. Confirm road status, fire restrictions and the closure before travel."
+    }
   }
 ]

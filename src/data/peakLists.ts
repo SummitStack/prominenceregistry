@@ -5,26 +5,55 @@ import {
   NEW_ENGLAND_FIFTY_FINEST_TITLE,
   newEnglandFiftyFinest,
 } from './lists/newEnglandFiftyFinest';
+import { buildTop100Copy, type ListCopy } from './lists/top100Method';
 
 export type PeakListDefinition = {
   slug: string;
   title: string;
   description: string;
   getPeaks: () => Peak[];
+  /** Optional intro and method copy shown on the list page. */
+  buildCopy?: (peaks: Peak[]) => ListCopy;
 };
 
 export function getPublishedPeaks(): Peak[] {
   return peaks.filter((peak) => peak.published === true);
 }
 
-export function getAllPeaksByProminence(): Peak[] {
-  return [...peaks].sort((a, b) => b.prominence - a.prominence);
+/**
+ * Registry order: every peak in peaks.json sorted by clean prominence, highest
+ * first. Ties break on higher elevation, then name, so the order never depends
+ * on where a record sits in peaks.json.
+ */
+export function compareByProminence(a: Peak, b: Peak): number {
+  return (
+    b.prominence - a.prominence ||
+    b.elevation - a.elevation ||
+    a.name.localeCompare(b.name)
+  );
 }
 
+export function getAllPeaksByProminence(): Peak[] {
+  return [...peaks].sort(compareByProminence);
+}
+
+let registryRankCache: Map<string, number> | null = null;
+
+/**
+ * The one registry rank per peak. Every page that shows a peak's rank (peak
+ * page badge, home table, list pages, ItemList positions) reads it from here.
+ */
 export function getProminenceRankBySlug(): Map<string, number> {
-  return new Map(
-    getAllPeaksByProminence().map((peak, index) => [peak.slug, index + 1])
-  );
+  if (!registryRankCache) {
+    registryRankCache = new Map(
+      getAllPeaksByProminence().map((peak, index) => [peak.slug, index + 1])
+    );
+  }
+  return registryRankCache;
+}
+
+export function getRegistryRank(slug: string): number | undefined {
+  return getProminenceRankBySlug().get(slug);
 }
 
 export function getLower48Ultras(): Peak[] {
@@ -61,6 +90,7 @@ export const peakListDefinitions: PeakListDefinition[] = [
     description:
       'The 100 most prominent peaks in the contiguous United States, ranked by clean topographic prominence.',
     getPeaks: getLower48Top100Prominence,
+    buildCopy: buildTop100Copy,
   },
   {
     slug: 'california-top-25-prominence-peaks',

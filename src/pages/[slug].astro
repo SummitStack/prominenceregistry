@@ -16,6 +16,7 @@ import { getPeakHeroImageUrl } from '../lib/schema-generator';
 import { buildPeakSeoDescription, buildPeakSeoTitle } from '../lib/seoMeta';
 import { buildPeakPageStructuredData } from '../lib/peakStructuredData';
 import { getNearbyPeaksForPeak } from '../utils/nearbyPeaks';
+import { getRegistryRank } from '../data/peakLists';
 
 export const prerender = true;
 
@@ -199,7 +200,7 @@ const displaySeason = season ?? 'June-September';
 
 const nearbyPeaks = getNearbyPeaksForPeak(peak, peaksData);
 
-const prominenceRank = peaksData.findIndex((p) => p.slug === peak.slug) + 1;
+const prominenceRank = getRegistryRank(peak.slug) ?? 0;
 const weatherUrl = 'weatherForecastUrl' in peak ? peak.weatherForecastUrl : null;
 const stateName = getStateName(peak.state);
 
@@ -1040,7 +1041,7 @@ const peakStructuredData =
           <div class="hero-gradient"></div>
           <div class="hero-rank">
             <span class="hero-rank-label">Rank</span>
-            <span class="hero-rank-value">{String(prominenceRank).padStart(2, '0')}</span>
+            <span class="hero-rank-value" data-registry-rank={prominenceRank}>{String(prominenceRank).padStart(2, '0')}</span>
           </div>
         </div>
       </section>
