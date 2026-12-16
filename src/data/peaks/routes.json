@@ -5404,5 +5404,164 @@
         "href": "https://fs.usda.gov/r02/psicc/alerts"
       }
     ]
+  },
+  {
+    "slug": "copper-butte",
+    "difficulty": 1,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "3–4 hours",
+    "distance": 6,
+    "distanceMin": 6,
+    "distanceMax": 6,
+    "distanceDisplay": "6 miles round-trip",
+    "gain": 1650,
+    "gainMin": 1600,
+    "gainMax": 1700,
+    "gainDisplay": "1,650 ft",
+    "season": "June-October",
+    "bestRoute": "Old Stage Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/copper-butte.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "dehydration",
+      "bears"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "water_capacity",
+      "insulating_layer",
+      "waterproof_shell",
+      "trekking_poles"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "insulating-layer",
+        "shell-jacket",
+        "trekking-poles"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "insect-repellent",
+        "compass"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "At the crest saddle, go south on the Kettle Crest Trail and take the summit spur on the left; the spur was unsigned in 2022, and the Old Stage Trail continues for miles beyond the junction. Carry water, since there is none above the saddle.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Old Stage Trail #75",
+        "description": "Trailhead directions, connecting trails and trail history from Colville National Forest.",
+        "href": "https://www.fs.usda.gov/r06/colville/recreation/trails/old-stage-75"
+      },
+      {
+        "section": "route-details",
+        "label": "Kettle Crest North Trail #13",
+        "description": "The crest trail past the summit, its trailheads and seasonal permit rules, from Colville National Forest.",
+        "href": "https://www.fs.usda.gov/r06/colville/recreation/trails/kettle-crest-north-national-recreation-13"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Colville Food Storage Order",
+        "description": "Seasonal food and attractant storage rules for the forest.",
+        "href": "https://www.fs.usda.gov/r06/colville/alerts/food-storage-order"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Colville National Forest Alerts",
+        "description": "Current forest orders, closures and fire restrictions.",
+        "href": "https://www.fs.usda.gov/r06/colville/alerts"
+      }
+    ]
+  },
+  {
+    "slug": "mount-baldy-arizona",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "7 hours",
+    "distance": 14,
+    "distanceMin": 14,
+    "distanceMax": 14,
+    "distanceDisplay": "14 miles round-trip",
+    "gain": 2100,
+    "gainMin": 2100,
+    "gainMax": 2400,
+    "gainDisplay": "2,100 ft",
+    "season": "June-October",
+    "bestRoute": "West Baldy Trail #94 (to reservation boundary)",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee. Summit closed to non-tribal members.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/mount-baldy-arizona.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "altitude-sickness",
+      "bears"
+    ],
+    "technicalRequirements": [
+      "alpine-start"
+    ],
+    "gear": [
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "shell-jacket",
+        "insulating-layer",
+        "trekking-poles"
+      ],
+      "secondary": [
+        "sunscreen",
+        "sunglasses",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "The summit of Mount Baldy is on the Fort Apache Indian Reservation and is closed to all non-tribal members by the White Mountain Apache Tribal Council. The public route ends where the West Baldy and East Baldy trails meet near the reservation boundary, about half a mile short of the top.",
+    "hasSafetyNote": true,
+    "safetyNote": "Turn back at the East Baldy junction; the summit beyond is closed reservation land. Summer thunderstorms build quickly, so plan to be off the upper trail by about 11 a.m. in July and August.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "West Baldy Trail #94",
+        "description": "Trailhead directions, group limits and the summit closure notice from Apache-Sitgreaves National Forests.",
+        "href": "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/trails/west-baldy-trail-94"
+      },
+      {
+        "section": "route-details",
+        "label": "Mount Baldy Wilderness",
+        "description": "Designation, acreage, trails and the reservation boundary from Wilderness Connect.",
+        "href": "https://wilderness.net/visit-wilderness/?ID=372"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Winn Campground",
+        "description": "Fees, facilities and location of the campground between Sheep's Crossing and Phelps Trailhead.",
+        "href": "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/winn-campground"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Apache-Sitgreaves Alerts and Fire Restrictions",
+        "description": "Current forest orders, closures and fire restrictions.",
+        "href": "https://fs.usda.gov/r03/apache-sitgreaves/alerts"
+      }
+    ]
   }
 ]

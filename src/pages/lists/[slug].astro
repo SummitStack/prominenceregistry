@@ -9,6 +9,7 @@ import {
   peakListDefinitions,
   type PeakListDefinition,
 } from '../../data/peakLists';
+import { formatListDate } from '../../data/lists/top100Method';
 
 export function getStaticPaths() {
   return peakListDefinitions.map((definition) => ({
@@ -27,6 +28,16 @@ const prominenceRankBySlug = getProminenceRankBySlug();
 const canonical = `${SITE_URL}/lists/${definition.slug}/`;
 const title = `${definition.title} | Prominence Registry`;
 const description = definition.description;
+const listCopy = definition.buildCopy ? definition.buildCopy(peaks) : null;
+const lastCheckedDisplay = listCopy?.lastChecked ? formatListDate(listCopy.lastChecked) : null;
+
+// List rank is the peak's position in this list. Registry rank is its position
+// among every peak in the registry, the number shown on its guide page. On
+// lists that are a straight top-N of the registry the two are identical, so
+// the second column is only shown where they differ (e.g. California lists).
+const showRegistryRank = peaks.some(
+  (peak, index) => prominenceRankBySlug.get(peak.slug) !== index + 1
+);
 
 const listStates = [...new Set(peaks.map((peak) => peak.state))].sort();
 const listRanges = [...new Set(peaks.map((peak) => peak.mountainRange).filter(Boolean))].sort((a, b) =>
@@ -43,9 +54,29 @@ const listYdsClasses = [
   return order.indexOf(a) - order.indexOf(b);
 });
 
+const breadcrumbTrail = [
+  { name: 'Prominence Registry', url: `${SITE_URL}/` },
+  { name: 'Lists', url: `${SITE_URL}/lists/` },
+  { name: definition.title, url: canonical },
+];
+
+const breadcrumbStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  '@id': `${canonical}#breadcrumb`,
+  itemListElement: breadcrumbTrail.map((crumb, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: crumb.name,
+    item: crumb.url,
+  })),
+};
+
+// ListItem.position is the list rank shown in the first table column.
 const itemListStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
+  '@id': `${canonical}#list`,
   name: definition.title,
   description,
   url: canonical,
@@ -71,7 +102,8 @@ function getRankLabel(index: number): string {
   <FathomAnalytics />
   <SeoMeta title={title} description={description} canonical={canonical} />
   <OrganizationSchema />
-  <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData).replace(/</g, '\\u003c')} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData).replace(/</g, '\\u003c')} />
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -219,15 +251,54 @@ function getRankLabel(index: number): string {
     }
     .range-cell { color: #8b92a1; font-size: 13px; }
     .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; }
+    .list-intro { max-width: 760px; }
+    .list-intro p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #c0c7d1;
+      margin-bottom: 14px;
+    }
+    .list-method {
+      max-width: 760px;
+      margin: -32px 0 80px;
+    }
+    .list-method h2 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 30px;
+      color: #e0e2e8;
+      margin-bottom: 24px;
+    }
+    .list-method h3 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 19px;
+      color: #e0e2e8;
+      margin: 24px 0 8px;
+    }
+    .list-method p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #c0c7d1;
+    }
+    .list-method .updated {
+      margin-top: 24px;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      color: #8b92a1;
+    }
   </style>
 </head>
 <body>
   <main class="container">
     <section class="hero">
-      <div class="breadcrumb"><a href="/">Prominence Registry</a> / <a href="/lists/">Lists</a> / {definition.title}</div>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">{breadcrumbTrail[0].name}</a> / <a href="/lists/">{breadcrumbTrail[1].name}</a> / <span aria-current="page">{breadcrumbTrail[2].name}</span></nav>
       <div class="eyebrow">Peak List</div>
       <h1>{definition.title}</h1>
       <p class="subtitle">{definition.description}</p>
+      {listCopy && (
+        <div class="list-intro">
+          {listCopy.intro.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+      )}
 
       <div class="summary" aria-label="List summary">
         <div class="summary-card">
@@ -238,6 +309,12 @@ function getRankLabel(index: number): string {
           <div class="summary-label">Top Peak</div>
           <div class="summary-value">{peaks[0]?.name ?? '—'}</div>
         </div>
+        {listCopy?.lastChecked && lastCheckedDisplay && (
+          <div class="summary-card">
+            <div class="summary-label">Last Updated</div>
+            <div class="summary-value"><time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time></div>
+          </div>
+        )}
       </div>
     </section>
 
@@ -294,8 +371,8 @@ function getRankLabel(index: number): string {
         <table id="peakListTable">
           <thead>
             <tr>
-              <th data-sort="listRank" class="active">List Rank <span class="sort-indicator">↑</span></th>
-              <th data-sort="registryRank">Registry Rank <span class="sort-indicator"></span></th>
+              <th data-sort="listRank" class="active">{showRegistryRank ? 'List Rank' : 'Rank'} <span class="sort-indicator">↑</span></th>
+              {showRegistryRank && <th data-sort="registryRank">Registry Rank <span class="sort-indicator"></span></th>}
               <th data-sort="name">Peak <span class="sort-indicator"></span></th>
               <th data-sort="state">State <span class="sort-indicator"></span></th>
               <th data-sort="mountainRange">Range <span class="sort-indicator"></span></th>
@@ -307,9 +384,9 @@ function getRankLabel(index: number): string {
           </thead>
           <tbody id="peakListTableBody">
             {peaks.map((peak, index) => (
-              <tr data-slug={peak.slug}>
+              <tr data-slug={peak.slug} data-list-rank={index + 1} data-peak-name={peak.name}>
                 <td class="mono">{getRankLabel(index)}</td>
-                <td class="mono">#{prominenceRankBySlug.get(peak.slug)}</td>
+                {showRegistryRank && <td class="mono">#{prominenceRankBySlug.get(peak.slug)}</td>}
                 <td>
                   {peak.published === true ? (
                     <a href={`/${peak.slug}/`}>{peak.name}</a>
@@ -326,12 +403,27 @@ function getRankLabel(index: number): string {
               </tr>
             ))}
             <tr id="peakListEmptyState" class="empty-state" hidden>
-              <td colspan="9">No peaks match the current filters.</td>
+              <td colspan={showRegistryRank ? 9 : 8}>No peaks match the current filters.</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
+
+    {listCopy && listCopy.sections.length > 0 && (
+      <section class="list-method" aria-labelledby="list-method-heading">
+        <h2 id="list-method-heading">How This List Is Built</h2>
+        {listCopy.sections.map((section) => (
+          <>
+            <h3>{section.heading}</h3>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+          </>
+        ))}
+        {listCopy.lastChecked && lastCheckedDisplay && (
+          <p class="updated">Figures last checked <time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time>.</p>
+        )}
+      </section>
+    )}
   </main>
   <SiteFooter />
   <script define:vars={{ peaks, prominenceRankBySlug: Object.fromEntries(prominenceRankBySlug), totalPeaks: peaks.length }}>

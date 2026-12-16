@@ -9,6 +9,7 @@ import SeoMeta from '../components/SeoMeta.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { SITE_URL } from '../lib/constants';
 import { HOMEPAGE_META_DESCRIPTION } from '../lib/seoMeta';
+import { compareByProminence, getProminenceRankBySlug } from '../data/peakLists';
 
 const eligibleFeaturedPeaks = peaksData.filter(
   (peak) =>
@@ -16,17 +17,19 @@ const eligibleFeaturedPeaks = peaksData.filter(
     hasPeakImages(peak.slug)
 );
 const featuredPeaks = selectFeaturedPeaks(eligibleFeaturedPeaks);
-const prominenceRankBySlug = new Map(peaksData.map((peak, index) => [peak.slug, index + 1]));
-const homepageTablePeaks = peaksData.filter(
-  (peak) => peak.published === true && peak.hasRouteData === true && peak.route !== null
-);
+const prominenceRankBySlug = getProminenceRankBySlug();
+const homepageTablePeaks = peaksData
+  .filter((peak) => peak.published === true && peak.hasRouteData === true && peak.route !== null)
+  .sort(compareByProminence);
 
-const publishedPeaks = peaksData.filter(
-  (peak) =>
-    peak.published === true &&
-    typeof peak.slug === 'string' &&
-    peak.slug.length > 0
-);
+const publishedPeaks = peaksData
+  .filter(
+    (peak) =>
+      peak.published === true &&
+      typeof peak.slug === 'string' &&
+      peak.slug.length > 0
+  )
+  .sort(compareByProminence);
 
 const itemListStructuredData = {
   '@context': 'https://schema.org',
@@ -36,10 +39,12 @@ const itemListStructuredData = {
     'A ranked directory of prominent peaks in the contiguous United States, with elevation, prominence, route difficulty, and planning details.',
   url: `${SITE_URL}/`,
   numberOfItems: publishedPeaks.length,
-  itemListOrder: 'https://schema.org/ItemListOrderAscending',
-  itemListElement: publishedPeaks.map((peak, index) => ({
+  itemListOrder: 'https://schema.org/ItemListOrderDescending',
+  // position is the registry rank shown in the table and on each peak page.
+  // Unpublished peaks leave gaps, which schema.org allows.
+  itemListElement: publishedPeaks.map((peak) => ({
     '@type': 'ListItem',
-    position: index + 1,
+    position: prominenceRankBySlug.get(peak.slug),
     name: peak.name,
     url: `${SITE_URL}/${peak.slug}/`,
   })),
@@ -601,7 +606,7 @@ const itemListStructuredData = {
             </thead>
             <tbody id="tableBody">
               {homepageTablePeaks.map(peak => (
-                <tr data-slug={peak.slug}>
+                <tr data-slug={peak.slug} data-registry-rank={prominenceRankBySlug.get(peak.slug)}>
                   <td>{String(prominenceRankBySlug.get(peak.slug) ?? 0).padStart(2, '0')}</td>
                   <td><a href={`/${peak.slug}/`}>{peak.name}</a></td>
                   <td>{peak.state}</td>

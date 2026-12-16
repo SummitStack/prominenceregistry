@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 import peaksData from '../src/data/peaks';
+import { getProminenceRankBySlug, peakListDefinitions } from '../src/data/peakLists.ts';
 import { SITE_URL } from '../src/lib/constants.ts';
 import { getPeakHeroImageUrl } from '../src/lib/schema-generator.ts';
 import { buildPeakImageAlt } from '../src/utils/imageHelpers.ts';
@@ -255,6 +256,168 @@ for (const peak of peaksData) {
   if (hasBuiltPage) {
     const html = fs.readFileSync(htmlPath, 'utf8');
     validateUnpublishedPeak(peak.slug, html);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Rank consistency and list-page structured data
+// ---------------------------------------------------------------------------
+
+const registryRankBySlug = getProminenceRankBySlug();
+
+function decodeHtml(value: string): string {
+  return value
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(parseInt(code, 16)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
+function readAttributes(tag: string): Record<string, string> {
+  const attributes: Record<string, string> = {};
+  for (const match of tag.matchAll(/([\w-]+)="([^"]*)"/g)) {
+    attributes[match[1]] = decodeHtml(match[2]);
+  }
+  return attributes;
+}
+
+function rowsWithAttribute(html: string, attribute: string): Record<string, string>[] {
+  const rows: Record<string, string>[] = [];
+  for (const match of html.matchAll(/<tr\b[^>]*>/g)) {
+    const attributes = readAttributes(match[0]);
+    if (attribute in attributes) rows.push(attributes);
+  }
+  return rows;
+}
+
+// Peak pages: the hero rank badge must be the registry rank.
+for (const peak of peaksData) {
+  if (peak.published !== true) continue;
+  const htmlPath = path.join(DIST_DIR, peak.slug, 'index.html');
+  if (!fs.existsSync(htmlPath)) continue;
+  const html = fs.readFileSync(htmlPath, 'utf8');
+  const badge = html.match(/data-registry-rank="(\d+)"/);
+  const expected = registryRankBySlug.get(peak.slug);
+  if (!badge) {
+    errors.push(`[${peak.slug}] rank badge is missing data-registry-rank`);
+  } else if (Number(badge[1]) !== expected) {
+    errors.push(`[${peak.slug}] rank badge shows ${badge[1]}, registry rank is ${expected}`);
+  }
+}
+
+// Home page: table ranks and ItemList positions must both be the registry rank.
+{
+  const homePath = path.join(DIST_DIR, 'index.html');
+  if (!fs.existsSync(homePath)) {
+    errors.push('[home] missing built page at dist/index.html');
+  } else {
+    const html = fs.readFileSync(homePath, 'utf8');
+    for (const row of rowsWithAttribute(html, 'data-registry-rank')) {
+      const expected = registryRankBySlug.get(row['data-slug']);
+      if (Number(row['data-registry-rank']) !== expected) {
+        errors.push(`[home] table rank for ${row['data-slug']} is ${row['data-registry-rank']}, registry rank is ${expected}`);
+      }
+    }
+
+    const itemList = findByType(parseJsonLdBlocks(html), 'ItemList');
+    if (!itemList || !Array.isArray(itemList.itemListElement)) {
+      errors.push('[home] ItemList JSON-LD is missing');
+    } else {
+      for (const item of itemList.itemListElement as JsonObject[]) {
+        const url = typeof item.url === 'string' ? item.url : '';
+        const slug = url.replace(`${SITE_URL}/`, '').replace(/\/$/, '');
+        const expected = registryRankBySlug.get(slug);
+        if (item.position !== expected) {
+          errors.push(`[home] ItemList position for ${slug} is ${String(item.position)}, registry rank is ${expected}`);
+        }
+      }
+    }
+  }
+}
+
+// List pages: ItemList and BreadcrumbList must match what the page shows.
+for (const definition of peakListDefinitions) {
+  const label = `lists/${definition.slug}`;
+  const htmlPath = path.join(DIST_DIR, 'lists', definition.slug, 'index.html');
+  if (!fs.existsSync(htmlPath)) {
+    errors.push(`[${label}] missing built page`);
+    continue;
+  }
+
+  const html = fs.readFileSync(htmlPath, 'utf8');
+  const blocks = parseJsonLdBlocks(html);
+  const canonical = `${SITE_URL}/lists/${definition.slug}/`;
+  const listPeaks = definition.getPeaks();
+  const rows = rowsWithAttribute(html, 'data-list-rank');
+
+  if (rows.length !== listPeaks.length) {
+    errors.push(`[${label}] table has ${rows.length} ranked rows, expected ${listPeaks.length}`);
+  }
+
+  const itemList = findByType(blocks, 'ItemList');
+  if (!itemList) {
+    errors.push(`[${label}] ItemList JSON-LD is missing`);
+  } else {
+    const items = Array.isArray(itemList.itemListElement)
+      ? (itemList.itemListElement as JsonObject[])
+      : [];
+    if (itemList.url !== canonical) {
+      errors.push(`[${label}] ItemList.url must equal the canonical URL`);
+    }
+    if (itemList.numberOfItems !== items.length || items.length !== listPeaks.length) {
+      errors.push(`[${label}] ItemList.numberOfItems (${String(itemList.numberOfItems)}) must equal ${listPeaks.length} items`);
+    }
+    items.forEach((item, index) => {
+      const row = rows[index];
+      const peak = listPeaks[index];
+      if (item.position !== index + 1) {
+        errors.push(`[${label}] ItemList item ${index + 1} has position ${String(item.position)}`);
+      }
+      if (row && Number(row['data-list-rank']) !== item.position) {
+        errors.push(`[${label}] ItemList position ${String(item.position)} does not match table rank ${row['data-list-rank']}`);
+      }
+      if (row && row['data-peak-name'] !== item.name) {
+        errors.push(`[${label}] ItemList item ${index + 1} is "${String(item.name)}" but the table shows "${row['data-peak-name']}"`);
+      }
+      if (peak) {
+        const expectedUrl = peak.published === true ? `${SITE_URL}/${peak.slug}/` : undefined;
+        if (item.url !== expectedUrl) {
+          errors.push(`[${label}] ItemList item ${index + 1} url should be ${expectedUrl ?? 'absent (no guide page)'}`);
+        }
+      }
+    });
+  }
+
+  const breadcrumb = findByType(blocks, 'BreadcrumbList');
+  const expectedCrumbs = [
+    { name: 'Prominence Registry', item: `${SITE_URL}/` },
+    { name: 'Lists', item: `${SITE_URL}/lists/` },
+    { name: definition.title, item: canonical },
+  ];
+  if (!breadcrumb || !Array.isArray(breadcrumb.itemListElement)) {
+    errors.push(`[${label}] BreadcrumbList JSON-LD is missing`);
+  } else {
+    const crumbs = breadcrumb.itemListElement as JsonObject[];
+    if (crumbs.length !== expectedCrumbs.length) {
+      errors.push(`[${label}] BreadcrumbList must have ${expectedCrumbs.length} items`);
+    }
+    expectedCrumbs.forEach((expected, index) => {
+      const crumb = crumbs[index];
+      if (!crumb) return;
+      if (crumb.position !== index + 1 || crumb.name !== expected.name || crumb.item !== expected.item) {
+        errors.push(`[${label}] BreadcrumbList item ${index + 1} must be ${expected.name} <${expected.item}>`);
+      }
+    });
+    const visible = html.match(/<nav class="breadcrumb"[^>]*>([\s\S]*?)<\/nav>/);
+    const visibleText = visible ? decodeHtml(visible[1].replace(/<[^>]+>/g, '')) : '';
+    for (const expected of expectedCrumbs) {
+      if (!visibleText.includes(expected.name)) {
+        errors.push(`[${label}] visible breadcrumb is missing "${expected.name}"`);
+      }
+    }
   }
 }
 
