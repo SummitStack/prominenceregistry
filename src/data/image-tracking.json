@@ -523,6 +523,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mount_Katahdin_-_Abol_Bridge.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "matterhorn-nevada",
+      "name": "Matterhorn",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:2013-08-15_13_33_29_View_of_the_Matterhorn_from_the_summit_of_Jarbidge_Peak.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }
