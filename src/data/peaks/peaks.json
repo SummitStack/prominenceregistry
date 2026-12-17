@@ -965,14 +965,14 @@
     "slug": "matterhorn-nevada",
     "name": "Matterhorn",
     "state": "NV",
-    "elevation": 10843,
-    "prominence": 4688,
-    "latitude": 41.8107,
-    "longitude": -115.3745,
-    "isolation": 60.4,
+    "elevation": 10850,
+    "prominence": 4694,
+    "latitude": 41.81077,
+    "longitude": -115.37425,
+    "isolation": 60.9,
     "mountainRange": "Jarbidge Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "scotchman-peak",

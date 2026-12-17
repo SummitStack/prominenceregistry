@@ -5737,5 +5737,85 @@
         "href": "https://reservation.baxterstatepark.org/"
       }
     ]
+  },
+  {
+    "slug": "matterhorn-nevada",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "6–10 hours",
+    "distance": 9,
+    "distanceMin": 8.6,
+    "distanceMax": 9,
+    "distanceDisplay": "9 miles round-trip",
+    "gain": 4200,
+    "gainMin": 4000,
+    "gainMax": 4350,
+    "gainDisplay": "4,200 ft",
+    "season": "July-September",
+    "bestRoute": "Dry Gulch",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/matterhorn-nevada.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "exposure",
+      "lightning-exposure",
+      "whiteout-conditions",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav",
+      "rock-scrambling-loose",
+      "alpine-start"
+    ],
+    "gear": [
+      "trekking_poles",
+      "water_capacity",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "shell-jacket",
+        "insulating-layer"
+      ],
+      "secondary": [
+        "trekking-poles",
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Jarbidge sits at the end of long back roads. From Rogerson, Idaho, on US 93 it is about 63 miles, the last 18 unpaved but usually open all year. The route from Elko over Elko County Roads 746 and 748 via Charleston gets no winter maintenance and is often closed from late fall into early summer. South of town the last stretch to the end of the road has stream crossings and washouts that need high clearance or four-wheel drive, and many parties park short and walk.",
+    "hasSafetyNote": true,
+    "safetyNote": "The final climb is on steep, loose talus on the south side, and the north and northeast faces drop off in cliffs. No running water is reported above Dry Gulch; carry and treat water from the canyon, and be off the open crest before afternoon thunderstorms.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Mountain City-Ruby Mountains-Jarbidge Ranger District",
+        "description": "Humboldt-Toiyabe National Forest district page for the Jarbidge Wilderness.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/mountain-city-ruby-mountains-jarbidge-ranger-district"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Pine Creek Campground",
+        "description": "Free Forest Service campground in Jarbidge Canyon, the closest to the end of the road.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/pine-creek-campground-jarbidge"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Humboldt-Toiyabe Camping Limit Order",
+        "description": "Forest-wide limit of 14 days of camping in any 30 consecutive days.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-forest-wide"
+      }
+    ]
   }
 ]

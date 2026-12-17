@@ -1197,5 +1197,22 @@
       ],
       "notes": "Elevation: published value 5,267 ft (LiDAR, ListsOfJohn); USGS map 5,268 ft; Wikipedia/AMC/Maine atlas 5,269 ft; prior registry value 5,270 ft. Prominence: published value 4,295 ft (LiDAR; key col 972 ft at 46.1845, -69.3714); map-based 4,293 ft; prior registry value 4,293 ft. Isolation 158.41 mi (ListsOfJohn; prior 158.3), line parent Mount Adams. Maine high point and highest prominence in Maine (ListsOfJohn). Route: Hunt Trail (Appalachian Trail) 5.2 mi one way (ATC, Friends of Baxter, BDN), 4,188 ft gain (BDN), trailhead about 1,118 ft (GNIS), Class 2 (ListsOfJohn; some reports call the Hunt Spur Class 3), 8-12 hours (Friends of Baxter). Landmark mileages from BDN. Access: Katahdin Trailhead Pass rules from baxterstatepark.org/general-info (June-October, 2 per calendar month, 7 a.m. Togue Pond Gate); $10 pass, $20 non-resident entry and $38 tent sites from 2025 schedule (BDN Jan 2025, ATC); Sept 2026 BSPA proposal to raise non-resident entry by $5 and camping 5% not confirmed adopted. Birches and long-distance permit from baxterstatepark.org/general-info/the-at and ATC. History: Turner 1804 (AMC), Thoreau 1846 (Maine Woods), Baxter purchase 1930 and gift 1931 (Maine SOS), park 209,644 acres (Maine SOS). Geology: Katahdin Granite, Middle Devonian (USGS Geolex). Hero image: Michael Sipos, Wikimedia Commons, CC BY-SA 4.0, credited in the page footnote. Check trail status and fees with Baxter State Park before any trip."
     }
+  },
+  {
+    "slug": "matterhorn-nevada",
+    "dataSource": "Humboldt-Toiyabe National Forest, USGS, ListsOfJohn, wilderness.net, US Fish and Wildlife Service, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-17",
+      "checkedAgainst": [
+        "Humboldt-Toiyabe National Forest",
+        "USGS",
+        "ListsOfJohn",
+        "wilderness.net",
+        "US Fish and Wildlife Service",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 10,850 ft (LiDAR, ListsOfJohn); USGS map 10,838 ft; prior registry value 10,843 ft (Wikipedia, NAVD88). Prominence: published value 4,694 ft (LiDAR; key col 6,156 ft LiDAR at 41.20363 N 114.66265 W, about 56 mi SE); map-based 4,688 ft; prior registry value 4,688 ft; Wikipedia 4,678 ft. Isolation 60.91 mi (ListsOfJohn; prior registry value 60.4). Nevada prominence rank 15 (ListsOfJohn). Highpoint of the Jarbidge Mountains and Jarbidge Wilderness; not the Elko County high point (Ruby Dome). Wilderness: 64,667 acres designated Sep 3, 1964, 48,500 added Dec 5, 1989, 113,167 total (wilderness.net). Geology: Jarbidge Rhyolite, middle Miocene, type locality Jarbidge River valley (USGS Geolex; Coats 1964, USGS Bulletin 1141-M, which also maps glacial cirques at the heads of Cougar Creek and the East Fork Jarbidge). Bull trout: Jarbidge River population listed threatened (USFWS, 1999). Route: Dry Gulch from the end of the road (~6,680 ft GPS, SummitPost; 41.82248 N 115.41564 W) via the Jarbidge River trail to Dry Gulch (GNIS point 7,214 ft), then the ridge south of the gulch to the Matterhorn-Cougar saddle (scgrant climbers' log, Nov 2014; single source) and north on the crest. About 4.3 mi one way, over 4,000 ft gain (SummitPost page); about 9 mi round trip (Dean log, Sep 2010). Time 6-10 hours is Adam Helman's figure for the steeper north-side line from the same drainage (SummitPost calls it the Snowslide Gulch route); no Dry Gulch party gives a time. Class 2 (ListsOfJohn, Wikipedia); Dean (2010) reported a short class 3 move at the summit rocks. Saddle-to-summit conditions (stunted whitebark pine, boulder fields) come from crest traversers (snwburd, Stavislost 2022, utahjimk 2013). Access: road conditions south of Jarbidge from SummitPost (Helman log, ~2010-2013), snwburd (page 2019) and Stavislost (July 2022); no current USFS road status found. Rogerson and Elko road details from Wikipedia (citing Nevada Landmarks, 2013) and Nevada Magazine (2013). Campgrounds: USFS pages updated Nov 4, 2026 (free, vault toilets, no potable water, June-October). Camping limit: forest-wide order 04-17-24-04 (14 days in 30, through Apr 8, 2029). No Jarbidge-specific rules found on group size, setbacks, campfires or food storage. Hero image: Famartin, Wikimedia Commons, CC BY-SA 3.0, 858 px original (upscaled, soft), credited in the page footnote."
+    }
   }
 ]
