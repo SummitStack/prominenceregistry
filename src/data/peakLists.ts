@@ -6,6 +6,12 @@ import {
   newEnglandFiftyFinest,
 } from './lists/newEnglandFiftyFinest';
 import { buildTop100Copy, type ListCopy } from './lists/top100Method';
+import {
+  ULTRAS_BY_JUT_DESCRIPTION,
+  ULTRAS_BY_JUT_SLUG,
+  ULTRAS_BY_JUT_TITLE,
+  ultrasByJut,
+} from './lists/ultrasByJut';
 
 export type PeakListDefinition = {
   slug: string;
@@ -125,6 +131,12 @@ export const curatedPeakLists: CuratedPeakList[] = [
     title: NEW_ENGLAND_FIFTY_FINEST_TITLE,
     description: NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION,
     peakCount: newEnglandFiftyFinest.length,
+  },
+  {
+    slug: ULTRAS_BY_JUT_SLUG,
+    title: ULTRAS_BY_JUT_TITLE,
+    description: ULTRAS_BY_JUT_DESCRIPTION,
+    peakCount: ultrasByJut.length,
   },
 ];
 
