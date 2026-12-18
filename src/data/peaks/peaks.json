@@ -2273,5 +2273,18 @@
     "mountainRange": "West Great Basin Ranges",
     "easiestYdsClass": null,
     "published": false
+  },
+  {
+    "slug": "mount-lafayette",
+    "name": "Mount Lafayette",
+    "state": "NH",
+    "elevation": 5244,
+    "prominence": 3335,
+    "latitude": 44.16066,
+    "longitude": -71.64441,
+    "isolation": 18.5,
+    "mountainRange": "Franconia Range",
+    "easiestYdsClass": "1",
+    "published": true
   }
 ]
