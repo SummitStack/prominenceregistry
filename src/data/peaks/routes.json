@@ -5817,5 +5817,84 @@
         "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-forest-wide"
       }
     ]
+  },
+  {
+    "slug": "mount-lafayette",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "6–9 hours",
+    "distance": 8.9,
+    "distanceMin": 8,
+    "distanceMax": 8.9,
+    "distanceDisplay": "8.9 miles round-trip",
+    "gain": 3900,
+    "gainMin": 3500,
+    "gainMax": 3900,
+    "gainDisplay": "3,900 ft",
+    "season": "June-October",
+    "bestRoute": "Franconia Ridge Loop",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit, registration or fee required. Lafayette Place parking is free but limited.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/mount-lafayette.jpg",
+    "hazards": [
+      "hypothermia",
+      "wind-extreme-weather",
+      "lightning-exposure",
+      "whiteout-conditions"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "trekking_poles",
+      "waterproof_shell",
+      "insulating_layer",
+      "insulating_hat"
+    ],
+    "requiredGear": {
+      "priority": [
+        "shell-jacket",
+        "insulating-layer",
+        "insulating-hat",
+        "trekking-poles"
+      ],
+      "secondary": [
+        "gloves",
+        "microspikes"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "As of September 22, 2026, the Falling Waters Trail follows a relocated route, and Cloudland Falls is now reached by a short spur. The mileages on this page predate the relocation, and the new line may not yet appear on online maps. Parking at Lafayette Place is limited to two small lots that fill early, and parking along I-93 is illegal. On summer and fall weekends in 2026, a $5 shuttle ran from the Cannon Mountain Aerial Tramway lot.",
+    "hasSafetyNote": true,
+    "safetyNote": "The 1.7 miles of crest between Little Haystack and Lafayette have no shelter. Check the Mount Washington Observatory Higher Summits Forecast before starting, and carry a headlamp and warm layers even in summer.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Franconia Notch State Park",
+        "description": "Trailhead access, park rules and dog policy from New Hampshire State Parks.",
+        "href": "https://www.nhstateparks.org/find-parks-trails/franconia-notch-state-park"
+      },
+      {
+        "section": "route-details",
+        "label": "Hiker Parking at Cannon Mountain",
+        "description": "Overflow parking and the weekend hiker shuttle to Lafayette Place.",
+        "href": "https://www.cannonmt.com/the-notch/hiker-parking"
+      },
+      {
+        "section": "permits-camping",
+        "label": "AMC Greenleaf Hut",
+        "description": "Season dates and reservations for the hut below the summit.",
+        "href": "https://www.outdoors.org/lodging-camping/huts/greenleaf"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Liberty Springs Tentsite",
+        "description": "White Mountain National Forest tentsite on the Appalachian Trail south of the ridge.",
+        "href": "https://www.fs.usda.gov/r09/whitemountain/recreation/liberty-springs-tentsite"
+      }
+    ]
   }
 ]
