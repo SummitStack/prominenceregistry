@@ -1,0 +1,355 @@
+---
+import FathomAnalytics from '../../components/FathomAnalytics.astro';
+import OrganizationSchema from '../../components/OrganizationSchema.astro';
+import SeoMeta from '../../components/SeoMeta.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import { SITE_URL } from '../../lib/constants';
+import peaksData from '../../data/peaks';
+import {
+  ULTRAS_BY_JUT_DESCRIPTION,
+  ULTRAS_BY_JUT_SLUG,
+  ULTRAS_BY_JUT_TITLE,
+  ultrasByJut,
+} from '../../data/lists/ultrasByJut';
+import { getCardImage } from '../../utils/imageHelpers';
+
+const canonical = `${SITE_URL}/lists/${ULTRAS_BY_JUT_SLUG}/`;
+const title = `${ULTRAS_BY_JUT_TITLE} | Prominence Registry`;
+const description = ULTRAS_BY_JUT_DESCRIPTION;
+
+const peaksBySlug = new Map(peaksData.map((peak) => [peak.slug, peak]));
+const M_TO_FT = 3.28084;
+const M_PER_MI = 1609.344;
+
+const rows = ultrasByJut.map((entry, index) => {
+  const peak = peaksBySlug.get(entry.slug);
+  if (!peak) throw new Error(`ultrasByJut: no peak record for ${entry.slug}`);
+  const riseFt = Math.round((entry.riseM * M_TO_FT) / 10) * 10;
+  const distanceMi =
+    entry.baseDistanceM === null ? null : (entry.baseDistanceM / M_PER_MI).toFixed(1);
+  const baseSentence =
+    distanceMi === null
+      ? `Its base lies to the ${entry.baseDirection}, where the summit stands about ${riseFt.toLocaleString('en-US')} ft higher on a ${entry.baseAngle.toFixed(1)}° sight line.`
+      : `Its base lies ${distanceMi} mi to the ${entry.baseDirection}, where the summit stands about ${riseFt.toLocaleString('en-US')} ft higher on a ${entry.baseAngle.toFixed(1)}° sight line.`;
+  return {
+    ...entry,
+    rank: index + 1,
+    name: peak.name,
+    state: peak.state,
+    range: peak.mountainRange,
+    elevation: peak.elevation,
+    href: peak.published === true ? `/${peak.slug}/` : null,
+    riseFt,
+    distanceMi,
+    baseSentence,
+    image: getCardImage(peak.slug, {
+      alt: peak.name,
+      lazy: index >= 4,
+      sizes: '(max-width: 640px) 100vw, 200px',
+    }),
+  };
+});
+
+const rankOf = (slug: string) => rows.find((row) => row.slug === slug);
+const top = rows[0];
+const whitney = rankOf('mount-whitney');
+const elbert = rankOf('mount-elbert');
+const kings = rankOf('kings-peak');
+const steepest = [...rows].sort((a, b) => b.baseAngle - a.baseAngle)[0];
+const linkedCount = rows.filter((row) => row.href).length;
+
+function ordinal(n: number): string {
+  const mod100 = n % 100;
+  if (mod100 >= 11 && mod100 <= 13) return `${n}th`;
+  const suffixes = ['th', 'st', 'nd', 'rd'];
+  const suffix = suffixes[n % 10] ?? 'th';
+  return `${n}${suffix}`;
+}
+
+const breadcrumbTrail = [
+  { name: 'Prominence Registry', url: `${SITE_URL}/` },
+  { name: 'Lists', url: `${SITE_URL}/lists/` },
+  { name: ULTRAS_BY_JUT_TITLE, url: canonical },
+];
+
+const breadcrumbStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  '@id': `${canonical}#breadcrumb`,
+  itemListElement: breadcrumbTrail.map((crumb, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: crumb.name,
+    item: crumb.url,
+  })),
+};
+
+// ListItem.position is the jut rank shown on each row.
+const itemListStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  '@id': `${canonical}#list`,
+  name: ULTRAS_BY_JUT_TITLE,
+  description,
+  url: canonical,
+  numberOfItems: rows.length,
+  itemListOrder: 'https://schema.org/ItemListOrderDescending',
+  itemListElement: rows.map((row) => ({
+    '@type': 'ListItem',
+    position: row.rank,
+    name: row.name,
+    ...(row.href ? { url: `${SITE_URL}${row.href}` } : {}),
+  })),
+};
+
+function getRankLabel(rank: number): string {
+  return String(rank).padStart(2, '0');
+}
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <FathomAnalytics />
+  <SeoMeta title={title} description={description} canonical={canonical} />
+  <OrganizationSchema />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData)} />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #0f1419; color: #f0f1f3; font-family: system-ui; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 64px 0 40px; }
+    .breadcrumb { margin-bottom: 32px; font-size: 14px; color: #8b92a1; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64b5f6;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 52px;
+      line-height: 1.05;
+      margin-bottom: 20px;
+      color: #e0e2e8;
+    }
+    .subtitle {
+      max-width: 760px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #c0c7d1;
+      margin-bottom: 24px;
+    }
+    .intro { max-width: 760px; margin-top: 8px; }
+    .intro p { font-size: 16px; line-height: 1.7; color: #c0c7d1; }
+    .intro p + p { margin-top: 16px; }
+    .summary { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
+    .summary-card {
+      background: #1a1f27;
+      border: 1px solid #2a3139;
+      border-radius: 10px;
+      padding: 16px 20px;
+      min-width: 160px;
+    }
+    .summary-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #8b92a1;
+      margin-bottom: 6px;
+    }
+    .summary-value {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      color: #64b5f6;
+      font-size: 18px;
+    }
+    a { color: #64b5f6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .ranked { margin-bottom: 64px; }
+    .ranked h2, .notes h2 {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 30px;
+      color: #e0e2e8;
+      margin-bottom: 8px;
+    }
+    .ranked-desc { color: #8b92a1; font-size: 14px; margin-bottom: 20px; }
+    .jut-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .jut-row {
+      display: grid;
+      grid-template-columns: 56px 200px 1fr auto;
+      gap: 20px;
+      align-items: center;
+      background: #1a1f27;
+      border: 1px solid #2a3139;
+      border-radius: 12px;
+      padding: 14px 20px 14px 14px;
+    }
+    .jut-row:hover { border-color: #3a4552; }
+    .jut-rank {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 22px;
+      color: #64b5f6;
+      text-align: center;
+    }
+    .jut-thumb {
+      position: relative;
+      display: block;
+      width: 200px;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #0f1419;
+    }
+    .jut-thumb-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4a5361;
+      font-size: 12px;
+    }
+    .jut-body { min-width: 0; }
+    .jut-name {
+      font-family: 'Hanken Grotesk', system-ui, sans-serif;
+      font-size: 20px;
+      color: #e0e2e8;
+      margin-bottom: 4px;
+    }
+    .jut-meta {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      color: #8b92a1;
+      margin-bottom: 8px;
+    }
+    .jut-desc { font-size: 14px; line-height: 1.6; color: #c0c7d1; }
+    .jut-value { text-align: right; white-space: nowrap; }
+    .jut-value-ft {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 20px;
+      color: #e0e2e8;
+    }
+    .jut-value-m {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      color: #8b92a1;
+      margin-top: 2px;
+    }
+    .jut-value-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #8b92a1;
+      margin-bottom: 2px;
+    }
+    .notes { max-width: 760px; padding: 0 0 80px; }
+    .notes h2 { font-size: 26px; margin-bottom: 16px; }
+    .notes p { font-size: 15px; line-height: 1.7; color: #c0c7d1; }
+    .notes p + p { margin-top: 14px; }
+    @media (max-width: 760px) {
+      h1 { font-size: 38px; }
+      .jut-row {
+        grid-template-columns: 40px 1fr auto;
+        grid-template-areas:
+          'rank thumb thumb'
+          'body body value';
+        gap: 12px 14px;
+        padding: 14px;
+      }
+      .jut-rank { grid-area: rank; font-size: 18px; align-self: start; }
+      .jut-thumb { grid-area: thumb; width: 100%; }
+      .jut-body { grid-area: body; }
+      .jut-value { grid-area: value; align-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">{breadcrumbTrail[0].name}</a> / <a href="/lists/">{breadcrumbTrail[1].name}</a> / <span aria-current="page">{breadcrumbTrail[2].name}</span></nav>
+      <div class="eyebrow">Peak List</div>
+      <h1>{ULTRAS_BY_JUT_TITLE}</h1>
+      <p class="subtitle">{description}</p>
+
+      <div class="intro">
+        <p>
+          Jut measures how imposing a summit looks from the ground. Kai Xu, then a Yale undergraduate, defined it in a 2022 paper as a companion to elevation and prominence, which describe how high a peak stands but not how steeply it rises. For each point on the surrounding terrain, jut takes the summit's height above that point and multiplies it by the sine of the angle of the sight line to the top. The point with the largest result is the peak's base, the place where the summit appears most dominant, and that largest result is the peak's jut.
+        </p>
+        <p>
+          Because the angle counts, a large rise spread over many miles and a short cliff close at hand both score lower than a large rise packed into a short distance. That is why jut tracks how dramatic a mountain looks better than height does. {top.name} leads the 57 ultras with {top.jutFt.toLocaleString('en-US')} ft of jut, rising about {top.riseFt.toLocaleString('en-US')} ft above a base {top.distanceMi} mi away. {whitney && `Mount Whitney, the highest of the 57, ranks ${ordinal(whitney.rank)}`}{elbert && `, Mount Elbert ranks ${ordinal(elbert.rank)}`}{kings && `, and Kings Peak, the highest point in Utah, ranks ${ordinal(kings.rank)}`}. The figures come from PeakJut, Xu's published database, and are computed from a digital elevation model, so they are approximate and peaks with close values may trade places.
+        </p>
+      </div>
+
+      <div class="summary" aria-label="List summary">
+        <div class="summary-card">
+          <div class="summary-label">Peaks</div>
+          <div class="summary-value">{rows.length}</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Most Jut</div>
+          <div class="summary-value">{top.name} · {top.jutFt.toLocaleString('en-US')} ft</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Steepest Base Angle</div>
+          <div class="summary-value">{steepest.name} · {steepest.baseAngle.toFixed(1)}°</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ranked" aria-labelledby="ranked-heading">
+      <h2 id="ranked-heading">Ranked by Jut</h2>
+      <p class="ranked-desc">Jut in feet, with PeakJut's meter value below. Each photo and name links to the peak's guide page.</p>
+      <ol class="jut-list">
+        {rows.map((row) => (
+          <li class="jut-row" data-list-rank={row.rank} data-peak-name={row.name}>
+            <div class="jut-rank">{getRankLabel(row.rank)}</div>
+            {row.image ? (
+              row.href ? (
+                <a class="jut-thumb" href={row.href} tabindex="-1" aria-hidden="true">
+                  <Fragment set:html={row.image} />
+                </a>
+              ) : (
+                <div class="jut-thumb"><Fragment set:html={row.image} /></div>
+              )
+            ) : (
+              <div class="jut-thumb jut-thumb-placeholder">No photo</div>
+            )}
+            <div class="jut-body">
+              <h3 class="jut-name">{row.href ? <a href={row.href}>{row.name}</a> : row.name}</h3>
+              <p class="jut-meta">{row.state} · {row.range} · {row.elevation.toLocaleString('en-US')} ft</p>
+              <p class="jut-desc">{row.note} {row.baseSentence}</p>
+            </div>
+            <div class="jut-value">
+              <div class="jut-value-label">Jut</div>
+              <div class="jut-value-ft">{row.jutFt.toLocaleString('en-US')} ft</div>
+              <div class="jut-value-m">{row.jutM.toLocaleString('en-US')} m</div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-heading">
+      <h2 id="notes-heading">About the Figures</h2>
+      <p>
+        Jut is defined in Kai Xu, "Beyond Elevation: New Metrics to Quantify the Relief of Mountains and Surfaces of Any Terrestrial Body" (arXiv 2208.01600, 2022). Values on this page were read from PeakJut search results in December 2026. PeakJut computes them on the MERIT digital elevation model, and its search results use model elevations rather than surveyed ones, so the meter values here can differ by tens of meters from a calculation based on a surveyed summit. Rise and base distance are PeakJut's figures, with feet and miles converted here.
+      </p>
+      <p>
+        Published figures elsewhere agree with PeakJut where they overlap: National Geographic (2025) gives Grand Teton 3,462 ft of jut, and the Flathead Beacon (2025) gives Mount Cleveland 3,465 ft and McDonald Peak 2,830 ft. National Geographic gives Mount Elbert 1,412 ft against PeakJut's 1,411 ft. The other values have no second published source.
+      </p>
+      <p>
+        PeakJut lists some subsidiary summits as separate entries, and this list uses the entry for each peak's named summit. For Mount Rainier that is the Mount Rainier entry at 1,249 m; PeakJut's entries for Point Success (1,332 m) and Liberty Cap (1,265 m) score higher, and Columbia Crest scores 1,241 m. Folly Peak, a subsidiary summit of San Jacinto Peak, scores 1,070 m. Mount Olympus's model elevation is well below its surveyed 7,980 ft, so its jut is likely understated. Borah Peak and She-Devil share 604 m and are ordered by their foot values.
+      </p>
+      <p>
+        Photos are the hero images from each peak's guide page. {linkedCount === rows.length ? `All ${rows.length} peaks have` : `${linkedCount} of ${rows.length} peaks have`} a full Prominence Registry guide.
+      </p>
+    </section>
+  </main>
+  <SiteFooter />
+</body>
+</html>
