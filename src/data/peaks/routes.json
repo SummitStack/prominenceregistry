@@ -5826,12 +5826,12 @@
     "daysMax": 1,
     "daysDisplay": "6–9 hours",
     "distance": 8.9,
-    "distanceMin": 8,
+    "distanceMin": 8.3,
     "distanceMax": 8.9,
     "distanceDisplay": "8.9 miles round-trip",
     "gain": 3900,
     "gainMin": 3500,
-    "gainMax": 3900,
+    "gainMax": 4150,
     "gainDisplay": "3,900 ft",
     "season": "June-October",
     "bestRoute": "Franconia Ridge Loop",
@@ -5867,9 +5867,9 @@
       ]
     },
     "hasCallout": true,
-    "callout": "As of September 22, 2026, the Falling Waters Trail follows a relocated route, and Cloudland Falls is now reached by a short spur. The mileages on this page predate the relocation, and the new line may not yet appear on online maps. Parking at Lafayette Place is limited to two small lots that fill early, and parking along I-93 is illegal. On summer and fall weekends in 2026, a $5 shuttle ran from the Cannon Mountain Aerial Tramway lot.",
+    "callout": "As of September 22, 2026, the Falling Waters Trail follows a relocated route, and Cloudland Falls is now reached by a short spur. The mileages on this page predate the relocation, no updated total has been published, and the new line may not yet appear on online maps or phone apps. Parking at Lafayette Place is limited to two small lots that fill early, and parking along I-93 is illegal. On summer and fall weekends in 2026, a $5 shuttle ran from the Cannon Mountain Aerial Tramway lot.",
     "hasSafetyNote": true,
-    "safetyNote": "The 1.7 miles of crest between Little Haystack and Lafayette have no shelter. Check the Mount Washington Observatory Higher Summits Forecast before starting, and carry a headlamp and warm layers even in summer.",
+    "safetyNote": "The 1.7 miles of crest between Little Haystack and Lafayette have no shelter or water. Check the Mount Washington Observatory Higher Summits Forecast before starting, carry a paper map and a headlamp, and bring warm layers even in summer.",
     "relatedLinks": [
       {
         "section": "route-details",
