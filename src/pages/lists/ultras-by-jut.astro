@@ -21,6 +21,12 @@ const peaksBySlug = new Map(peaksData.map((peak) => [peak.slug, peak]));
 const M_TO_FT = 3.28084;
 const M_PER_MI = 1609.344;
 
+/** 'an' before angles read aloud with a vowel sound (8, 11, 18, 80s). */
+function angleArticle(angle: number): string {
+  const label = angle.toFixed(1);
+  return /^(8|11\.|18\.)/.test(label) ? 'an' : 'a';
+}
+
 const rows = ultrasByJut.map((entry, index) => {
   const peak = peaksBySlug.get(entry.slug);
   if (!peak) throw new Error(`ultrasByJut: no peak record for ${entry.slug}`);
@@ -29,8 +35,8 @@ const rows = ultrasByJut.map((entry, index) => {
     entry.baseDistanceM === null ? null : (entry.baseDistanceM / M_PER_MI).toFixed(1);
   const baseSentence =
     distanceMi === null
-      ? `Its base lies to the ${entry.baseDirection}, where the summit stands about ${riseFt.toLocaleString('en-US')} ft higher on a ${entry.baseAngle.toFixed(1)}° sight line.`
-      : `Its base lies ${distanceMi} mi to the ${entry.baseDirection}, where the summit stands about ${riseFt.toLocaleString('en-US')} ft higher on a ${entry.baseAngle.toFixed(1)}° sight line.`;
+      ? `Its base lies to the ${entry.baseDirection}, where the summit stands about ${riseFt.toLocaleString('en-US')} ft higher on ${angleArticle(entry.baseAngle)} ${entry.baseAngle.toFixed(1)}° sight line.`
+      : `Its base lies ${distanceMi} mi to the ${entry.baseDirection}, where the summit stands about ${riseFt.toLocaleString('en-US')} ft higher on ${angleArticle(entry.baseAngle)} ${entry.baseAngle.toFixed(1)}° sight line.`;
   return {
     ...entry,
     rank: index + 1,
