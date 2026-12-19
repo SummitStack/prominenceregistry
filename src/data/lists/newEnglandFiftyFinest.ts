@@ -26,6 +26,8 @@ export type FiftyFinestPeak = {
 
 export const NEW_ENGLAND_FIFTY_FINEST_SLUG = 'new-england-fifty-finest';
 export const NEW_ENGLAND_FIFTY_FINEST_TITLE = 'New England Fifty Finest';
+/** ISO date the list's own figures were last cross-checked. Feeds the sitemap lastmod. */
+export const NEW_ENGLAND_FIFTY_FINEST_DATA_CHECKED = '2026-12-10';
 export const NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION =
   'The 50 New England summits with the greatest topographic prominence, ranked from Mount Washington to Moxie Mountain.';
 
