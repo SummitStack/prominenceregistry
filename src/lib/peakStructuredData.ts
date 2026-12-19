@@ -1,4 +1,5 @@
 import { SITE_URL } from './constants';
+import { getOrganizationId } from './schema-generator';
 import type { Peak } from '../types/peak';
 import { buildPeakHeroAlt } from '../utils/imageHelpers';
 
@@ -115,8 +116,10 @@ export function buildPeakPageStructuredData({
     about: {
       '@id': `${peakPageUrl}#mountain`,
     },
+    // Same @id as the home page Organization, so all pages share one publisher.
     publisher: {
       '@type': 'Organization',
+      '@id': getOrganizationId(siteUrl),
       name: 'Prominence Registry',
       url: siteUrl,
     },
