@@ -44,14 +44,17 @@ export type Peak = {
 
 export const VALID_STATE_CODES = [
   'WA', 'CA', 'CO', 'AZ', 'NV', 'UT', 'WY', 'MT', 'OR', 'ID', 'NM', 'TX',
-  'NH', 'NC', 'TN', 'SD', 'ND', 'ME', 'NY',
+  'NH', 'NC', 'TN', 'SD', 'ND', 'ME', 'NY', 'VT', 'MA',
 ] as const;
 
 export type StateCode = (typeof VALID_STATE_CODES)[number];
 
-/** Schema-relevant numeric bounds (elevation in feet). */
+/**
+ * Schema-relevant numeric bounds (elevation in feet). elevationMin is a sanity
+ * floor, not a list rule: New England Fifty Finest pages go down to about 2,900 ft.
+ */
 export const SCHEMA_VALIDATION = {
-  elevationMin: 5000,
+  elevationMin: 2000,
   elevationMax: 21000,
   latitudeMin: -90,
   latitudeMax: 90,

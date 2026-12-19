@@ -2286,5 +2286,18 @@
     "mountainRange": "Franconia Range",
     "easiestYdsClass": "1",
     "published": true
+  },
+  {
+    "slug": "mount-mansfield",
+    "name": "Mount Mansfield",
+    "state": "VT",
+    "elevation": 4396,
+    "prominence": 3653,
+    "latitude": 44.54394,
+    "longitude": -72.81432,
+    "isolation": 52.04,
+    "mountainRange": "Green Mountains",
+    "easiestYdsClass": "1",
+    "published": true
   }
 ]

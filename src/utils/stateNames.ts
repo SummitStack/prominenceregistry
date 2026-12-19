@@ -16,6 +16,10 @@ const STATE_NAMES: Record<string, string> = {
   TN: 'Tennessee',
   SD: 'South Dakota',
   ND: 'North Dakota',
+  ME: 'Maine',
+  NY: 'New York',
+  VT: 'Vermont',
+  MA: 'Massachusetts',
 };
 
 export function getStateName(abbrev: string): string {

@@ -76,7 +76,7 @@ describe('validatePeakData', () => {
   });
 
   it('rejects invalid elevation', () => {
-    const result = validatePeakData({ ...validPeak, elevation: 3000 });
+    const result = validatePeakData({ ...validPeak, elevation: 1500 });
     assert.equal(result.valid, false);
     assert.ok(result.errors.some((e) => e.includes('elevation')));
   });

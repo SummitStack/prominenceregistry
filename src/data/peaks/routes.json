@@ -5990,5 +5990,84 @@
         "href": "https://www.nps.gov/glac/learn/management/compendium.htm"
       }
     ]
+  },
+  {
+    "slug": "mount-mansfield",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "4–6 hours",
+    "distance": 6.6,
+    "distanceMin": 6.4,
+    "distanceMax": 6.7,
+    "distanceDisplay": "6.6 miles round-trip",
+    "gain": 2600,
+    "gainMin": 2600,
+    "gainMax": 2600,
+    "gainDisplay": "2,600 ft",
+    "season": "June-October",
+    "bestRoute": "Sunset Ridge Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit required. Underhill State Park charges the Vermont State Parks day-use fee from Memorial Day weekend to the second Monday in October.",
+    "permitFee": "$5 per adult",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/mount-mansfield.jpg",
+    "hazards": [
+      "wind-extreme-weather",
+      "whiteout-conditions",
+      "hypothermia",
+      "lightning-exposure"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "trekking_poles",
+      "waterproof_shell",
+      "insulating_layer",
+      "insulating_hat"
+    ],
+    "requiredGear": {
+      "priority": [
+        "shell-jacket",
+        "insulating-layer",
+        "insulating-hat",
+        "trekking-poles"
+      ],
+      "secondary": [
+        "gloves",
+        "microspikes"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Underhill State Park's gate is open from the Friday of Memorial Day weekend through the second Monday in October. Outside that season, park before the gate along Mountain Road without blocking the lane; the walk adds about 0.75 mile. Vermont closes some high-elevation trails during spring mud season, typically until Memorial Day weekend, so check posted closures before an April or May hike.",
+    "hasSafetyNote": true,
+    "safetyNote": "More than half of the Sunset Ridge Trail is on open ledges with no shelter, and fog can cut visibility to a few yards. In wind, rain or fog, the Laura Cowles Trail from the same trailhead is the less exposed way up; check the mountain forecast and carry a paper map.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Underhill State Park",
+        "description": "Season, day-use hours and trail access from Vermont State Parks.",
+        "href": "https://vtstateparks.com/underhill.html"
+      },
+      {
+        "section": "route-details",
+        "label": "Green Mountain Club: Mount Mansfield trails",
+        "description": "Trail recommendations for the west and east sides of the mountain.",
+        "href": "https://www.greenmountainclub.org/hiking/hiking-recommendations/mansfield-west/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Vermont State Parks day-use fees",
+        "description": "Current day-use rates for Vermont state parks.",
+        "href": "https://vtstateparks.com/day-use.html"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Vermont's alpine zones",
+        "description": "Green Mountain Club rules for hiking above treeline on Mansfield.",
+        "href": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/"
+      }
+    ]
   }
 ]

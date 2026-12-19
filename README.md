@@ -54,7 +54,7 @@ Every peak page includes [schema.org](https://schema.org) **Mountain** and **Geo
 | Field | Source | Rule |
 | :---- | :----- | :--- |
 | `name` | `peak.name` | Non-empty string |
-| `elevation` | `peak.elevation` | 5,000–21,000 ft |
+| `elevation` | `peak.elevation` | 2,000–21,000 ft |
 | `latitude` / `longitude` | `peak.latitude`, `peak.longitude` | Valid WGS84 ranges |
 | `state` | `peak.state` | Two-letter US state code |
 | `slug` | `peak.slug` | Used for canonical URL |
@@ -66,7 +66,7 @@ Optional: `mountainRange` → `location`, `alternateName`, hero image from image
 
 ```text
 ✗ Mount Example: latitude is required and must be a number
-✗ Mount Example: elevation must be > 5000 and < 21000 (got 3000)
+✗ Mount Example: elevation must be > 2000 and < 21000 (got 1500)
 ```
 
 Peaks missing coordinates or with invalid data are **skipped** for JSON-LD (page still builds). Set `SCHEMA_STRICT=1` on prebuild to fail the build when any peak is invalid:
