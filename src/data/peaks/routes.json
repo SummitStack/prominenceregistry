@@ -6069,5 +6069,83 @@
         "href": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/"
       }
     ]
+  },
+  {
+    "slug": "mount-diablo",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "5–7 hours",
+    "distance": 13,
+    "distanceMin": 12.9,
+    "distanceMax": 13.6,
+    "distanceDisplay": "13 miles round-trip",
+    "gain": 3300,
+    "gainMin": 3250,
+    "gainMax": 3600,
+    "gainDisplay": "3,300 ft",
+    "season": "October-May",
+    "bestRoute": "Mitchell Canyon via Deer Flat",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit required. Mount Diablo State Park charges a vehicle day-use fee: $6 at the Mitchell Canyon Staging Area (cash or check) and $10 at the North Gate and South Gate entrances.",
+    "permitFee": "$6 per vehicle",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/mount-diablo.jpg",
+    "hazards": [
+      "heat-exhaustion",
+      "dehydration"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Mount Diablo State Park opens at 8 a.m. No one may enter after sunset, and the park is closed from 45 minutes after sunset until 8 a.m. The park can close entirely on days of very high fire danger, so check its status before a hot, dry-season hike.",
+    "hasSafetyNote": true,
+    "safetyNote": "There is no water between the Mitchell Canyon Staging Area and the drinking fountain at the lower summit parking lot, and the fire roads above Deer Flat carry little shade. In warm weather, start at the 8 a.m. opening and carry enough water for the full climb.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Mount Diablo State Park",
+        "description": "Hours, entrances, day-use fees and current restrictions from California State Parks.",
+        "href": "https://www.parks.ca.gov/?page_id=517"
+      },
+      {
+        "section": "route-details",
+        "label": "MDIA: Find your hike",
+        "description": "Summit hikes from Mitchell Canyon and Juniper from the Mount Diablo Interpretive Association.",
+        "href": "https://www.mdia.org/find-your-hike"
+      },
+      {
+        "section": "permits-camping",
+        "label": "MDIA: Camping",
+        "description": "Juniper, Live Oak and Junction campgrounds, sites, water and reservations.",
+        "href": "https://mdia.org/camping"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Mount Diablo Initial Point",
+        "description": "California State Parks on the 1851 survey point at the summit.",
+        "href": "https://parks.ca.gov/NewsRelease/1545"
+      }
+    ]
   }
 ]

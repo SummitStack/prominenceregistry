@@ -1510,5 +1510,23 @@
       "webp": "/images/peaks/optimized/mount-mansfield-card-300.webp",
       "jpg": "/images/peaks/optimized/mount-mansfield-card-300.jpg"
     }
+  },
+  "mount-diablo": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/mount-diablo-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/mount-diablo-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/mount-diablo-hero-768.webp",
+      "jpg": "/images/peaks/optimized/mount-diablo-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/mount-diablo-card-400.webp",
+      "jpg": "/images/peaks/optimized/mount-diablo-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/mount-diablo-card-300.webp",
+      "jpg": "/images/peaks/optimized/mount-diablo-card-300.jpg"
+    }
   }
 }
