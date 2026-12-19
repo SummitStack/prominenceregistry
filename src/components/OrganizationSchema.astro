@@ -2,17 +2,21 @@
 /**
  * Homepage Organization JSON-LD for site-wide authority signals.
  */
-import { generateOrganizationSchema } from '../lib/schema-generator';
+import { generateOrganizationSchema, generateWebSiteSchema } from '../lib/schema-generator';
 import { SITE_URL } from '../lib/constants';
 
 interface Props {
   siteUrl?: string;
+  /** Emit the WebSite node too (home page only, where Google reads the site name). */
+  includeWebSite?: boolean;
 }
 
-const { siteUrl = SITE_URL } = Astro.props;
+const { siteUrl = SITE_URL, includeWebSite = false } = Astro.props;
 const schema = generateOrganizationSchema(siteUrl);
 const jsonLd = JSON.stringify(schema);
+const webSiteJsonLd = includeWebSite ? JSON.stringify(generateWebSiteSchema(siteUrl)) : null;
 ---
 
 <!-- Organization schema: Prominence Registry -->
 <script type="application/ld+json" set:html={jsonLd} />
+{webSiteJsonLd && <script type="application/ld+json" set:html={webSiteJsonLd} />}

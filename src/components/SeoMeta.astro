@@ -8,6 +8,10 @@ interface Props {
   ogType?: 'website' | 'article';
   image?: string | null;
   ogDescription?: string;
+  /** Alt text for og:image / twitter:image. Rendered only when passed. */
+  imageAlt?: string;
+  /** Robots meta content. Rendered only when passed. */
+  robots?: string;
 }
 
 const {
@@ -17,6 +21,8 @@ const {
   ogType = 'website',
   image,
   ogDescription = description,
+  imageAlt,
+  robots,
 } = Astro.props;
 
 // Peak pages pass their own hero photo. Other pages fall back to the site
@@ -27,6 +33,7 @@ const ogImage = image ?? (ogType === 'website' ? DEFAULT_OG_IMAGE : null);
 <title>{title}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
+{robots && <meta name="robots" content={robots} />}
 <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3" />
@@ -41,7 +48,9 @@ const ogImage = image ?? (ogType === 'website' ? DEFAULT_OG_IMAGE : null);
 <meta property="og:description" content={ogDescription} />
 <meta property="og:url" content={canonical} />
 {ogImage && <meta property="og:image" content={ogImage} />}
+{ogImage && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={ogDescription} />
 {ogImage && <meta name="twitter:image" content={ogImage} />}
+{ogImage && imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}

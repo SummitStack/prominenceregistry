@@ -1,6 +1,7 @@
 import { SITE_URL } from './constants';
+import { getOrganizationId } from './schema-generator';
 import type { Peak } from '../types/peak';
-import { buildPeakImageAlt } from '../utils/imageHelpers';
+import { buildPeakHeroAlt } from '../utils/imageHelpers';
 
 export type PeakStructuredDataInput = {
   peak: Peak;
@@ -115,8 +116,10 @@ export function buildPeakPageStructuredData({
     about: {
       '@id': `${peakPageUrl}#mountain`,
     },
+    // Same @id as the home page Organization, so all pages share one publisher.
     publisher: {
       '@type': 'Organization',
+      '@id': getOrganizationId(siteUrl),
       name: 'Prominence Registry',
       url: siteUrl,
     },
@@ -128,7 +131,7 @@ export function buildPeakPageStructuredData({
     const heroImage = buildPrimaryHeroImageObject(
       peakPageUrl,
       imageUrl,
-      buildPeakImageAlt(peak.slug),
+      buildPeakHeroAlt(peak.slug),
     );
     const imageRef = { '@id': heroImage['@id'] };
 

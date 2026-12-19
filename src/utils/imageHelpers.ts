@@ -1,6 +1,7 @@
 import imageManifest from '../data/imageManifest.json';
 import peaksData from '../data/peaks';
 import { getStateName } from './stateNames';
+import { getSeoExperimentEntry } from '../lib/seoExperiment';
 
 export type ImageFormatPair = {
   webp: string;
@@ -90,6 +91,15 @@ export function buildPeakImageAlt(slug: string, fallbackAlt?: string): string {
   return `${formatAltPeakName(peak.name)} in ${getStateName(peak.state)}, ${prominenceLabel} with ${formatNumber(peak.prominence)} ft of prominence`;
 }
 
+/**
+ * Alt text for a peak page's hero photo. SEO experiment pages
+ * (src/lib/seoExperiment.ts) describe the photo itself; every other peak keeps
+ * buildPeakImageAlt. Card thumbnails always use buildPeakImageAlt.
+ */
+export function buildPeakHeroAlt(slug: string, fallbackAlt?: string): string {
+  return getSeoExperimentEntry(slug)?.heroAlt ?? buildPeakImageAlt(slug, fallbackAlt);
+}
+
 export function hasPeakImages(slug: string): boolean {
   return slug in manifest;
 }
@@ -147,7 +157,7 @@ export function getHeroImage(slug: string, options: PictureOptions): string {
   const images = manifest[slug];
   if (!images) return '';
 
-  const alt = escapeAttr(buildPeakImageAlt(slug, options.alt));
+  const alt = escapeAttr(buildPeakHeroAlt(slug, options.alt));
   const className = options.className ? ` class="${escapeAttr(options.className)}"` : '';
   const loadingAttrs = buildLoadingAttrs(options);
   const sizes =

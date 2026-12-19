@@ -4,8 +4,8 @@ import path from 'node:path';
 import peaksData from '../src/data/peaks';
 import { getProminenceRankBySlug, peakListDefinitions } from '../src/data/peakLists.ts';
 import { SITE_URL } from '../src/lib/constants.ts';
-import { getPeakHeroImageUrl } from '../src/lib/schema-generator.ts';
-import { buildPeakImageAlt } from '../src/utils/imageHelpers.ts';
+import { getOrganizationId, getPeakHeroImageUrl, getWebSiteId } from '../src/lib/schema-generator.ts';
+import { buildPeakHeroAlt } from '../src/utils/imageHelpers.ts';
 
 const DIST_DIR = path.join(process.cwd(), 'dist');
 const errors: string[] = [];
@@ -127,7 +127,7 @@ function validatePrimaryImageSchema(slug: string, blocks: JsonObject[], article:
   }
 
   const caption = imageObject.caption;
-  const expectedCaption = buildPeakImageAlt(slug);
+  const expectedCaption = buildPeakHeroAlt(slug);
   if (typeof caption !== 'string' || caption.length === 0) {
     errors.push(`[${slug}] ImageObject.caption is missing`);
   } else if (caption !== expectedCaption) {
@@ -163,6 +163,11 @@ function validatePublishedPeak(slug: string, html: string): void {
   const mountain = findByType(blocks, 'Mountain');
   const article = findByType(blocks, 'Article');
   const breadcrumb = findByType(blocks, 'BreadcrumbList');
+
+  const publisher = article?.publisher as JsonObject | undefined;
+  if (article && (!publisher || publisher['@id'] !== getOrganizationId(SITE_URL))) {
+    errors.push(`[${slug}] Article publisher must carry @id ${getOrganizationId(SITE_URL)}`);
+  }
 
   if (!mountain) {
     errors.push(`[${slug}] published page is missing Mountain JSON-LD`);
@@ -322,7 +327,37 @@ for (const peak of peaksData) {
       }
     }
 
-    const itemList = findByType(parseJsonLdBlocks(html), 'ItemList');
+    // Site name: Google reads the WebSite node on the home page.
+    const homeBlocks = parseJsonLdBlocks(html);
+    const webSite = findByType(homeBlocks, 'WebSite');
+    if (!webSite) {
+      errors.push('[home] WebSite JSON-LD is missing');
+    } else {
+      if (webSite.name !== 'Prominence Registry') errors.push('[home] WebSite name must be "Prominence Registry"');
+      if (webSite.url !== `${SITE_URL}/`) errors.push(`[home] WebSite url must be ${SITE_URL}/`);
+      if (webSite['@id'] !== getWebSiteId(SITE_URL)) errors.push(`[home] WebSite @id must be ${getWebSiteId(SITE_URL)}`);
+      const webSitePublisher = webSite.publisher as JsonObject | undefined;
+      if (!webSitePublisher || webSitePublisher['@id'] !== getOrganizationId(SITE_URL)) {
+        errors.push('[home] WebSite publisher must reference the Organization @id');
+      }
+    }
+    const organization = findByType(homeBlocks, 'Organization');
+    if (!organization || organization['@id'] !== getOrganizationId(SITE_URL)) {
+      errors.push(`[home] Organization JSON-LD with @id ${getOrganizationId(SITE_URL)} is missing`);
+    } else {
+      const logo = organization.logo as JsonObject | undefined;
+      const logoUrl = typeof logo?.url === 'string' ? logo.url : '';
+      const logoFile = logoUrl.startsWith(`${SITE_URL}/`) ? path.join(DIST_DIR, logoUrl.slice(SITE_URL.length + 1)) : '';
+      if (!logoFile || !fs.existsSync(logoFile)) {
+        errors.push('[home] Organization logo must be an absolute site URL to a built file');
+      }
+    }
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    if (canonical !== `${SITE_URL}/`) errors.push(`[home] canonical must be ${SITE_URL}/`);
+    const ogSiteName = html.match(/<meta property="og:site_name" content="([^"]+)"/)?.[1];
+    if (ogSiteName !== 'Prominence Registry') errors.push('[home] og:site_name must be "Prominence Registry"');
+
+    const itemList = findByType(homeBlocks, 'ItemList');
     if (!itemList || !Array.isArray(itemList.itemListElement)) {
       errors.push('[home] ItemList JSON-LD is missing');
     } else {

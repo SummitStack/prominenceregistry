@@ -44,10 +44,38 @@ export type MountainSchema = {
 export type OrganizationSchema = {
   '@context': 'https://schema.org';
   '@type': 'Organization';
+  '@id': string;
   name: string;
   url: string;
   description: string;
+  logo: {
+    '@type': 'ImageObject';
+    url: string;
+    width: number;
+    height: number;
+  };
 };
+
+export type WebSiteSchema = {
+  '@context': 'https://schema.org';
+  '@type': 'WebSite';
+  '@id': string;
+  name: string;
+  alternateName: string;
+  url: string;
+  inLanguage: string;
+  publisher: { '@id': string };
+};
+
+/** Stable @id for the one Organization every page's publisher points at. */
+export function getOrganizationId(siteUrl = SITE_URL): string {
+  return `${siteUrl.replace(/\/$/, '')}/#organization`;
+}
+
+/** Stable @id for the WebSite node on the home page. */
+export function getWebSiteId(siteUrl = SITE_URL): string {
+  return `${siteUrl.replace(/\/$/, '')}/#website`;
+}
 
 /** First N words of guide intro prose for schema `description`. */
 export function extractIntroWords(peak: Peak, wordLimit = SCHEMA_VALIDATION.introWordLimit): string {
@@ -59,7 +87,8 @@ export function extractIntroWords(peak: Peak, wordLimit = SCHEMA_VALIDATION.intr
 function getIntroSource(peak: Peak): string {
   const overview = peak.content?.overview?.[0];
   if (typeof overview === 'string' && overview.trim().length > 0) {
-    return overview;
+    // Intro paragraphs may carry [label](https://...) links; keep the label only.
+    return overview.replace(/\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)/g, '$1');
   }
   const range = peak.mountainRange ? ` in the ${peak.mountainRange}` : '';
   return `${peak.name} is a ${peak.elevation.toLocaleString()}-foot peak${range}, ${getStateName(peak.state)}, with ${peak.prominence.toLocaleString()} feet of clean prominence.`;
@@ -223,10 +252,35 @@ export function generateOrganizationSchema(siteUrl = SITE_URL): OrganizationSche
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': getOrganizationId(base),
     name: 'Prominence Registry',
     url: base,
     description:
       'Field guides and climbing information for the most topographically prominent peaks in the contiguous United States.',
+    logo: {
+      '@type': 'ImageObject',
+      url: `${base}/favicon-512x512.png`,
+      width: 512,
+      height: 512,
+    },
+  };
+}
+
+/**
+ * WebSite JSON-LD. Google reads name/alternateName from the home page's
+ * WebSite node to choose the site name shown in search results.
+ */
+export function generateWebSiteSchema(siteUrl = SITE_URL): WebSiteSchema {
+  const base = siteUrl.replace(/\/$/, '');
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': getWebSiteId(base),
+    name: 'Prominence Registry',
+    alternateName: 'ProminenceRegistry',
+    url: `${base}/`,
+    inLanguage: 'en-US',
+    publisher: { '@id': getOrganizationId(base) },
   };
 }
 

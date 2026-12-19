@@ -1,4 +1,5 @@
 import type { Peak } from '../types/peak';
+import { getSeoExperimentEntry } from './seoExperiment';
 
 export const MAX_META_DESCRIPTION_LENGTH = 155;
 export const MAX_META_TITLE_LENGTH = 80;
@@ -255,6 +256,11 @@ function buildHikingRouteTitle(peak: Peak): string {
 }
 
 export function buildPeakPageTitle(peak: Peak): string {
+  const experiment = getSeoExperimentEntry(peak.slug);
+  if (experiment) {
+    return experiment.title;
+  }
+
   const override = PEAK_TITLE_OVERRIDES[peak.slug];
   if (override) {
     return override;
@@ -328,6 +334,11 @@ function buildDescriptionCandidates(peak: Peak): string[] {
 }
 
 export function buildPeakSeoDescription(peak: Peak): string {
+  const experiment = getSeoExperimentEntry(peak.slug);
+  if (experiment) {
+    return experiment.description;
+  }
+
   const override = PEAK_DESCRIPTION_OVERRIDES[peak.slug];
   if (override) {
     return override;
