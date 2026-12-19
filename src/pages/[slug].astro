@@ -17,6 +17,7 @@ import { buildPeakSeoDescription, buildPeakSeoTitle } from '../lib/seoMeta';
 import { buildPeakPageStructuredData } from '../lib/peakStructuredData';
 import { getNearbyPeaksForPeak } from '../utils/nearbyPeaks';
 import { getRegistryRank } from '../data/peakLists';
+import { splitInlineLinks } from '../utils/inlineLinks';
 
 export const prerender = true;
 
@@ -923,6 +924,12 @@ const peakStructuredData =
       .permits-section { display: flex; flex-direction: column; gap: 40px; }
       .permits-block p { font-size: 16px; color: #c0c7d1; line-height: 1.7; }
       .permits-block strong { color: #e0e2e8; }
+      .inline-link {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      .inline-link:hover { opacity: 0.8; }
       .related-links {
         display: grid;
         gap: 12px;
@@ -1121,7 +1128,7 @@ const peakStructuredData =
               <div class="prose">
                 <h3 class="route-subtitle">{bestRoute}</h3>
                 {routeParagraphs.map((paragraph) => (
-                  <p>{paragraph}</p>
+                  <p>{splitInlineLinks(paragraph).map((segment) => segment.href ? <a class="inline-link" href={segment.href}>{segment.text}</a> : segment.text)}</p>
                 ))}
                 {routeLandmarks.length > 0 && (
                   <>
@@ -1163,7 +1170,7 @@ const peakStructuredData =
               <div class="permits-block">
                 <h3 class="permits-subtitle">Climbing Permits</h3>
                 {permitsClimbingText ? (
-                  <p>{permitsClimbingText}</p>
+                  <p>{splitInlineLinks(permitsClimbingText).map((segment) => segment.href ? <a class="inline-link" href={segment.href}>{segment.text}</a> : segment.text)}</p>
                 ) : (
                   <p>
                     {needsClimbingPermit
@@ -1187,7 +1194,7 @@ const peakStructuredData =
                 <div class="permits-block">
                   <h3 class="permits-subtitle">{permitsCampingParagraphs ? 'Camping & Wilderness' : 'Season & Access'}</h3>
                   {permitsCampingParagraphs ? (
-                    permitsCampingParagraphs.map((paragraph) => <p>{paragraph}</p>)
+                    permitsCampingParagraphs.map((paragraph) => <p>{splitInlineLinks(paragraph).map((segment) => segment.href ? <a class="inline-link" href={segment.href}>{segment.text}</a> : segment.text)}</p>)
                   ) : (
                     <p>{permitSeason}</p>
                   )}

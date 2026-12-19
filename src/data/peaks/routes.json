@@ -5896,5 +5896,178 @@
         "href": "https://www.fs.usda.gov/r09/whitemountain/recreation/liberty-springs-tentsite"
       }
     ]
+  },
+  {
+    "slug": "kintla-peak",
+    "difficulty": 9,
+    "days": 3,
+    "daysMin": 3,
+    "daysMax": 4,
+    "daysDisplay": "3–4 days",
+    "distance": 44,
+    "distanceMin": 40,
+    "distanceMax": 46,
+    "distanceDisplay": "~44 miles round-trip",
+    "gain": 8500,
+    "gainMin": 8000,
+    "gainMax": 9000,
+    "gainDisplay": "~8,500 ft",
+    "season": "August-September",
+    "bestRoute": "Southeast Ridge",
+    "ydsClass": "4",
+    "permitRequired": true,
+    "permitSeason": "Wilderness use permit required for all overnight camping; advance reservations on Recreation.gov, about 30% of sites held for walk-up permits",
+    "permitFee": "$10 + $7 per person per night",
+    "permitStatus": "limited",
+    "heroImage": "/images/peaks/kintla-peak.jpg",
+    "weatherForecastUrl": "https://www.mountain-forecast.com/peaks/Kintla-Peak",
+    "hazards": [
+      "scrambling-exposed",
+      "exposure",
+      "loose-rock-scree",
+      "rockfall",
+      "off-trail-navigation",
+      "bears",
+      "wind-extreme-weather"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling",
+      "rock-scrambling-loose",
+      "off-trail-nav",
+      "snow-travel"
+    ],
+    "gear": [
+      "helmet",
+      "ice_axe",
+      "bear_canister",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "helmet",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "compass"
+      ],
+      "secondary": [
+        "ice-axe",
+        "crampons",
+        "gloves",
+        "emergency-comm",
+        "rope-harness"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Snow lingers in the Agassiz basin and the summit gullies into early August, and the basin is usually mostly clear by late August. Climb each gully one person at a time, and take the ridge line rather than the crack on the outcrop.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "North Fork Area",
+        "description": "Road conditions, vehicle limits and services for the Kintla Lake area from Glacier National Park.",
+        "href": "https://www.nps.gov/glac/planyourvisit/northfork.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "How Do I Get a Wilderness Permit?",
+        "description": "Permit fees, walk-up permits and the required safety videos from Glacier National Park.",
+        "href": "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Wilderness Camping Advance Reservations",
+        "description": "Early-access lotteries and general on-sale for Glacier wilderness campsites.",
+        "href": "https://www.nps.gov/glac/planyourvisit/backcountry-reservations.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Superintendent's Compendium",
+        "description": "Undesignated camping, food storage and fire rules for Glacier National Park.",
+        "href": "https://www.nps.gov/glac/learn/management/compendium.htm"
+      }
+    ]
+  },
+  {
+    "slug": "mount-mansfield",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "4–6 hours",
+    "distance": 6.6,
+    "distanceMin": 6.4,
+    "distanceMax": 6.7,
+    "distanceDisplay": "6.6 miles round-trip",
+    "gain": 2600,
+    "gainMin": 2600,
+    "gainMax": 2600,
+    "gainDisplay": "2,600 ft",
+    "season": "June-October",
+    "bestRoute": "Sunset Ridge Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit required. Underhill State Park charges the Vermont State Parks day-use fee from Memorial Day weekend to the second Monday in October.",
+    "permitFee": "$5 per adult",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/mount-mansfield.jpg",
+    "hazards": [
+      "wind-extreme-weather",
+      "whiteout-conditions",
+      "hypothermia",
+      "lightning-exposure"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "trekking_poles",
+      "waterproof_shell",
+      "insulating_layer",
+      "insulating_hat"
+    ],
+    "requiredGear": {
+      "priority": [
+        "shell-jacket",
+        "insulating-layer",
+        "insulating-hat",
+        "trekking-poles"
+      ],
+      "secondary": [
+        "gloves",
+        "microspikes"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Underhill State Park's gate is open from the Friday of Memorial Day weekend through the second Monday in October. Outside that season, park before the gate along Mountain Road without blocking the lane; the walk adds about 0.75 mile. Vermont closes some high-elevation trails during spring mud season, typically until Memorial Day weekend, so check posted closures before an April or May hike.",
+    "hasSafetyNote": true,
+    "safetyNote": "More than half of the Sunset Ridge Trail is on open ledges with no shelter, and fog can cut visibility to a few yards. In wind, rain or fog, the Laura Cowles Trail from the same trailhead is the less exposed way up; check the mountain forecast and carry a paper map.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Underhill State Park",
+        "description": "Season, day-use hours and trail access from Vermont State Parks.",
+        "href": "https://vtstateparks.com/underhill.html"
+      },
+      {
+        "section": "route-details",
+        "label": "Green Mountain Club: Mount Mansfield trails",
+        "description": "Trail recommendations for the west and east sides of the mountain.",
+        "href": "https://www.greenmountainclub.org/hiking/hiking-recommendations/mansfield-west/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Vermont State Parks day-use fees",
+        "description": "Current day-use rates for Vermont state parks.",
+        "href": "https://vtstateparks.com/day-use.html"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Vermont's alpine zones",
+        "description": "Green Mountain Club rules for hiking above treeline on Mansfield.",
+        "href": "https://www.greenmountainclub.org/conservation/vermonts-alpine-zones/"
+      }
+    ]
   }
 ]

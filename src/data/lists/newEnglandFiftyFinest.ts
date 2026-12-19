@@ -34,7 +34,7 @@ export const NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION =
 export const newEnglandFiftyFinest: FiftyFinestPeak[] = [
   { rank: 1, name: 'Mount Washington', state: 'NH', elevation: 6288, prominence: 6150, registrySlug: 'mount-washington' },
   { rank: 2, name: 'Katahdin (Baxter Peak)', state: 'ME', elevation: 5268, prominence: 4290, registrySlug: 'katahdin' },
-  { rank: 3, name: 'Mount Mansfield', state: 'VT', elevation: 4393, prominence: 3640 },
+  { rank: 3, name: 'Mount Mansfield', state: 'VT', elevation: 4393, prominence: 3640, registrySlug: 'mount-mansfield' },
   { rank: 4, name: 'Mount Lafayette', state: 'NH', elevation: 5249, prominence: 3360, registrySlug: 'mount-lafayette' },
   { rank: 5, name: 'Killington Peak', state: 'VT', elevation: 4241, prominence: 3320 },
   { rank: 6, name: 'Sugarloaf Mountain', state: 'ME', elevation: 4250, prominence: 3180 },

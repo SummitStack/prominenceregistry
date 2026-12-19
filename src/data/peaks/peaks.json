@@ -1264,14 +1264,14 @@
     "slug": "kintla-peak",
     "name": "Kintla Peak",
     "state": "MT",
-    "elevation": 10106,
-    "prominence": 4401,
-    "latitude": 48.9437,
-    "longitude": -114.1714,
-    "isolation": 14.78,
+    "elevation": 10104,
+    "prominence": 4384,
+    "latitude": 48.94373,
+    "longitude": -114.17136,
+    "isolation": 14.74,
     "mountainRange": "Livingston Range",
-    "easiestYdsClass": "3",
-    "published": false
+    "easiestYdsClass": "4",
+    "published": true
   },
   {
     "slug": "granite-peak-nevada",
@@ -2284,6 +2284,19 @@
     "longitude": -71.64441,
     "isolation": 18.5,
     "mountainRange": "Franconia Range",
+    "easiestYdsClass": "1",
+    "published": true
+  },
+  {
+    "slug": "mount-mansfield",
+    "name": "Mount Mansfield",
+    "state": "VT",
+    "elevation": 4396,
+    "prominence": 3653,
+    "latitude": 44.54394,
+    "longitude": -72.81432,
+    "isolation": 52.04,
+    "mountainRange": "Green Mountains",
     "easiestYdsClass": "1",
     "published": true
   }
