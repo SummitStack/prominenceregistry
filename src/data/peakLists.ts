@@ -22,6 +22,8 @@ export type PeakListDefinition = {
   getPeaks: () => Peak[];
   /** Optional intro and method copy shown on the list page. */
   buildCopy?: (peaks: Peak[]) => ListCopy;
+  /** Show the By State and 14,000-Footers summary cards (multi-state lists). */
+  showStateSummary?: boolean;
 };
 
 export function getPublishedPeaks(): Peak[] {
@@ -91,6 +93,7 @@ export const peakListDefinitions: PeakListDefinition[] = [
     description:
       'All 57 ultra-prominent peaks in the Lower 48, ranked by prominence from Mount Rainier, Mount Whitney and Mount Shasta, with elevation and YDS class.',
     getPeaks: getLower48Ultras,
+    showStateSummary: true,
   },
   {
     slug: 'lower-48-top-100-prominence',
@@ -98,6 +101,7 @@ export const peakListDefinitions: PeakListDefinition[] = [
     description:
       'The 100 most prominent peaks in the Lower 48, ranked by clean prominence: Mount Rainier, Mount Whitney, Mount Shasta, Mount Elbert and 96 more.',
     getPeaks: getLower48Top100Prominence,
+    showStateSummary: true,
     buildCopy: buildTop100Copy,
   },
   {

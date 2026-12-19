@@ -42,6 +42,25 @@ const showRegistryRank = peaks.some(
 );
 
 const listStates = [...new Set(peaks.map((peak) => peak.state))].sort();
+
+// Summary cards, matching the New England Fifty Finest page. Lists that span
+// many states show the four with the most peaks and a count of the rest, so
+// the card stays one or two lines on a phone.
+const STATE_CARD_LIMIT = 4;
+const stateCounts = [
+  ...peaks.reduce(
+    (counts, peak) => counts.set(peak.state, (counts.get(peak.state) ?? 0) + 1),
+    new Map<string, number>()
+  ),
+].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const shownStateCounts = stateCounts.slice(0, STATE_CARD_LIMIT);
+const otherStateCount = stateCounts.length - shownStateCounts.length;
+const stateCardText = [
+  ...shownStateCounts.map(([state, count]) => `${state} ${count}`),
+  ...(otherStateCount > 0 ? [`${otherStateCount} more states`] : []),
+].join(' · ');
+const stateCardTitle = stateCounts.map(([state, count]) => `${state} ${count}`).join(', ');
+const fourteeners = peaks.filter((peak) => peak.elevation >= 14000).length;
 const listRanges = [...new Set(peaks.map((peak) => peak.mountainRange).filter(Boolean))].sort((a, b) =>
   a.localeCompare(b)
 );
@@ -311,11 +330,17 @@ function getRankLabel(index: number): string {
           <div class="summary-label">Top Peak</div>
           <div class="summary-value">{peaks[0]?.name ?? '—'}</div>
         </div>
-        {listCopy?.lastChecked && lastCheckedDisplay && (
-          <div class="summary-card">
-            <div class="summary-label">Last Updated</div>
-            <div class="summary-value"><time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time></div>
-          </div>
+        {definition.showStateSummary && (
+          <>
+            <div class="summary-card">
+              <div class="summary-label">By State</div>
+              <div class="summary-value" title={stateCardTitle}>{stateCardText}</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">14,000-Footers</div>
+              <div class="summary-value">{fourteeners} of {peaks.length}</div>
+            </div>
+          </>
         )}
       </div>
     </section>
@@ -422,7 +447,7 @@ function getRankLabel(index: number): string {
           </>
         ))}
         {listCopy.lastChecked && lastCheckedDisplay && (
-          <p class="updated">Figures last checked <time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time>.</p>
+          <p class="updated">Last updated <time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time>.</p>
         )}
       </section>
     )}
