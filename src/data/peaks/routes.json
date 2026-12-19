@@ -5896,5 +5896,99 @@
         "href": "https://www.fs.usda.gov/r09/whitemountain/recreation/liberty-springs-tentsite"
       }
     ]
+  },
+  {
+    "slug": "kintla-peak",
+    "difficulty": 9,
+    "days": 3,
+    "daysMin": 3,
+    "daysMax": 4,
+    "daysDisplay": "3–4 days",
+    "distance": 44,
+    "distanceMin": 40,
+    "distanceMax": 46,
+    "distanceDisplay": "~44 miles round-trip",
+    "gain": 8500,
+    "gainMin": 8000,
+    "gainMax": 9000,
+    "gainDisplay": "~8,500 ft",
+    "season": "August-September",
+    "bestRoute": "Southeast Ridge",
+    "ydsClass": "4",
+    "permitRequired": true,
+    "permitSeason": "Wilderness use permit required for all overnight camping; advance reservations on Recreation.gov, about 30% of sites held for walk-up permits",
+    "permitFee": "$10 + $7 per person per night",
+    "permitStatus": "limited",
+    "heroImage": "/images/peaks/kintla-peak.jpg",
+    "weatherForecastUrl": "https://www.mountain-forecast.com/peaks/Kintla-Peak",
+    "hazards": [
+      "scrambling-exposed",
+      "exposure",
+      "loose-rock-scree",
+      "rockfall",
+      "off-trail-navigation",
+      "bears",
+      "wind-extreme-weather"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling",
+      "rock-scrambling-loose",
+      "off-trail-nav",
+      "snow-travel"
+    ],
+    "gear": [
+      "helmet",
+      "ice_axe",
+      "bear_canister",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "helmet",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "compass"
+      ],
+      "secondary": [
+        "ice-axe",
+        "crampons",
+        "gloves",
+        "emergency-comm",
+        "rope-harness"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Snow lingers in the Agassiz basin and the summit gullies into early August, and the basin is usually mostly clear by late August. Climb each gully one person at a time, and take the ridge line rather than the crack on the outcrop.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "North Fork Area",
+        "description": "Road conditions, vehicle limits and services for the Kintla Lake area from Glacier National Park.",
+        "href": "https://www.nps.gov/glac/planyourvisit/northfork.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "How Do I Get a Wilderness Permit?",
+        "description": "Permit fees, walk-up permits and the required safety videos from Glacier National Park.",
+        "href": "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Wilderness Camping Advance Reservations",
+        "description": "Early-access lotteries and general on-sale for Glacier wilderness campsites.",
+        "href": "https://www.nps.gov/glac/planyourvisit/backcountry-reservations.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Superintendent's Compendium",
+        "description": "Undesignated camping, food storage and fire rules for Glacier National Park.",
+        "href": "https://www.nps.gov/glac/learn/management/compendium.htm"
+      }
+    ]
   }
 ]

@@ -1236,5 +1236,21 @@
       ],
       "notes": "Elevation: published value 5,244 ft (LiDAR, ListsOfJohn); USGS map 5,260 ft; often given as 5,249 ft (NE Fifty Finest row keeps map values 5,249/3,360). Prominence: published value 3,335 ft (LiDAR; key col about 1,909 ft at 44.2195, -71.4119); map 3,360 ft. Isolation 18.54 mi to Mount Washington (ListsOfJohn line parent); nearest higher ground is Mount Monroe at about 17.2 mi. NH #2 prominence, Grafton County and Pemigewasset Wilderness high point. Route: Falling Waters 3.2 + Franconia Ridge 1.7 + Greenleaf 1.1 + Old Bridle Path 2.9 = 8.9 mi, about 3,900 ft cumulative gain, 6-9 hours (NHFG cites 7-9). Falling Waters relocated Sept 22, 2026 (WPTZ, Cannon), Cloudland Falls now on a spur; new mileage not published. Access: no permit or fee; 2026 shuttle dates and $5 fare from Cannon Mountain; dogs on 6-ft leash per Ncr 731.08. Camping: Lafayette Place 97 sites $35 (NH State Parks); Greenleaf Hut 48 bunks, 2027 dates (AMC); alpine zone and FPA rules and Liberty Springs $15 (USFS). Rescues: NHFG Dec 2025 and June 2026, NHPR Aug 2026. History: Thoreau July 15, 1858; Summit House by 1880; rename date not confirmed. Geology: Mount Lafayette granite porphyry type area (USGS Geolex). Hero image: Paulbalegend, Wikimedia Commons, CC BY-SA 3.0, credited in the page footnote. Dec 18 blog check (Dec 2024-Dec 2026): Civilized Hiking (Aug 2025, Apr 2026), Bangor Daily News (Aug 2025), Earth Trekkers (Jun 2026), HikerNerd (Sep 2026), Launchpoint Lodge (Sep 2026), Northeast Explorer (Oct, Nov 2026), WPTZ (Oct 2026), SummitPost log (Aug 2025). Measured loops 8.3-8.9 mi and 3,900-4,150 ft; counterclockwise the norm; lots full 7-8 a.m. weekends; shuttle cash or card; no water on the ridge; microspikes from mid-October; rescue details per NHFG releases."
     }
+  },
+  {
+    "slug": "kintla-peak",
+    "dataSource": "Glacier National Park (NPS), Recreation.gov, USGS, ListsOfJohn, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-19",
+      "checkedAgainst": [
+        "Glacier National Park (NPS)",
+        "Recreation.gov",
+        "USGS",
+        "ListsOfJohn",
+        "route documentation"
+      ],
+      "notes": "Elevation: published value 10,104 ft (LiDAR, ListsOfJohn); map 10,101 ft; Wikipedia/Peakbagger 10,106 ft. Prominence: published value 4,384 ft (LiDAR; key col about 5,720 ft at 48.8454, -113.8941); map 4,401 ft (prior registry value, which ranked it 98). Isolation 14.74 mi; line and proximate parent Mount Cleveland (ListsOfJohn). LoJ class 3+; SummitPost Southeast Ridge has required Class 4 on the outcrop and the final summit step, so the page shows Class 4. Northernmost 10,000-ft summit in the contiguous US: Wikipedia (uncited), supported by coordinates (Cleveland 48.925 N, Baker 48.777 N). Border about 3.9 mi north. Third-highest in the park and highest of the Livingston Range (Wikipedia/Peakbagger). Route: SummitPost Southeast Ridge page (catwalk 8,250, outcrop, gullies, 10 mi / 3,850 ft from Boulder Pass camp, 6 mi / 3,200 ft from camp below Peabody saddle, at least three days car to car); Edwards guide quote via Wikipedia only. Trail mileages 6.3 / 11.6 / 17.2 from EnjoyYourParks, visitmt and an August 2025 trip report (no NPS mileage page found). Totals 44 mi / 8,500 ft are arithmetic estimates. Permits: NPS how-to page ($10 + $7/person/night May 1-Oct 31), reservations page (two lotteries 1-8 and 9-12, ~30% walk-up), Recreation.gov (4 per site, camp only where the permit says). Campgrounds: 2024 NPS wilderness campground map (KIN 6 sites, UPK 4, BOU 3 opening Aug 1; three-night limit); no newer map found. 2026 Compendium: undesignated camping rules, food storage; Boulder Pass on the fire list (2008 guide: no wood fires). Entrance fees and $100 nonresident fee from NPS fees page; no North Fork vehicle reservations in 2026 (NPS release). Hero image: lamblukas via Flickr, Wikimedia Commons File:Kintla_and_Kinnerly.jpg, CC BY 2.0, July 29 2022, from Boulder Pass; Kintla left, Kinnerly right; credited in the page footnote."
+    }
   }
 ]
