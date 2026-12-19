@@ -1,6 +1,6 @@
 import { SITE_URL } from './constants';
 import type { Peak } from '../types/peak';
-import { buildPeakImageAlt } from '../utils/imageHelpers';
+import { buildPeakHeroAlt } from '../utils/imageHelpers';
 
 export type PeakStructuredDataInput = {
   peak: Peak;
@@ -128,7 +128,7 @@ export function buildPeakPageStructuredData({
     const heroImage = buildPrimaryHeroImageObject(
       peakPageUrl,
       imageUrl,
-      buildPeakImageAlt(peak.slug),
+      buildPeakHeroAlt(peak.slug),
     );
     const imageRef = { '@id': heroImage['@id'] };
 

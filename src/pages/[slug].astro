@@ -14,6 +14,7 @@ import SeoMeta from '../components/SeoMeta.astro';
 import { SITE_URL } from '../lib/constants';
 import { getPeakHeroImageUrl } from '../lib/schema-generator';
 import { buildPeakSeoDescription, buildPeakSeoTitle } from '../lib/seoMeta';
+import { getSeoExperimentEntry, SEO_EXPERIMENT_ROBOTS } from '../lib/seoExperiment';
 import { buildPeakPageStructuredData } from '../lib/peakStructuredData';
 import { getNearbyPeaksForPeak } from '../utils/nearbyPeaks';
 import { getRegistryRank } from '../data/peakLists';
@@ -227,6 +228,10 @@ const peakPageUrl = `${SITE_URL}/${peak.slug}/`;
 const seoTitle = buildPeakSeoTitle(peak);
 const seoDescription = buildPeakSeoDescription(peak);
 const seoImage = getPeakHeroImageUrl(peak);
+// SEO experiment pages (src/lib/seoExperiment.ts) get og:image:alt and a
+// large image preview directive; their hero alt comes from buildPeakHeroAlt.
+// Other pages are unchanged.
+const seoExperiment = peak.published === true ? getSeoExperimentEntry(peak.slug) : undefined;
 const peakStructuredData =
   peak.published === true
     ? buildPeakPageStructuredData({
@@ -256,6 +261,8 @@ const peakStructuredData =
       canonical={peakPageUrl}
       ogType="article"
       image={seoImage}
+      imageAlt={seoExperiment?.heroAlt}
+      robots={seoExperiment ? SEO_EXPERIMENT_ROBOTS : undefined}
     />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap"
@@ -1111,7 +1118,7 @@ const peakStructuredData =
           <article id="introduction">
             <div class="prose">
               {overviewParagraphs.map((paragraph) => (
-                <p>{paragraph}</p>
+                <p>{splitInlineLinks(paragraph).map((segment) => segment.href ? <a class="inline-link" href={segment.href}>{segment.text}</a> : segment.text)}</p>
               ))}
               {hasCallout && calloutText && (
                 <div class="intro-blockquote">{calloutText}</div>

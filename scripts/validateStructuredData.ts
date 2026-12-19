@@ -5,7 +5,7 @@ import peaksData from '../src/data/peaks';
 import { getProminenceRankBySlug, peakListDefinitions } from '../src/data/peakLists.ts';
 import { SITE_URL } from '../src/lib/constants.ts';
 import { getPeakHeroImageUrl } from '../src/lib/schema-generator.ts';
-import { buildPeakImageAlt } from '../src/utils/imageHelpers.ts';
+import { buildPeakHeroAlt } from '../src/utils/imageHelpers.ts';
 
 const DIST_DIR = path.join(process.cwd(), 'dist');
 const errors: string[] = [];
@@ -127,7 +127,7 @@ function validatePrimaryImageSchema(slug: string, blocks: JsonObject[], article:
   }
 
   const caption = imageObject.caption;
-  const expectedCaption = buildPeakImageAlt(slug);
+  const expectedCaption = buildPeakHeroAlt(slug);
   if (typeof caption !== 'string' || caption.length === 0) {
     errors.push(`[${slug}] ImageObject.caption is missing`);
   } else if (caption !== expectedCaption) {

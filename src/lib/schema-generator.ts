@@ -59,7 +59,8 @@ export function extractIntroWords(peak: Peak, wordLimit = SCHEMA_VALIDATION.intr
 function getIntroSource(peak: Peak): string {
   const overview = peak.content?.overview?.[0];
   if (typeof overview === 'string' && overview.trim().length > 0) {
-    return overview;
+    // Intro paragraphs may carry [label](https://...) links; keep the label only.
+    return overview.replace(/\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)/g, '$1');
   }
   const range = peak.mountainRange ? ` in the ${peak.mountainRange}` : '';
   return `${peak.name} is a ${peak.elevation.toLocaleString()}-foot peak${range}, ${getStateName(peak.state)}, with ${peak.prominence.toLocaleString()} feet of clean prominence.`;
