@@ -3,8 +3,7 @@ import type { Peak } from '../types/peak';
 export const MAX_META_DESCRIPTION_LENGTH = 155;
 export const MAX_META_TITLE_LENGTH = 80;
 
-export const HOMEPAGE_META_TITLE =
-  '57 Ultra-Prominent Peaks of the Lower 48: Ranked List & Route Guides';
+export const HOMEPAGE_META_TITLE = 'Ultra-Prominent Peaks of the Lower 48 | Prominence Registry';
 
 export const ABOUT_META_TITLE = 'About Prominence Registry | Ultra-Prominent Peak Guides';
 
@@ -12,7 +11,12 @@ export const GLOSSARY_META_TITLE =
   'Mountaineering & Topographic Glossary | Prominence Registry';
 
 export const HOMEPAGE_META_DESCRIPTION =
-  'A ranked guide to all 57 lower-48 ultra-prominent peaks, with elevation, prominence, routes, permits, difficulty, hazards, and planning notes.';
+  'Ranked guides to the most prominent peaks in the Lower 48, from Mount Rainier and Mount Whitney down, with routes, permits, difficulty and hazards.';
+
+export const LISTS_META_TITLE = 'Prominence Peak Lists | Prominence Registry';
+
+export const LISTS_META_DESCRIPTION =
+  'Ranked prominence lists for the Lower 48: the 57 ultras, the Top 100, ultras by jut, California prominence lists and the New England Fifty Finest.';
 
 export const GLOSSARY_META_DESCRIPTION =
   'Definitions of prominence, isolation, key col, YDS class, exposure, glacier travel, and other terms used throughout Prominence Registry.';

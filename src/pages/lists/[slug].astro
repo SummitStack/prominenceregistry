@@ -4,6 +4,7 @@ import OrganizationSchema from '../../components/OrganizationSchema.astro';
 import SeoMeta from '../../components/SeoMeta.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import { SITE_URL } from '../../lib/constants';
+import { getListOgImage } from '../../lib/listOgImage';
 import {
   getProminenceRankBySlug,
   peakListDefinitions,
@@ -28,6 +29,7 @@ const prominenceRankBySlug = getProminenceRankBySlug();
 const canonical = `${SITE_URL}/lists/${definition.slug}/`;
 const title = `${definition.title} | Prominence Registry`;
 const description = definition.description;
+const ogImage = getListOgImage(peaks.map((peak) => peak.slug));
 const listCopy = definition.buildCopy ? definition.buildCopy(peaks) : null;
 const lastCheckedDisplay = listCopy?.lastChecked ? formatListDate(listCopy.lastChecked) : null;
 
@@ -40,6 +42,25 @@ const showRegistryRank = peaks.some(
 );
 
 const listStates = [...new Set(peaks.map((peak) => peak.state))].sort();
+
+// Summary cards, matching the New England Fifty Finest page. Lists that span
+// many states show the four with the most peaks and a count of the rest, so
+// the card stays one or two lines on a phone.
+const STATE_CARD_LIMIT = 4;
+const stateCounts = [
+  ...peaks.reduce(
+    (counts, peak) => counts.set(peak.state, (counts.get(peak.state) ?? 0) + 1),
+    new Map<string, number>()
+  ),
+].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const shownStateCounts = stateCounts.slice(0, STATE_CARD_LIMIT);
+const otherStateCount = stateCounts.length - shownStateCounts.length;
+const stateCardText = [
+  ...shownStateCounts.map(([state, count]) => `${state} ${count}`),
+  ...(otherStateCount > 0 ? [`${otherStateCount} more states`] : []),
+].join(' · ');
+const stateCardTitle = stateCounts.map(([state, count]) => `${state} ${count}`).join(', ');
+const fourteeners = peaks.filter((peak) => peak.elevation >= 14000).length;
 const listRanges = [...new Set(peaks.map((peak) => peak.mountainRange).filter(Boolean))].sort((a, b) =>
   a.localeCompare(b)
 );
@@ -100,7 +121,7 @@ function getRankLabel(index: number): string {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <FathomAnalytics />
-  <SeoMeta title={title} description={description} canonical={canonical} />
+  <SeoMeta title={title} description={description} canonical={canonical} image={ogImage} />
   <OrganizationSchema />
   <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData).replace(/</g, '\\u003c')} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData).replace(/</g, '\\u003c')} />
@@ -300,7 +321,7 @@ function getRankLabel(index: number): string {
         </div>
       )}
 
-      <div class="summary" aria-label="List summary">
+      <div class="summary" aria-label="List summary" data-nosnippet>
         <div class="summary-card">
           <div class="summary-label">Peaks</div>
           <div class="summary-value">{peaks.length}</div>
@@ -309,16 +330,22 @@ function getRankLabel(index: number): string {
           <div class="summary-label">Top Peak</div>
           <div class="summary-value">{peaks[0]?.name ?? '—'}</div>
         </div>
-        {listCopy?.lastChecked && lastCheckedDisplay && (
-          <div class="summary-card">
-            <div class="summary-label">Last Updated</div>
-            <div class="summary-value"><time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time></div>
-          </div>
+        {definition.showStateSummary && (
+          <>
+            <div class="summary-card">
+              <div class="summary-label">By State</div>
+              <div class="summary-value" title={stateCardTitle}>{stateCardText}</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">14,000-Footers</div>
+              <div class="summary-value">{fourteeners} of {peaks.length}</div>
+            </div>
+          </>
         )}
       </div>
     </section>
 
-    <section class="table-wrapper" aria-labelledby="list-table-heading">
+    <section class="table-wrapper" aria-labelledby="list-table-heading" data-nosnippet>
       <div class="table-header">
         <h2 id="list-table-heading">Ranked Peaks</h2>
         <p class="table-desc">Published guide pages are linked. Registry-only records are shown as plain text until their guide pages are ready.</p>
@@ -420,7 +447,7 @@ function getRankLabel(index: number): string {
           </>
         ))}
         {listCopy.lastChecked && lastCheckedDisplay && (
-          <p class="updated">Figures last checked <time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time>.</p>
+          <p class="updated">Last updated <time datetime={listCopy.lastChecked}>{lastCheckedDisplay}</time>.</p>
         )}
       </section>
     )}

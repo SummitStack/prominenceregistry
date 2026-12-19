@@ -5,12 +5,12 @@ import SeoMeta from '../../components/SeoMeta.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import { SITE_URL } from '../../lib/constants';
 import { getAllPeakListCards } from '../../data/peakLists';
+import { LISTS_META_DESCRIPTION, LISTS_META_TITLE } from '../../lib/seoMeta';
 
 const listCards = getAllPeakListCards();
 
-const title = 'Prominence Peak Lists | Prominence Registry';
-const description =
-  'Browse ranked prominence lists for the contiguous U.S., including the Lower 48 ultras, the Top 100 prominence peaks and the New England Fifty Finest.';
+const title = LISTS_META_TITLE;
+const description = LISTS_META_DESCRIPTION;
 
 const collectionStructuredData = {
   '@context': 'https://schema.org',

@@ -4,6 +4,7 @@ import OrganizationSchema from '../../components/OrganizationSchema.astro';
 import SeoMeta from '../../components/SeoMeta.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import { SITE_URL } from '../../lib/constants';
+import { getListOgImage } from '../../lib/listOgImage';
 import peaksData from '../../data/peaks';
 import {
   ULTRAS_BY_JUT_DESCRIPTION,
@@ -16,6 +17,7 @@ import { getCardImage } from '../../utils/imageHelpers';
 const canonical = `${SITE_URL}/lists/${ULTRAS_BY_JUT_SLUG}/`;
 const title = `${ULTRAS_BY_JUT_TITLE} | Prominence Registry`;
 const description = ULTRAS_BY_JUT_DESCRIPTION;
+const ogImage = getListOgImage(ultrasByJut.map((entry) => entry.slug));
 
 const peaksBySlug = new Map(peaksData.map((peak) => [peak.slug, peak]));
 const M_TO_FT = 3.28084;
@@ -118,7 +120,7 @@ function getRankLabel(rank: number): string {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <FathomAnalytics />
-  <SeoMeta title={title} description={description} canonical={canonical} />
+  <SeoMeta title={title} description={description} canonical={canonical} image={ogImage} />
   <OrganizationSchema />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData)} />
@@ -291,7 +293,7 @@ function getRankLabel(rank: number): string {
         </p>
       </div>
 
-      <div class="summary" aria-label="List summary">
+      <div class="summary" aria-label="List summary" data-nosnippet>
         <div class="summary-card">
           <div class="summary-label">Peaks</div>
           <div class="summary-value">{rows.length}</div>
@@ -307,7 +309,7 @@ function getRankLabel(rank: number): string {
       </div>
     </section>
 
-    <section class="ranked" aria-labelledby="ranked-heading">
+    <section class="ranked" aria-labelledby="ranked-heading" data-nosnippet>
       <h2 id="ranked-heading">Ranked by Jut</h2>
       <p class="ranked-desc">Jut in feet, with PeakJut's meter value below. Each photo and name links to the peak's guide page.</p>
       <ol class="jut-list">

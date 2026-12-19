@@ -8,7 +8,7 @@ import FathomAnalytics from '../components/FathomAnalytics.astro';
 import SeoMeta from '../components/SeoMeta.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { SITE_URL } from '../lib/constants';
-import { HOMEPAGE_META_DESCRIPTION } from '../lib/seoMeta';
+import { HOMEPAGE_META_DESCRIPTION, HOMEPAGE_META_TITLE } from '../lib/seoMeta';
 import { compareByProminence, getProminenceRankBySlug } from '../data/peakLists';
 
 const eligibleFeaturedPeaks = peaksData.filter(
@@ -57,7 +57,7 @@ const itemListStructuredData = {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <FathomAnalytics />
   <SeoMeta
-    title="Ultra-Prominent Peaks of the Lower 48 | Prominence Registry"
+    title={HOMEPAGE_META_TITLE}
     description={HOMEPAGE_META_DESCRIPTION}
     canonical={`${SITE_URL}/`}
   />
@@ -584,7 +584,7 @@ const itemListStructuredData = {
 
   <div class="container">
     <div class="section" id="database">
-      <div class="table-wrapper">
+      <div class="table-wrapper" data-nosnippet>
         <div class="table-header">
           <h2>Technical Database</h2>
           <p class="table-desc">The 57 guide-ready ultra-prominent peaks. Click column headers to sort.</p>

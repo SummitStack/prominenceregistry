@@ -9,15 +9,13 @@ import {
   GLOSSARY_META_TITLE,
   HOMEPAGE_META_DESCRIPTION,
   HOMEPAGE_META_TITLE,
+  LISTS_META_DESCRIPTION,
+  LISTS_META_TITLE,
   MAX_META_DESCRIPTION_LENGTH,
   MAX_META_TITLE_LENGTH,
 } from '../src/lib/seoMeta.ts';
 
 const errors: string[] = [];
-
-const LISTS_META_TITLE = 'Ultra-Prominent Peak Lists | Prominence Registry';
-const LISTS_META_DESCRIPTION =
-  'Browse lower-48 ultra-prominent peaks by prominence, elevation, isolation, route class, and climbing difficulty.';
 
 function checkDescription(label: string, description: string): void {
   if (!description || description.trim().length === 0) {
@@ -28,6 +26,20 @@ function checkDescription(label: string, description: string): void {
   if (description.length > MAX_META_DESCRIPTION_LENGTH) {
     errors.push(
       `[${label}] meta description is ${description.length} characters (max ${MAX_META_DESCRIPTION_LENGTH})`,
+    );
+  }
+}
+
+// Ranked list pages need a description long enough for Google to use. A
+// short, generic one (the Top 100 page had 101 characters and named no
+// peaks) leads Google to build the snippet from the table instead.
+const MIN_LIST_META_DESCRIPTION_LENGTH = 120;
+
+function checkListDescription(label: string, description: string): void {
+  checkDescription(label, description);
+  if (description && description.length < MIN_LIST_META_DESCRIPTION_LENGTH) {
+    errors.push(
+      `[${label}] meta description is ${description.length} characters (min ${MIN_LIST_META_DESCRIPTION_LENGTH} for list pages)`,
     );
   }
 }
@@ -63,12 +75,12 @@ for (const peak of publishedPeaks) {
 }
 
 for (const list of peakListDefinitions) {
-  checkDescription(`lists/${list.slug}`, list.description);
+  checkListDescription(`lists/${list.slug}`, list.description);
   checkTitle(`lists/${list.slug}`, `${list.title} | Prominence Registry`);
 }
 
 for (const list of curatedPeakLists) {
-  checkDescription(`lists/${list.slug}`, list.description);
+  checkListDescription(`lists/${list.slug}`, list.description);
   checkTitle(`lists/${list.slug}`, `${list.title} | Prominence Registry`);
 }
 
