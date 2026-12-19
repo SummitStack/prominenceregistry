@@ -1,12 +1,14 @@
 import peaks, { type Peak } from './peaks';
 import {
+  NEW_ENGLAND_FIFTY_FINEST_DATA_CHECKED,
   NEW_ENGLAND_FIFTY_FINEST_DESCRIPTION,
   NEW_ENGLAND_FIFTY_FINEST_SLUG,
   NEW_ENGLAND_FIFTY_FINEST_TITLE,
   newEnglandFiftyFinest,
 } from './lists/newEnglandFiftyFinest';
-import { buildTop100Copy, type ListCopy } from './lists/top100Method';
+import { buildTop100Copy, getListLastChecked, type ListCopy } from './lists/top100Method';
 import {
+  ULTRAS_BY_JUT_DATA_CHECKED,
   ULTRAS_BY_JUT_DESCRIPTION,
   ULTRAS_BY_JUT_SLUG,
   ULTRAS_BY_JUT_TITLE,
@@ -156,4 +158,44 @@ export function getAllPeakListCards(): PeakListCard[] {
 
 export function getPeakListDefinition(slug: string): PeakListDefinition | undefined {
   return peakListDefinitions.find((definition) => definition.slug === slug);
+}
+
+function newestDate(dates: Array<string | null | undefined>): string | null {
+  const valid = dates
+    .filter((date): date is string => typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date))
+    .sort();
+  return valid.length > 0 ? valid[valid.length - 1] : null;
+}
+
+function getPublishedPeaksBySlugs(slugs: Array<string | undefined>): Peak[] {
+  const wanted = new Set(slugs.filter((slug): slug is string => Boolean(slug)));
+  return getPublishedPeaks().filter((peak) => wanted.has(peak.slug));
+}
+
+/**
+ * Last-modified date for a list page, used as the sitemap lastmod.
+ * Ranked lists use the newest verification date among their peaks.
+ * Curated lists use the newer of their own data check date and the newest
+ * verification date among the published peaks they link to, so linking a
+ * new peak page moves the date forward on its own.
+ */
+export function getPeakListLastModified(slug: string): string | null {
+  const definition = getPeakListDefinition(slug);
+  if (definition) {
+    return getListLastChecked(definition.getPeaks());
+  }
+  if (slug === NEW_ENGLAND_FIFTY_FINEST_SLUG) {
+    const linked = getPublishedPeaksBySlugs(newEnglandFiftyFinest.map((row) => row.registrySlug));
+    return newestDate([NEW_ENGLAND_FIFTY_FINEST_DATA_CHECKED, getListLastChecked(linked)]);
+  }
+  if (slug === ULTRAS_BY_JUT_SLUG) {
+    const linked = getPublishedPeaksBySlugs(ultrasByJut.map((row) => row.slug));
+    return newestDate([ULTRAS_BY_JUT_DATA_CHECKED, getListLastChecked(linked)]);
+  }
+  return null;
+}
+
+/** Newest verification date across every published peak. */
+export function getRegistryLastModified(): string | null {
+  return getListLastChecked(getPublishedPeaks());
 }

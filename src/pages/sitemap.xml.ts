@@ -1,5 +1,9 @@
 import peaksData from '../data/peaks';
-import { getAllPeakListCards } from '../data/peakLists';
+import {
+  getAllPeakListCards,
+  getPeakListLastModified,
+  getRegistryLastModified,
+} from '../data/peakLists';
 import { SITE_URL } from '../lib/constants';
 
 function escapeXml(value: string): string {
@@ -30,12 +34,30 @@ function urlEntry({
   </url>`;
 }
 
+/**
+ * Every indexable page on the site. Peak and list pages come from the same
+ * data the page routes use, so a newly published peak or list lands here on
+ * the next build. scripts/validateSitemap.ts (postbuild) fails the build if a
+ * built page without noindex is missing from this file, or if a URL here has
+ * no built page. Pages marked noindex (methodology, image-review, unpublished
+ * peaks) stay out on purpose.
+ */
 export async function GET() {
   const publishedPeaks = peaksData.filter((peak) => peak.published === true);
+  const listCards = getAllPeakListCards();
+  const listLastModified = new Map(
+    listCards.map((list) => [list.slug, getPeakListLastModified(list.slug)]),
+  );
+  const listDates = [...listLastModified.values()]
+    .filter((date): date is string => Boolean(date))
+    .sort();
+  const newestListDate = listDates.length > 0 ? listDates[listDates.length - 1] : null;
+  const registryLastModified = getRegistryLastModified();
 
   const urls = [
     urlEntry({
       loc: `${SITE_URL}/`,
+      lastmod: registryLastModified,
       changefreq: 'weekly',
       priority: '1.0',
     }),
@@ -61,12 +83,14 @@ export async function GET() {
     }),
     urlEntry({
       loc: `${SITE_URL}/lists/`,
+      lastmod: newestListDate,
       changefreq: 'weekly',
       priority: '0.8',
     }),
-    ...getAllPeakListCards().map((list) =>
+    ...listCards.map((list) =>
       urlEntry({
         loc: `${SITE_URL}/lists/${list.slug}/`,
+        lastmod: listLastModified.get(list.slug) ?? null,
         changefreq: 'weekly',
         priority: '0.7',
       }),

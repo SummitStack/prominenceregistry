@@ -9,7 +9,7 @@
     "dev": "astro dev",
     "prebuild": "npm run validate:peaks && npm run validate:peak-content && npm run validate:peak-verification && npm run validate:seo-images && npm run validate:seo-meta && npx tsx scripts/prebuild-schema.ts",
     "build": "astro build",
-    "postbuild": "npm run validate:structured-data && npm run validate:favicons",
+    "postbuild": "npm run validate:structured-data && npm run validate:favicons && npm run validate:sitemap",
     "preview": "astro preview",
     "astro": "astro",
     "validate:peaks": "npx tsx scripts/validatePeaks.ts",
@@ -24,7 +24,8 @@
     "optimize-images": "node scripts/optimize-images.js",
     "fetch-weather-urls": "node scripts/apply-weather-urls.js",
     "validate:peak-content": "npx tsx scripts/validatePeakContent.ts",
-    "validate:peak-verification": "npx tsx scripts/validatePeakVerification.ts"
+    "validate:peak-verification": "npx tsx scripts/validatePeakVerification.ts",
+    "validate:sitemap": "npx tsx scripts/validateSitemap.ts"
   },
   "dependencies": {
     "astro": "^6.4.7",

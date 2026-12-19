@@ -33,6 +33,8 @@ export type UltraJutEntry = {
 
 export const ULTRAS_BY_JUT_SLUG = 'ultras-by-jut';
 export const ULTRAS_BY_JUT_TITLE = 'Lower 48 Ultras Ranked by Jut';
+/** ISO date the jut figures were read from PeakJut. Feeds the sitemap lastmod. */
+export const ULTRAS_BY_JUT_DATA_CHECKED = '2026-12-18';
 export const ULTRAS_BY_JUT_DESCRIPTION =
   'The 57 Lower 48 ultra-prominent peaks ranked by jut, a measure of how steeply a summit rises above its surroundings, from Mount Rainier to Hayford Peak.';
 
