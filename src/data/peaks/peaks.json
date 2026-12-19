@@ -1264,14 +1264,14 @@
     "slug": "kintla-peak",
     "name": "Kintla Peak",
     "state": "MT",
-    "elevation": 10106,
-    "prominence": 4401,
-    "latitude": 48.9437,
-    "longitude": -114.1714,
-    "isolation": 14.78,
+    "elevation": 10104,
+    "prominence": 4384,
+    "latitude": 48.94373,
+    "longitude": -114.17136,
+    "isolation": 14.74,
     "mountainRange": "Livingston Range",
-    "easiestYdsClass": "3",
-    "published": false
+    "easiestYdsClass": "4",
+    "published": true
   },
   {
     "slug": "granite-peak-nevada",

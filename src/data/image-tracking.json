@@ -537,6 +537,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mt._Lafayette_from_Franconia_Ridge.JPG",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "kintla-peak",
+      "name": "Kintla Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Kintla_and_Kinnerly.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }
