@@ -29,8 +29,10 @@ export type SeoExperimentEntry = {
 export const SEO_EXPERIMENT_PAGES: Readonly<Record<string, SeoExperimentEntry>> = {
   'mount-pinos': {
     title: 'Mount Pinos, California: Hiking & Trailhead Guide',
+    // Chris asked (Dec 19) for a winter-led snippet and two winter paragraphs
+    // on this page only, so Pinos tests winter intent, not just hiking.
     description:
-      "Mount Pinos, Ventura County's 8,839-ft high point: a 3 to 4 mile round trip from Chula Vista trailhead with 500 to 600 ft of gain, parking passes and snow.",
+      'Mount Pinos is a winter snowshoe, cross-country ski and snow play area in Ventura County, CA. Summit route, chain rules, parking passes and summer hiking.',
     heroAlt:
       'Rounded summit of Mount Pinos above a meadow of yellow wildflowers, with scattered pines under a clear sky',
   },
