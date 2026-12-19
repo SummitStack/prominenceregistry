@@ -89,14 +89,14 @@ export const peakListDefinitions: PeakListDefinition[] = [
     slug: 'lower-48-ultras',
     title: 'Lower 48 Ultra-Prominent Peaks',
     description:
-      'The 57 ultra-prominent peaks of the contiguous United States, ranked by topographic prominence.',
+      'All 57 ultra-prominent peaks in the Lower 48, ranked by prominence from Mount Rainier, Mount Whitney and Mount Shasta, with elevation and YDS class.',
     getPeaks: getLower48Ultras,
   },
   {
     slug: 'lower-48-top-100-prominence',
     title: 'Lower 48 Top 100 Prominence Peaks',
     description:
-      'The 100 most prominent peaks in the contiguous United States, ranked by clean topographic prominence.',
+      'The 100 most prominent peaks in the Lower 48, ranked by clean prominence: Mount Rainier, Mount Whitney, Mount Shasta, Mount Elbert and 96 more.',
     getPeaks: getLower48Top100Prominence,
     buildCopy: buildTop100Copy,
   },
@@ -104,14 +104,14 @@ export const peakListDefinitions: PeakListDefinition[] = [
     slug: 'california-top-25-prominence-peaks',
     title: "California's 25 Most Prominent Peaks",
     description:
-      'The 25 California peaks with the greatest topographic prominence, ranked by prominence rather than elevation.',
+      "California's 25 most prominent peaks, ranked by prominence rather than elevation: Mount Whitney, Mount Shasta, San Jacinto Peak and 22 more.",
     getPeaks: getCaliforniaTop25Prominence,
   },
   {
     slug: 'california-3000-foot-prominence-peaks',
     title: 'California 3,000-Foot Prominence Peaks',
     description:
-      'Every California peak with at least 3,000 feet of topographic prominence, ranked by clean prominence.',
+      'Every California peak with at least 3,000 feet of prominence, ranked by clean prominence and led by Mount Whitney, Mount Shasta and San Jacinto Peak.',
     getPeaks: getCalifornia3000Prominence,
   },
 ];
