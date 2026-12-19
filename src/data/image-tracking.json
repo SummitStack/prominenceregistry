@@ -551,6 +551,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:The_Chin_of_Mount_Mansfield,_June_2007.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "mount-diablo",
+      "name": "Mount Diablo",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mount_Diablo_from_Quarry_Hill_in_Shell_Ridge_Open_Space.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

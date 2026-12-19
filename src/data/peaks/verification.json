@@ -1273,5 +1273,27 @@
       ],
       "notes": "Elevation: published value 4,396 ft (LiDAR, ListsOfJohn); USGS map 4,393 ft; Wikipedia infobox and GMC 4,395 ft. NE Fifty Finest row keeps 4,393/3,640. Prominence: published value 3,653 ft (LiDAR; key col 743 ft at 44.49617, -72.6509); map 3,643 ft; Wikipedia 3,633 ft. Isolation 52.04 mi; line parent Mount Adams (NH), proximate parent Giant Mountain (NY). Vermont #1 elevation and prominence; Chittenden County high point. Registry floor: the 5,000 ft schema elevation floor was lowered to 2,000 ft and VT/MA added to valid states so NE Fifty Finest pages below 5,000 ft emit Mountain JSON-LD. Route: CCC Road about 1 mi (GMC 0.9-1.0, Trailfinder 1.1) + Sunset Ridge Trail 2.0 mi (Trailfinder; Hiking Project 1.7 to the ridge) + Long Trail 0.2 mi (GMC; one blog 0.4) = 6.4-6.7 mi RT; SummitPost 6.6 mi, 2,600 ft; GMC loops 6.0-6.7 mi, 2,600 ft. Time: SummitPost half a day; 4-6 hr stat is an estimate. Trailhead elevation ~2,350 ft (Hiking Project segment low 2,349). Day-use rate $5 adult / $2 child from Vermont State Parks' published rates; collection at Underhill not separately confirmed (Trailfinder lists fees). Park season and hours from vtstateparks.com; off-season parking before the gate (GMC 2026), winter adds ~0.75 mi (Hiking Project). Mud-season closures per GMC/FPR (typically to Memorial Day weekend). First Sunset Ridge footbridge closed Nov 1, 2024 with a flagged detour, replacement planned spring 2025 (GMC alert); current status not confirmed. Alpine zone: UVM ~400 acres of ridge, three alpine peatlands (only known in VT), diapensia; GMC ~110 acres of tundra (Wikipedia says ~200); dogs leashed, rock walk and white string. Taft Lodge reopened Sept 2, 2026; no tenting above 2,500 ft (GMC alert). Face-feature elevations from SummitPost; Abenaki name and town history from Wikipedia. Rescue: Hell Brook, Nov 2025 (Fox Weather). Hero image: Joe Calzarette, Wikimedia Commons, public domain, credited in the page footnote."
     }
+  },
+  {
+    "slug": "mount-diablo",
+    "dataSource": "California State Parks, Mount Diablo Interpretive Association, ListsOfJohn, CSU East Bay, Wikipedia, SummitPost, Hiking Project, MTB Project, Gaia GPS, The Outbound, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-19",
+      "checkedAgainst": [
+        "California State Parks",
+        "Mount Diablo Interpretive Association",
+        "ListsOfJohn",
+        "CSU East Bay",
+        "Wikipedia",
+        "SummitPost",
+        "Hiking Project",
+        "MTB Project",
+        "Gaia GPS",
+        "The Outbound",
+        "route documentation"
+      ],
+      "notes": "Elevation: 3,849 ft LiDAR and map (ListsOfJohn); NGS/Wikipedia 3,849 ft NAVD88; State Parks brochure 3,849 ft. Prominence: published 3,097 ft (LiDAR, key col 752 ft at 37.74332, -121.66276); map 3,119 ft; Wikipedia 3,109 ft; prior registry 3,108 ft (unsourced). Isolation 29.73 mi (was 32.8); line parent Eylar Mountain; Contra Costa County highpoint; CA prominence rank 46 (LoJ). Range set to Diablo Range (was Central California Coast Ranges). Route: Mitchell Canyon Fire Road ~3.8 mi to Deer Flat, Deer Flat Road ~1.5 mi to Juniper Campground (HP ~1 mi, MTB Project 2.8 mi segment), Juniper Trail ~1 mi to lower summit lot, Summit Trail to building; one-way 6.5-6.8 mi (Gaia 6.5, Outbound 6.8); RT ~13 mi (MDIA Mitchell Canyon to Summit loop 13 mi; HP loop 13.7; socalhiker 13.2). Gain ~3,300 ft (3,849 - ~600 ft trailhead; HP 3,378, socalhiker 3,529). Time 5-7 hr (socalhiker, similar loop). Trailhead coords consensus of MTB Project/onX/Hiking Project (no official). Fees: $6 Mitchell Canyon/Macedo Ranch cash or check; $10 North/South Gate (parks.ca.gov, checked Dec 2026; MDIA lists $9/$5 senior rates). Hours: 2026 superintendent's operating-hours order (closed 45 min after sunset to 8 a.m., no entry after sunset). Fire: 2026 fire safety closure order (park closed at the top of the danger matrix; Red Flag Warning bans all fires, gas stoves allowed). Drinking fountain at lower summit parking lot (State Parks accessible features); MDIA: no potable water on trails. Summit Building: CCC from 1938, Fossil Ridge sandstone (MDIA); summit inside building (MDIA rotunda). Beacon 1928 Standard Oil, relit Dec 7 1964 by Adm. Nimitz, annually since (CSU East Bay Dec 2026). Initial Point 1851, Leander Ransom (State Parks brochure and 175th anniversary release). Park parcel 1921, 20,000+ acres, North Peak 3,557 ft, Lassen visible (brochure says nearly 200 mi; ~181 mi by coordinates). Name: Monte del Diablo willow thicket near Concord (brochure). Campgrounds: Juniper 36 / Live Oak 22 reservable, Junction 6 FCFS, showers at Juniper and Live Oak, water may be limited in drought (MDIA). Castle Rock/Knobcone Point peregrine closures Feb-Jul are off-route. Hero image: Miguel Vieira via Flickr, Wikimedia Commons, CC BY 2.0, credited in the page footnote."
+    }
   }
 ]

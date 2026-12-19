@@ -2239,14 +2239,14 @@
     "slug": "mount-diablo",
     "name": "Mount Diablo",
     "state": "CA",
-    "elevation": 3848.5,
-    "prominence": 3108,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 32.8,
-    "mountainRange": "Central California Coast Ranges",
-    "easiestYdsClass": null,
-    "published": false
+    "elevation": 3849,
+    "prominence": 3097,
+    "latitude": 37.88166,
+    "longitude": -121.91436,
+    "isolation": 29.73,
+    "mountainRange": "Diablo Range",
+    "easiestYdsClass": "1",
+    "published": true
   },
   {
     "slug": "copernicus-peak",
