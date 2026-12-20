@@ -6147,5 +6147,88 @@
         "href": "https://parks.ca.gov/NewsRelease/1545"
       }
     ]
+  },
+  {
+    "slug": "emory-peak",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "6–8 hours",
+    "distance": 10.5,
+    "distanceMin": 10,
+    "distanceMax": 10.5,
+    "distanceDisplay": "10.5 miles round-trip",
+    "gain": 2500,
+    "gainMin": 2430,
+    "gainMax": 2500,
+    "gainDisplay": "2,500 ft",
+    "season": "October-April",
+    "bestRoute": "Pinnacles Trail",
+    "ydsClass": "3",
+    "permitRequired": false,
+    "permitSeason": "No permit is needed for a day hike. Big Bend National Park charges an entrance fee of $30 per private vehicle, valid for 7 days. Overnight stays in the High Chisos require a $10-per-night backcountry use permit: Recreation.gov from November 1 to April 30, in person only from May 1 to October 31.",
+    "permitFee": "$30 per vehicle",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/emory-peak.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "scrambling-exposed",
+      "heat-exhaustion",
+      "dehydration",
+      "bears"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling"
+    ],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "The Chisos Basin Road climbs 6 miles from the park's main road with sharp curves and grades up to 15 percent, and the Park Service does not recommend it for trailers over 20 feet or RVs over 24 feet. The 2026 Chisos Basin construction closure was cancelled, and the Basin remains open.",
+    "hasSafetyNote": true,
+    "safetyNote": "The National Park Service advises against the last mile of the climb when thunderstorms threaten, especially during the July to September monsoon. There is no water on the route, so carry all of it from the start, about a liter per person for each hour of hiking.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "NPS: Emory Peak Trail",
+        "description": "Distance, elevation change, hiking time and cautions for the Pinnacles and Emory Peak trails.",
+        "href": "https://www.nps.gov/places/emory-peak-trail.htm"
+      },
+      {
+        "section": "route-details",
+        "label": "Big Bend alerts and conditions",
+        "description": "Current closures, road conditions and Chisos Basin services from the National Park Service.",
+        "href": "https://www.nps.gov/bibe/planyourvisit/conditions.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Backpacking in the Chisos",
+        "description": "How and when to get Chisos Mountains backpacking permits online or in person.",
+        "href": "https://www.nps.gov/bibe/planyourvisit/backpacking_chisos.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Big Bend fees and passes",
+        "description": "Entrance, backcountry permit and campground fees.",
+        "href": "https://www.nps.gov/bibe/planyourvisit/fees.htm"
+      }
+    ]
   }
 ]
