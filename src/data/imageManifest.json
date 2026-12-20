@@ -1528,5 +1528,23 @@
       "webp": "/images/peaks/optimized/mount-diablo-card-300.webp",
       "jpg": "/images/peaks/optimized/mount-diablo-card-300.jpg"
     }
+  },
+  "emory-peak": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/emory-peak-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/emory-peak-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/emory-peak-hero-768.webp",
+      "jpg": "/images/peaks/optimized/emory-peak-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/emory-peak-card-400.webp",
+      "jpg": "/images/peaks/optimized/emory-peak-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/emory-peak-card-300.webp",
+      "jpg": "/images/peaks/optimized/emory-peak-card-300.jpg"
+    }
   }
 }

@@ -1121,14 +1121,14 @@
     "slug": "emory-peak",
     "name": "Emory Peak",
     "state": "TX",
-    "elevation": 7812,
-    "prominence": 4495,
-    "latitude": 29.246,
-    "longitude": -103.3053,
-    "isolation": 46.2,
+    "elevation": 7833,
+    "prominence": 4498,
+    "latitude": 29.24604,
+    "longitude": -103.30532,
+    "isolation": 42.22,
     "mountainRange": "Chisos Mountains",
     "easiestYdsClass": "3",
-    "published": false
+    "published": true
   },
   {
     "slug": "signal-peak-nevada",

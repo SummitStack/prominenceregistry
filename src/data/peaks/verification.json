@@ -1295,5 +1295,25 @@
       ],
       "notes": "Elevation: 3,849 ft LiDAR and map (ListsOfJohn); NGS/Wikipedia 3,849 ft NAVD88; State Parks brochure 3,849 ft. Prominence: published 3,097 ft (LiDAR, key col 752 ft at 37.74332, -121.66276); map 3,119 ft; Wikipedia 3,109 ft; prior registry 3,108 ft (unsourced). Isolation 29.73 mi (was 32.8); line parent Eylar Mountain; Contra Costa County highpoint; CA prominence rank 46 (LoJ). Range set to Diablo Range (was Central California Coast Ranges). Route: Mitchell Canyon Fire Road ~3.8 mi to Deer Flat, Deer Flat Road ~1.5 mi to Juniper Campground (HP ~1 mi, MTB Project 2.8 mi segment), Juniper Trail ~1 mi to lower summit lot, Summit Trail to building; one-way 6.5-6.8 mi (Gaia 6.5, Outbound 6.8); RT ~13 mi (MDIA Mitchell Canyon to Summit loop 13 mi; HP loop 13.7; socalhiker 13.2). Gain ~3,300 ft (3,849 - ~600 ft trailhead; HP 3,378, socalhiker 3,529). Time 5-7 hr (socalhiker, similar loop). Trailhead coords consensus of MTB Project/onX/Hiking Project (no official). Fees: $6 Mitchell Canyon/Macedo Ranch cash or check; $10 North/South Gate (parks.ca.gov, checked Dec 2026; MDIA lists $9/$5 senior rates). Hours: 2026 superintendent's operating-hours order (closed 45 min after sunset to 8 a.m., no entry after sunset). Fire: 2026 fire safety closure order (park closed at the top of the danger matrix; Red Flag Warning bans all fires, gas stoves allowed). Drinking fountain at lower summit parking lot (State Parks accessible features); MDIA: no potable water on trails. Summit Building: CCC from 1938, Fossil Ridge sandstone (MDIA); summit inside building (MDIA rotunda). Beacon 1928 Standard Oil, relit Dec 7 1964 by Adm. Nimitz, annually since (CSU East Bay Dec 2026). Initial Point 1851, Leander Ransom (State Parks brochure and 175th anniversary release). Park parcel 1921, 20,000+ acres, North Peak 3,557 ft, Lassen visible (brochure says nearly 200 mi; ~181 mi by coordinates). Name: Monte del Diablo willow thicket near Concord (brochure). Campgrounds: Juniper 36 / Live Oak 22 reservable, Junction 6 FCFS, showers at Juniper and Live Oak, water may be limited in drought (MDIA). Castle Rock/Knobcone Point peregrine closures Feb-Jul are off-route. Hero image: Miguel Vieira via Flickr, Wikimedia Commons, CC BY 2.0, credited in the page footnote."
     }
+  },
+  {
+    "slug": "emory-peak",
+    "dataSource": "National Park Service, ListsOfJohn, Wikipedia, SummitPost, Hiking Project, Earth Trekkers, onX, FKT, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-20",
+      "checkedAgainst": [
+        "National Park Service",
+        "ListsOfJohn",
+        "Wikipedia",
+        "SummitPost",
+        "Hiking Project",
+        "Earth Trekkers",
+        "onX",
+        "FKT",
+        "route documentation"
+      ],
+      "notes": "Elevation: 7,833 ft LiDAR, 7,825 ft map (ListsOfJohn 16747); NPS fact sheet 7,832 ft; Wikipedia 7,825 ft NGVD29; prior registry 7,812 (unsourced). Prominence: 4,498 ft LiDAR, 4,495 map, key col 3,335 ft LiDAR at about 29.60655, -103.58096; Wikipedia 4,485. Isolation 42.22 mi (was 46.2); line parent Mount Livermore (~109 mi NNW by coordinates); TX prominence rank 1, TX elevation rank 11 (LoJ). Route: NPS Emory Peak Trail page: Pinnacles Trail 3.8 mi to junction, Emory Peak Trail 1.4 mi, 10.5 mi RT, 2,500 ft, 6-8 hr, last 0.25 mi steep, final 25 ft exposed scramble without rope, rails or artificial handholds; NPS Mountain Hikes page gives 10.5 or 10.0 mi depending on copy (min distance 10.0). Net gain 7,833 - 5,401 (Chisos Basin, NPS fact sheet) = 2,432. Higher of two summit outcrops (SummitPost log Nov 2021, FKT route). Bear boxes at junction (Hiking Project, Earth Trekkers, SummitPost); composting toilet at Pinnacles Pass (NPS Chisos camping guide). Trailhead coords from onX map centre (no official). Fees: $30 vehicle / $25 motorcycle / $15 individual, 7 days (NPS fees). Backcountry $10/night; Chisos permits Recreation.gov Nov 1-Apr 30, in person May 1-Oct 31 (NPS backpacking page updated Nov 29 2026). Camping guide 2020: designated sites with food lockers, TM-1 80 yd off Pinnacles Trail at top of Pinnacles Pass, PI sites on spur ~2.5 mi up, Colima on saddle south of Emory, no campfires, no pets, max group 15. Basin Campground 63 sites, $16. Basin construction closure cancelled (NPS Apr 1 2026); alerts Dec 10 2026 show Basin VC open, lodge restaurant closed. Basin water: Oak Spring pump failure Dec 23 2025 (NPS), so the page says carry all water. Basin Road 6 mi, grades to 15%, trailers >20 ft / RVs >24 ft not recommended (NPS paved roads). Geology 38-32 Ma rhyolite, pyroclastic-flow pinnacles; Chisos only US range entirely within a national park (NPS Chisos Mountains wayside). Naming: William H. Emory, chief surveyor of 1852 boundary survey (Wikipedia). Park 801,163 acres, established 1944 (NPS fact sheet). Hero image: Adavyd, Wikimedia Commons, CC BY-SA 3.0, credited in the page footnote."
+    }
   }
 ]
