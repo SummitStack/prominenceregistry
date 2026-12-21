@@ -499,9 +499,9 @@
       "slug": "copper-butte",
       "name": "Copper Butte",
       "primary_image_url": "",
-      "has_raw_image": false,
-      "needs_image": "yes",
-      "notes": "No free-licensed photo of Copper Butte found on Wikimedia Commons or Flickr (2026-12-16). Page unpublished until a hero is captured."
+      "has_raw_image": true,
+      "needs_image": "no",
+      "notes": "Site owner's own photo (2026-12-21)."
     },
     {
       "slug": "mount-baldy-arizona",

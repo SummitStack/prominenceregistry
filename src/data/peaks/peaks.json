@@ -933,7 +933,8 @@
     "isolation": 30.5,
     "mountainRange": "Columbia Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "heroImageAlt": "Copper Butte's forested summit cone with standing burned snags, seen from a dirt clearing below under a clear blue sky",
+    "published": true
   },
   {
     "slug": "mount-baldy-arizona",
