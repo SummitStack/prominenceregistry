@@ -265,8 +265,8 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
 
         <div class="map-controls">
           <div class="filter-group" role="group" aria-label="Show peaks">
-            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All peaks<span class="filter-count">{counts.all}</span></button>
-            <button type="button" class="filter-btn" data-filter="ultra" aria-pressed="false">Ultras<span class="filter-count">{counts.ultra}</span></button>
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="false">All peaks<span class="filter-count">{counts.all}</span></button>
+            <button type="button" class="filter-btn" data-filter="ultra" aria-pressed="true">Ultras<span class="filter-count">{counts.ultra}</span></button>
             <button type="button" class="filter-btn" data-filter="top100" aria-pressed="false">Top 100<span class="filter-count">{counts.top100}</span></button>
           </div>
           <div class="legend" aria-hidden="true">
@@ -405,7 +405,7 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
         });
 
         const requested = new URLSearchParams(window.location.search).get('show');
-        show(requested && tests[requested] ? requested : 'all');
+        show(requested && tests[requested] ? requested : 'ultra');
       })();
     </script>
   </body>
