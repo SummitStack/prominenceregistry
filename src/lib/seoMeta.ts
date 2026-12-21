@@ -44,6 +44,7 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'emory-peak': 'Emory Peak Hiking Guide: Big Bend Trail, Permits & Summit Scramble',
   'mount-wrightson': 'Mount Wrightson Hiking Guide: Old Baldy Trail, Madera Canyon & Permits',
   'copper-butte': 'Copper Butte Hiking Guide: Old Stage Trail, Kettle Crest & Lookout Site',
+  'round-mountain-washington': 'Round Mountain Hiking Guide: Darrington Trail, Coney Pass & Winter Route',
 };
 
 const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
@@ -77,6 +78,8 @@ const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
     "Hike Mount Wrightson, the Santa Rita Mountains' highest point, via Old Baldy Trail: 10.8 miles round trip, 4,000 ft gain, $8 day-use fee, no permit.",
   'copper-butte':
     "Hike Copper Butte, the Kettle River Range's highest point, via the Old Stage Trail: 6 miles round trip, 1,650 ft gain, no permit or fee.",
+  'round-mountain-washington':
+    "Hike Round Mountain near Darrington, Skagit County's most prominent peak, via the old Round Mountain Trail: 5 miles round trip, 2,300 ft gain, no permit.",
   'sierra-blanca-peak':
     'Sierra Blanca Peak guide with access rules, route context, permits, elevation, prominence, terrain notes, and planning cautions.',
   'mcdonald-peak':

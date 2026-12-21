@@ -6310,5 +6310,89 @@
         "href": "https://www.fs.usda.gov/r03/coronado/recreation/mount-wrightson-wilderness"
       }
     ]
+  },
+  {
+    "slug": "round-mountain-washington",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "4–7 hours",
+    "distance": 5,
+    "distanceMin": 4.8,
+    "distanceMax": 5.2,
+    "distanceDisplay": "5 miles round-trip",
+    "gain": 2300,
+    "gainMin": 2000,
+    "gainMax": 2400,
+    "gainDisplay": "2,300 ft",
+    "season": "June-October",
+    "bestRoute": "Round Mountain Trail",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee. A Washington Sno-Park permit is required to park at the Segelson Creek Sno-Park on Forest Road 18 from December 1 to April 30.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/round-mountain-washington.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "bears",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "trekking_poles",
+      "water_capacity",
+      "gaiters",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "water-capacity",
+        "shell-jacket",
+        "insulating-layer"
+      ],
+      "secondary": [
+        "gaiters",
+        "compass",
+        "microspikes",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Where the trail fades in the basin, climb the talus gully south of the summit; the saddle to the east leads to the east ridge, which breaks off in cliffs. The basin creek is dry by late summer, so carry water for the whole trip.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "SummitPost: New Round Mountain Trail",
+        "description": "Forest Road 18 and 1850 directions and the flagged trail from Deer Creek Pass to the summit basin.",
+        "href": "https://summitpost.org/new-round-mountain-trail/634957"
+      },
+      {
+        "section": "route-details",
+        "label": "Discover Darrington: Round Mountain Trail",
+        "description": "Local history of Trail #664 and notes on the user trail, basin and side trips.",
+        "href": "https://www.discoverdarrington.com/?p=672"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Darrington Ranger District",
+        "description": "Ranger district contacts for road and trail conditions.",
+        "href": "https://www.fs.usda.gov/r06/mbs/recreation/darrington-ranger-district"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Mount Baker-Snoqualmie Alerts",
+        "description": "Current forest orders, road closures and fire restrictions.",
+        "href": "https://fs.usda.gov/r06/mbs/alerts"
+      }
+    ]
   }
 ]
