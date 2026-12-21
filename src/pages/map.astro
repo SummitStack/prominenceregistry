@@ -61,7 +61,7 @@ const breadcrumbStructuredData = {
   '@id': `${canonical}#breadcrumb`,
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Prominence Registry', item: `${SITE_URL}/` },
-    { '@type': 'ListItem', position: 2, name: 'Peak Map', item: canonical },
+    { '@type': 'ListItem', position: 2, name: 'Ultra-Prominent Peaks Map', item: canonical },
   ],
 };
 
@@ -247,7 +247,7 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
         <a href="/" class="page-nav-brand">Prominence Registry</a>
         <div class="page-nav-links">
           <a href="/#database">Directory</a>
-          <a href="/map/" class="active">Map</a>
+          <a href="/map/" class="active">Maps</a>
           <a href="/glossary/">Glossary</a>
           <a href="/about/">About</a>
         </div>
@@ -256,8 +256,8 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
 
     <main>
       <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Prominence Registry</a> / <span aria-current="page">Peak Map</span></nav>
-        <h1 class="page-title">Map of the Lower 48's Most Prominent Peaks</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Prominence Registry</a> / <span aria-current="page">Ultra-Prominent Peaks Map</span></nav>
+        <h1 class="page-title">Lower 48 Ultra-Prominent Peaks Map</h1>
         <p class="intro">
           All {counts.ultra} <a href="/lists/lower-48-ultras/">ultra-prominent peaks</a> and the rest of the
           registry on one map. Blue pins have a full route guide: tap one for elevation, prominence and the link.
