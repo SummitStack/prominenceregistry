@@ -1297,6 +1297,26 @@
     }
   },
   {
+    "slug": "santiago-peak",
+    "dataSource": "Cleveland National Forest, ListsOfJohn, Federal Register, USGS Geolex, Wikipedia, Hundred Peaks Section, SummitPost, HikingGuy, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-21",
+      "checkedAgainst": [
+        "Cleveland National Forest",
+        "ListsOfJohn",
+        "Federal Register",
+        "USGS Geolex",
+        "Wikipedia",
+        "Hundred Peaks Section",
+        "SummitPost",
+        "HikingGuy",
+        "route documentation"
+      ],
+      "notes": "Elevation: 5,689 ft LiDAR, 5,687 map (ListsOfJohn 16758, now titled John Wayne Peak, alternate Santiago Peak); Wikipedia 5,689 NAVD88; prior registry 5,690. Prominence: 4,391 LiDAR, 4,397 map (prior 4,397); Wikipedia 4,387. Key col 1,298 LiDAR at 33.61450, -117.29023, ~15.5 mi bearing 115. Isolation 34.92 mi (was 33.6); line parent Thomas Mountain, proximate parent Rafael Benchmark. Orange County and Santa Ana Mountains high point; CA prominence rank 13 (LoJ). Modjeska 5,496 (Wikipedia). Name: Santiago Creek named July 27 1769 (Crespi, Portola expedition) for Saint James; USGS Corona 30' sheet surveyed 1894 (HPS). Kalawpa and Juaneño Band of Mission Indians, Acjachemen Nation objection (Newsweek Dec 7 2026). Executive Order 14440, Dec 4 2026 (Federal Register): Secretary of the Interior shall rename Santiago Peak 'John Wayne Peak'; GNIS change reported by Newsweek; Commons/Wikidata cite Secretary's Order 3457. Page title kept as Santiago Peak per owner. Geology: type locality of Santiago Peak Volcanics (USGS Geolex), 128-110 Ma arc (SDSU). Route: HPS 18a and SummitPost: Holy Jim lot BM 1746, 4.6 mi up Trabuco Creek Road; falls spur 1-1.4 mi; Bear Springs BM 3965 at ~4.9 mi; Upper Holy Jim leaves Main Divide ~300 yd above spring, rejoins at 4,875; summit 0.1 mi past locked gate (HPS). 16 mi / ~4,000 ft (Wikipedia, SummitPost), 15.8 / 4,200 / 7-10 hr (HikingGuy), 16.6 (trailtopeak), 18 (HPS); net 3,939. Trailhead coords stavislost (trip report). James T. Smith 'Cussin' Jim' (OC history blog, SummitPost). Closure: Forest Order 02-26-09, May 27 2026 - May 26 2027, closes Holy Jim Trail 6W03, Holy Jim Road 6S14, Trabuco Canyon Road 6S13, Joplin Trail 6W02 and others; boundary from BM 5015 hairpin along eastern edge of North Main Divide Road (3S04); 3S04 not listed closed and listed Open (USFS Dec 9 and 14 2026). Maple Springs: USFS page 'Adventure Pass Required', visitor center closed, no water; 5S04 Open subject to weather/fire closure (Dec 14 2026); HPS Route 3 12.0 mi gate to locked radio-site gate. Adventure Pass $5/$30, ATB accepted (USFS R5 passes). Dispersed camping Order 02-26-11, 14 days per calendar year. Fire order 02-26-10 expired Dec 31 2026 framing; no 2027 order found Dec 20. Heat over 100F and Oct-Mar season (HikingGuy); Bear Springs unreliable (SummitPost); downed trees in burn areas (onX); snow at least once most winters (Wikipedia), ice on towers (SummitPost). Trabuco Ranger District (951) 736-1811. Hero image: Nandaro (Dec 18 2008, Rancho Santa Margarita), Wikimedia Commons, CC BY-SA 3.0, credited in the page footnote."
+    }
+  },
+  {
     "slug": "emory-peak",
     "dataSource": "National Park Service, ListsOfJohn, Wikipedia, SummitPost, Hiking Project, Earth Trekkers, onX, FKT, route documentation",
     "verification": {

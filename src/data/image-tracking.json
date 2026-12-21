@@ -560,6 +560,13 @@
       "needs_image": "no"
     },
     {
+      "slug": "santiago-peak",
+      "name": "Santiago Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Snow_on_Saddleback_(2008)_01.JPG",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "emory-peak",
       "name": "Emory Peak",
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Emory_Peak_Chisos_Mountains_Big_Bend_DSC_5438_ed_ad.jpg",

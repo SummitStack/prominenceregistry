@@ -35,6 +35,7 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'pikes-peak': 'Pikes Peak Hiking Guide: Route, Elevation & Difficulty',
   'mount-mitchell': 'Mount Mitchell Hiking Guide: Route, Elevation & Difficulty',
   'mount-cleveland': 'Mount Cleveland Climbing Guide: Route, Access, Gear & Hazards',
+  'santiago-peak': 'Santiago Peak Hike: Holy Jim Trail, Maple Springs Road & Closures',
   'sierra-blanca-peak': 'Sierra Blanca Peak Access Guide: Route, Permits & Planning',
   'mcdonald-peak': 'McDonald Peak Access Guide: Route, Permits & Planning',
   'snowshoe-peak': 'Snowshoe Peak Climbing Guide: Route, Gear & Hazards',
@@ -56,6 +57,8 @@ const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
     'Avalanche Gulch guide with summit pass rules, Bunny Flat approach, Helen Lake camping, spring snow gear, hazards, and season timing.',
   'grand-teton':
     'Plan Grand Teton with route options, climbing permits, camping zones, technical gear, exposure, hazards, and season timing.',
+  'santiago-peak':
+    "Hike Santiago Peak, Orange County's highest point: Holy Jim Trail closed to May 2027, Maple Springs Road approach, Adventure Pass parking, no permit.",
   'mount-olympus':
     'Plan Mount Olympus with Blue Glacier access, wilderness permits, camps, glacier travel, summit block climbing, and approach mileage.',
   'kings-peak':

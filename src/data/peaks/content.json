@@ -1839,6 +1839,26 @@
     "footnote": "Summit N 37.88166° W 121.91436° (ListsOfJohn). Mitchell Canyon Staging Area N 37.9203° W 121.9418° (approximately 600 ft), 96 Mitchell Canyon Road, Clayton. Elevation 3,849 ft (LiDAR and USGS map); prominence 3,097 ft (LiDAR; map 3,119 ft; often given as 3,109 ft; key col about 752 ft). Mount Diablo State Park, Contra Costa County. Photo: \"Mount Diablo from Quarry Hill in Shell Ridge Open Space\" by Miguel Vieira, Wikimedia Commons, CC BY 2.0, cropped. Sources: California State Parks | Mount Diablo Interpretive Association | ListsOfJohn | route documentation."
   },
   {
+    "slug": "santiago-peak",
+    "overview": [
+      "Santiago Peak is the highest point in Orange County and in the Santa Ana Mountains, a 5,689-foot summit on the Orange-Riverside county line in the Trabuco Ranger District of Cleveland National Forest. Paired with 5,496-foot Modjeska Peak, it forms Saddleback, the double-humped profile seen from much of Southern California. Its 4,391 feet of prominence drops to a key col near 1,300 feet about 15.5 miles east-southeast, and no higher ground lies within 34.92 miles. The summit is a Forest Service communications site crowded with towers and microwave dishes.",
+      "The name comes from Santiago Creek, named for Saint James by the Portola expedition in 1769; the USGS applied it to the peak when it surveyed the Corona quadrangle in 1894. The Acjachemen name for the mountain is Kalawpa. Executive Order 14440, signed December 4, 2026, directed the Secretary of the Interior to rename the peak John Wayne Peak, and the federal place-names database now uses that name; the Juaneño Band of Mission Indians, Acjachemen Nation, objected. The peak is also the type locality of the Santiago Peak Volcanics, Early Cretaceous rocks from an ancient island arc."
+    ],
+    "routeDescription": [
+      "The standard route starts at the Holy Jim trailhead (about 1,750 ft), 4.6 miles up rough dirt Trabuco Creek Road (Trabuco Canyon Road 6S13 on Forest Service orders). The trail follows Holy Jim Canyon, passing a spur to Holy Jim Falls at about 1 to 1.4 miles, then switchbacks up chaparral slopes to Main Divide Road at Bear Springs (about 3,965 ft) near 4.9 miles. The Upper Holy Jim Trail leaves the road about 300 yards above the spring and rejoins Main Divide near 4,875 feet, and the road climbs to the antenna site, where the summit lies 0.1 mile past a locked gate. The round trip is about 16 miles with roughly 4,000 feet of gain, 7 to 10 hours. The canyon is named for beekeeper James T. Smith, known locally as \"Cussin' Jim.\""
+    ],
+    "routeLandmarks": [
+      "Holy Jim trailhead (approximately 1,750 ft)",
+      "Bear Springs on Main Divide Road (approximately 3,965 ft)",
+      "Upper Holy Jim Trail rejoins Main Divide (approximately 4,875 ft)",
+      "Santiago Peak summit (5,689 ft)"
+    ],
+    "permitsClimbing": "No permit is required to hike. An Adventure Pass ($5 per day, $30 per year) or an America the Beautiful pass is required to park at the Maple Springs trailhead and, according to trip reports, at the Holy Jim lot. Passes are sold at Forest Service offices, local vendors and online.",
+    "permitsCamping": "There is no campground on the peak, and the summit is an active communications site. Dispersed camping on Cleveland National Forest is limited to 14 days per calendar year. Fire restrictions change through the year; check the current Cleveland National Forest order before lighting a stove.",
+    "wildlife": "Bear Springs is unreliable, especially in summer and dry years. Motorcycles, 4x4s and mountain bikes share Main Divide and Maple Springs roads. Snow falls at least once in most winters, and ice can coat the summit towers.",
+    "footnote": "Summit N 33.71055° W 117.53420° (ListsOfJohn). Holy Jim trailhead N 33.6770° W 117.5173° (approximately 1,750 ft), end of Trabuco Creek Road; closed through May 26, 2027. Elevation 5,689 ft (LiDAR; map 5,687 ft); prominence 4,391 ft (LiDAR; map 4,397 ft; key col about 1,298 ft). Cleveland National Forest, Orange and Riverside counties. Federal name since December 2026: John Wayne Peak. Photo: \"Snow on Saddleback (2008)\" by Nandaro, Wikimedia Commons, CC BY-SA 3.0, cropped. Sources: Cleveland National Forest | ListsOfJohn | Hundred Peaks Section | route documentation."
+  },
+  {
     "slug": "emory-peak",
     "overview": [
       "Emory Peak is the most prominent mountain in Texas and the highest point of Big Bend National Park, a 7,833-foot summit in the Chisos Mountains of Brewster County. It rises 4,498 feet above its key col, and no higher ground stands within 42 miles. The Chisos climb nearly a mile above the Chihuahuan Desert floor, and the Park Service describes them as the only mountain range in the United States contained entirely within a national park.",
