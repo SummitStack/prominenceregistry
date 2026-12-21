@@ -1,5 +1,6 @@
-import { SITE_URL } from './constants';
-import { getOrganizationId } from './schema-generator';
+import { ORGANIZATION_NAME, SITE_URL } from './constants';
+import { getOrganizationId, getWebSiteId } from './schema-generator';
+import publishDates from '../data/peaks/publishDates.json';
 import type { Peak } from '../types/peak';
 import { buildPeakHeroAlt } from '../utils/imageHelpers';
 
@@ -26,6 +27,32 @@ type ImageObject = {
   caption: string;
   representativeOfPage: true;
 };
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+const publishDateBySlug = publishDates as Record<string, string>;
+
+/**
+ * Article dates. dateModified is the peak's verification.lastChecked (also the
+ * sitemap lastmod). datePublished is the day the page went live, from
+ * src/data/peaks/publishDates.json (taken from git history); the 57 founding
+ * ultras predate the repo's history, so they carry no datePublished.
+ */
+export function getPeakArticleDates(peak: Peak): { datePublished?: string; dateModified?: string } {
+  const published = publishDateBySlug[peak.slug];
+  const lastChecked = peak.verification?.lastChecked;
+  const datePublished = typeof published === 'string' && ISO_DATE.test(published) ? published : undefined;
+  let dateModified =
+    typeof lastChecked === 'string' && ISO_DATE.test(lastChecked) ? lastChecked : undefined;
+  // A page can be checked before it goes live; dateModified never precedes datePublished.
+  if (datePublished && (!dateModified || dateModified < datePublished)) {
+    dateModified = datePublished;
+  }
+  return {
+    ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ? { dateModified } : {}),
+  };
+}
 
 function isAbsoluteHttpUrl(value: string): boolean {
   try {
@@ -106,26 +133,46 @@ export function buildPeakPageStructuredData({
     additionalProperty,
   };
 
+  const organizationRef = {
+    '@type': 'Organization',
+    '@id': getOrganizationId(siteUrl),
+    name: ORGANIZATION_NAME,
+    url: `${siteUrl.replace(/\/$/, '')}/`,
+  };
+  const dates = getPeakArticleDates(peak);
+
+  // The page itself. primaryImageOfPage and breadcrumb are WebPage properties
+  // (schema.org rejects primaryImageOfPage on Article).
+  const webPage: Record<string, unknown> = {
+    '@type': 'WebPage',
+    '@id': peakPageUrl,
+    url: peakPageUrl,
+    name: seoTitle,
+    description: seoDescription,
+    inLanguage: 'en-US',
+    isPartOf: { '@id': getWebSiteId(siteUrl) },
+    about: { '@id': `${peakPageUrl}#mountain` },
+    breadcrumb: { '@id': `${peakPageUrl}#breadcrumb` },
+    ...dates,
+  };
+
   const article: Record<string, unknown> = {
     '@type': 'Article',
     '@id': `${peakPageUrl}#article`,
     headline: seoTitle,
     description: seoDescription,
     url: peakPageUrl,
-    mainEntityOfPage: peakPageUrl,
+    mainEntityOfPage: { '@id': peakPageUrl },
     about: {
       '@id': `${peakPageUrl}#mountain`,
     },
-    // Same @id as the home page Organization, so all pages share one publisher.
-    publisher: {
-      '@type': 'Organization',
-      '@id': getOrganizationId(siteUrl),
-      name: 'Prominence Registry',
-      url: siteUrl,
-    },
+    ...dates,
+    // Same @id as the home page Organization, so all pages share one author/publisher.
+    author: organizationRef,
+    publisher: organizationRef,
   };
 
-  const graph: Record<string, unknown>[] = [mountain, article];
+  const graph: Record<string, unknown>[] = [mountain, webPage, article];
 
   if (imageUrl && isAbsoluteHttpUrl(imageUrl)) {
     const heroImage = buildPrimaryHeroImageObject(
@@ -136,12 +183,13 @@ export function buildPeakPageStructuredData({
     const imageRef = { '@id': heroImage['@id'] };
 
     article.image = imageRef;
-    article.primaryImageOfPage = imageRef;
+    webPage.primaryImageOfPage = imageRef;
     graph.push(heroImage);
   }
 
   const breadcrumbList = {
     '@type': 'BreadcrumbList',
+    '@id': `${peakPageUrl}#breadcrumb`,
     itemListElement: [
       {
         '@type': 'ListItem',

@@ -254,7 +254,7 @@ export function generateOrganizationSchema(siteUrl = SITE_URL): OrganizationSche
     '@type': 'Organization',
     '@id': getOrganizationId(base),
     name: 'Prominence Registry',
-    url: base,
+    url: `${base}/`,
     description:
       'Field guides and climbing information for the most topographically prominent peaks in the contiguous United States.',
     logo: {
