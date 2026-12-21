@@ -46,6 +46,16 @@ const counts = {
 
 const unmappedTop100 = TOP_LIST_SIZE - counts.top100;
 
+// "California has the most with 9, followed by Nevada and Utah with 8 each."
+const ultraStateCounts = [...pins.filter((pin) => pin.ultra).reduce((map, pin) => map.set(pin.state, (map.get(pin.state) ?? 0) + 1), new Map<string, number>())]
+  .sort((a, b) => b[1] - a[1] || getStateName(a[0]).localeCompare(getStateName(b[0])));
+const [leadState, ...restStates] = ultraStateCounts;
+const runnersUp = restStates.filter(([, n]) => n === restStates[0]?.[1]);
+const joinNames = (names: string[]) => names.length <= 1 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+const ultraStateSentence = leadState && runnersUp.length > 0 && leadState[1] > runnersUp[0][1]
+  ? `${getStateName(leadState[0])} has the most with ${leadState[1]}, followed by ${joinNames(runnersUp.map(([code]) => getStateName(code)))} with ${runnersUp[0][1]}${runnersUp.length > 1 ? ' each' : ''}.`
+  : '';
+
 // No-JS and crawler fallback: every mapped peak, grouped by state, linked
 // where a guide exists.
 const byState = new Map<string, typeof pins>();
@@ -66,8 +76,36 @@ const breadcrumbStructuredData = {
   '@id': `${canonical}#breadcrumb`,
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Prominence Registry', item: `${SITE_URL}/` },
-    { '@type': 'ListItem', position: 2, name: 'Ultra-Prominent Peaks Map', item: canonical },
+    { '@type': 'ListItem', position: 2, name: 'Lower 48 Ultras Map', item: canonical },
   ],
+};
+
+const ultraPins = pins.filter((pin) => pin.ultra);
+const collectionStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${canonical}#webpage`,
+  url: canonical,
+  name: MAP_META_TITLE.replace(' | Prominence Registry', ''),
+  description: MAP_META_DESCRIPTION,
+  inLanguage: 'en-US',
+  isPartOf: { '@type': 'WebSite', name: 'Prominence Registry', url: `${SITE_URL}/` },
+  breadcrumb: { '@id': `${canonical}#breadcrumb` },
+  primaryImageOfPage: { '@type': 'ImageObject', url: ogImage },
+  about: { '@type': 'Thing', name: 'Ultra-prominent peaks of the contiguous United States' },
+  mainEntity: {
+    '@type': 'ItemList',
+    '@id': `${canonical}#ultras`,
+    name: 'Ultra-prominent peaks of the Lower 48',
+    numberOfItems: ultraPins.length,
+    itemListOrder: 'https://schema.org/ItemListOrderDescending',
+    itemListElement: ultraPins.map((pin, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: pin.name,
+      ...(pin.href ? { url: `${SITE_URL}${pin.href}` } : {}),
+    })),
+  },
 };
 
 // Escape "<" so peak names can never close the script tag early.
@@ -83,6 +121,7 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
     <SeoMeta title={MAP_META_TITLE} description={MAP_META_DESCRIPTION} canonical={canonical} image={ogImage} />
     <OrganizationSchema />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
+    <script type="application/ld+json" set:html={JSON.stringify(collectionStructuredData)} />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
@@ -161,7 +200,8 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
       @media (min-width: 768px) {
         .page-title { font-size: 48px; }
       }
-      .intro { color: #c0c7d1; max-width: 720px; margin-bottom: 24px; }
+      .intro { color: #c0c7d1; max-width: 760px; margin-bottom: 16px; }
+      .intro + .map-controls { margin-top: 24px; }
       .intro a { color: #9bcfff; text-decoration: underline; text-underline-offset: 3px; }
       .map-controls {
         display: flex;
@@ -271,11 +311,17 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
 
     <main>
       <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Prominence Registry</a> / <span aria-current="page">Ultra-Prominent Peaks Map</span></nav>
-        <h1 class="page-title">Lower 48 Ultra-Prominent Peaks Map</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Prominence Registry</a> / <span aria-current="page">Lower 48 Ultras Map</span></nav>
+        <h1 class="page-title">Lower 48 Ultras Map: All {counts.ultra} Ultra-Prominent Peaks</h1>
         <p class="intro">
-          All {counts.ultra} <a href="/lists/lower-48-ultras/">ultra-prominent peaks</a> and the rest of the
-          registry on one map. Blue pins have a full route guide: tap one for elevation, prominence and the link.
+          The Lower 48 has {counts.ultra} ultra-prominent peaks, or ultras: summits with at least 1,500 meters
+          (4,921 feet) of <a href="/glossary/">prominence</a>. This map puts all of them in one place, from Mount
+          Rainier and Mount Whitney in the West to Mount Mitchell and Mount Washington in the East. {ultraStateSentence}
+        </p>
+        <p class="intro">
+          Tap a pin for elevation, prominence and line parent, then open the route guide. Blue pins have a full guide.
+          The buttons switch to the Top 100 or every peak in the registry, and the
+          <a href="/lists/lower-48-ultras/">Lower 48 ultras list</a> ranks the same {counts.ultra} peaks in a table.
         </p>
 
         <div class="map-controls">
