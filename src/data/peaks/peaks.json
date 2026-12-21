@@ -1109,14 +1109,15 @@
     "slug": "three-fingers",
     "name": "Three Fingers",
     "state": "WA",
-    "elevation": 6865.4,
-    "prominence": 4511.5,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 12.8,
+    "elevation": 6858,
+    "prominence": 4494,
+    "latitude": 48.16994,
+    "longitude": -121.68782,
+    "isolation": 12.77,
     "mountainRange": "Cascade Range",
     "easiestYdsClass": "3",
-    "published": false
+    "heroImageAlt": "Three Fingers, its three rock summits and upper slopes covered in snow, above forested foothills under a clear blue sky",
+    "published": true
   },
   {
     "slug": "emory-peak",

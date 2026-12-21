@@ -39,6 +39,7 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'mcdonald-peak': 'McDonald Peak Access Guide: Route, Permits & Planning',
   'snowshoe-peak': 'Snowshoe Peak Climbing Guide: Route, Gear & Hazards',
   'south-sister': 'South Sister Hiking Guide: Permits, Route & Difficulty',
+  'three-fingers': 'Three Fingers Lookout Hike: Goat Flats Trail, Road Access & Permits',
   'mount-marcy': 'Mount Marcy Hiking Guide: Route, Permits, Elevation & Difficulty',
   'mount-shuksan': 'Mount Shuksan Climbing Guide: Route, Permits, Gear & Difficulty',
   'emory-peak': 'Emory Peak Hiking Guide: Big Bend Trail, Permits & Summit Scramble',
@@ -55,6 +56,8 @@ const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
     'Avalanche Gulch guide with summit pass rules, Bunny Flat approach, Helen Lake camping, spring snow gear, hazards, and season timing.',
   'grand-teton':
     'Plan Grand Teton with route options, climbing permits, camping zones, technical gear, exposure, hazards, and season timing.',
+  'three-fingers':
+    'Climb Three Fingers to its 1930s fire lookout via Goat Flats: 15 miles from Tupso Pass, 4,200 ft gain, ladders, snow, and current road access.',
   'mount-olympus':
     'Plan Mount Olympus with Blue Glacier access, wilderness permits, camps, glacier travel, summit block climbing, and approach mileage.',
   'kings-peak':

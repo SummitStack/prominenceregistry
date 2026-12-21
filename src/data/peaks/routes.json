@@ -5151,6 +5151,91 @@
     ]
   },
   {
+    "slug": "three-fingers",
+    "difficulty": 5,
+    "days": 2,
+    "daysMin": 1,
+    "daysMax": 2,
+    "daysDisplay": "1–2 days",
+    "distance": 15,
+    "distanceMin": 15,
+    "distanceMax": 16,
+    "distanceDisplay": "15 miles from Tupso Pass",
+    "gain": 4200,
+    "gainMin": 4200,
+    "gainMax": 4400,
+    "gainDisplay": "4,200 ft",
+    "season": "July-October",
+    "bestRoute": "Three Fingers Trail #641",
+    "ydsClass": "3",
+    "permitRequired": false,
+    "permitSeason": "No quota or paid permit. The Forest Service says wilderness visitors on the Mt. Baker-Snoqualmie may need to fill out a free self-issue permit at the trailhead. Forest Road 41 is closed to all entry for timber operations through December 31, 2026.",
+    "permitFee": "Free",
+    "permitStatus": "self-register",
+    "heroImage": "/images/peaks/three-fingers.jpg",
+    "hazards": [
+      "exposure",
+      "scrambling-exposed",
+      "off-trail-navigation",
+      "wind-extreme-weather",
+      "bears"
+    ],
+    "technicalRequirements": [
+      "snow-travel",
+      "exposed-scrambling",
+      "off-trail-nav"
+    ],
+    "gear": [
+      "ice_axe",
+      "crampons",
+      "helmet",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "ice-axe",
+        "crampons",
+        "helmet",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "compass",
+        "emergency-comm",
+        "gloves",
+        "sunglasses",
+        "sunscreen"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Cars cannot reach Tupso Pass. The Forest Road 41 bridge over the South Fork of Canyon Creek, about 8 miles up the road, has failed and is closed to vehicles; parties bike or walk the remaining 8.5 to 9 miles of road, or leave it 2.3 miles past the bridge on the Meadow Mountain Trail to Saddle Lake. That puts the full trip at about 25 to 33 miles round trip. The Forest Service has proposed removing the bridge and building a footbridge, with no decision posted.",
+    "hasSafetyNote": true,
+    "safetyNote": "The snowfields past Tin Can Gap and the glacier remnant run out over steep ground, and the rock and ladders below the lookout are exposed; early in the season both hold snow and ice. Carry an ice axe and crampons, and turn back if the ladders are iced.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Forest Service: Three Fingers - Goat Flats - Saddle Lake Trail #641",
+        "description": "Trail description, access status and wilderness rules from the Mt. Baker-Snoqualmie National Forest.",
+        "href": "https://www.fs.usda.gov/r06/mbs/recreation/trails/three-fingers-goat-flats-saddle-lake-trail-641"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Boulder River Wilderness",
+        "description": "Campfire, camping and stock rules for the wilderness from the Forest Service.",
+        "href": "https://www.fs.usda.gov/r06/mbs/recreation/boulder-river-wilderness"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Forest Road 41 timber closure",
+        "description": "Forest Service closure order and dates for the road below the failed bridge.",
+        "href": "https://www.fs.usda.gov/r06/mbs/alerts/forest-service-road-41-closure-timber-operations"
+      }
+    ]
+  },
+  {
     "slug": "kuwohi",
     "difficulty": 1,
     "days": 1,
