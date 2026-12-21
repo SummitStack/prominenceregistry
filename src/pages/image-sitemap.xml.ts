@@ -69,6 +69,16 @@ export async function GET() {
   </url>`;
     });
 
+  // The peak map page's static overview image (shown on the page as a figure).
+  entries.push(`  <url>
+    <loc>${escapeXml(`${SITE_URL}/map/`)}</loc>
+    <image:image>
+      <image:loc>${escapeXml(`${SITE_URL}/images/maps/lower-48-ultras-map-1200.jpg`)}</image:loc>
+      <image:title>Lower 48 ultras map</image:title>
+      <image:caption>Map of the 57 ultra-prominent peaks of the Lower 48</image:caption>
+    </image:image>
+  </url>`);
+
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${entries.join('\n')}

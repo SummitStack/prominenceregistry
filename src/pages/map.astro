@@ -4,12 +4,12 @@ import OrganizationSchema from '../components/OrganizationSchema.astro';
 import SeoMeta from '../components/SeoMeta.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { SITE_URL } from '../lib/constants';
-import { getListOgImage } from '../lib/listOgImage';
 import { MAP_META_DESCRIPTION, MAP_META_TITLE } from '../lib/seoMeta';
 import { getAllPeaksByProminence } from '../data/peakLists';
 import { getStateName } from '../utils/stateNames';
 
 const canonical = `${SITE_URL}/map/`;
+const ULTRAS_MAP_IMAGE = '/images/maps/lower-48-ultras-map-1200.jpg';
 const ULTRA_MIN_PROMINENCE = 5000;
 const TOP_LIST_SIZE = 100;
 
@@ -68,7 +68,10 @@ const stateGroups = [...byState.entries()]
   .map(([code, list]) => ({ code, name: getStateName(code), list }))
   .sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name));
 
-const ogImage = getListOgImage(ranked.slice(0, 10).map(({ peak }) => peak.slug));
+// Static snapshot of the Ultras view (public/images/maps/), used for shares,
+// image search and the overview figure at the foot of the page.
+const ogImage = `${SITE_URL}${ULTRAS_MAP_IMAGE}`;
+const ogImageAlt = 'Map of the 57 ultra-prominent peaks of the Lower 48, each marked with a mountain icon';
 
 const breadcrumbStructuredData = {
   '@context': 'https://schema.org',
@@ -91,7 +94,7 @@ const collectionStructuredData = {
   inLanguage: 'en-US',
   isPartOf: { '@type': 'WebSite', name: 'Prominence Registry', url: `${SITE_URL}/` },
   breadcrumb: { '@id': `${canonical}#breadcrumb` },
-  primaryImageOfPage: { '@type': 'ImageObject', url: ogImage },
+  primaryImageOfPage: { '@type': 'ImageObject', url: ogImage, width: 1200, height: 630, caption: ogImageAlt },
   about: { '@type': 'Thing', name: 'Ultra-prominent peaks of the contiguous United States' },
   mainEntity: {
     '@type': 'ItemList',
@@ -118,7 +121,7 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <FathomAnalytics />
-    <SeoMeta title={MAP_META_TITLE} description={MAP_META_DESCRIPTION} canonical={canonical} image={ogImage} />
+    <SeoMeta title={MAP_META_TITLE} description={MAP_META_DESCRIPTION} canonical={canonical} image={ogImage} imageAlt={ogImageAlt} />
     <OrganizationSchema />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
     <script type="application/ld+json" set:html={JSON.stringify(collectionStructuredData)} />
@@ -294,6 +297,9 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
       .state-grid a { color: #9bcfff; }
       .state-grid a:hover { color: #ffbe57; }
       .state-grid .no-guide { color: #8b92a1; }
+      .overview { margin-top: 56px; }
+      .overview img { display: block; width: 100%; height: auto; border: 1px solid #404850; border-radius: 12px; }
+      .overview figcaption { margin-top: 8px; font-size: 13px; color: #8b92a1; }
     </style>
   </head>
   <body>
@@ -360,6 +366,11 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
             ))}
           </div>
         </section>
+
+        <figure class="overview">
+          <img src={ULTRAS_MAP_IMAGE} alt={ogImageAlt} width="1200" height="630" loading="lazy" decoding="async" />
+          <figcaption>Overview of all {counts.ultra} Lower 48 ultras. Map data © OpenStreetMap contributors.</figcaption>
+        </figure>
       </div>
     </main>
 
