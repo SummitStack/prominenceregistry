@@ -23,7 +23,7 @@ export const GLOSSARY_META_DESCRIPTION =
   'Definitions of prominence, isolation, key col, YDS class, exposure, glacier travel, and other terms used throughout Prominence Registry.';
 
 export const ABOUT_META_DESCRIPTION =
-  'Learn why Prominence Registry publishes carefully sourced route, permit, and planning guides for the 57 ultra-prominent peaks of the lower 48.';
+  'Learn why Prominence Registry publishes carefully sourced route, permit and planning guides to the most prominent peaks of the Lower 48, ultras and beyond.';
 
 const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'mount-rainier': 'Mount Rainier Climbing Guide: Permits, Route, Gear & Hazards',

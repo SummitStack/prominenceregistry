@@ -47,15 +47,19 @@ describe('buildPeakPageStructuredData', () => {
 
     const graph = schema['@graph'] as Record<string, unknown>[];
     const article = graph.find((item) => item['@type'] === 'Article');
+    const webPage = graph.find((item) => item['@type'] === 'WebPage');
     const imageObject = graph.find((item) => item['@type'] === 'ImageObject');
 
     assert.ok(article);
+    assert.ok(webPage);
     assert.ok(imageObject);
     assert.equal(imageObject?.url, imageUrl);
     assert.equal(imageObject?.contentUrl, imageUrl);
     assert.equal(imageObject?.caption, buildPeakImageAlt(publishedPeakWithImage.slug));
     assert.equal(imageObject?.representativeOfPage, true);
-    assert.deepEqual(article?.primaryImageOfPage, { '@id': `${peakPageUrl}#primary-image` });
+    // primaryImageOfPage is a WebPage property; schema.org rejects it on Article.
+    assert.deepEqual(webPage?.primaryImageOfPage, { '@id': `${peakPageUrl}#primary-image` });
+    assert.equal('primaryImageOfPage' in (article ?? {}), false);
     assert.deepEqual(article?.image, { '@id': `${peakPageUrl}#primary-image` });
   });
 
@@ -71,12 +75,40 @@ describe('buildPeakPageStructuredData', () => {
 
     const graph = schema['@graph'] as Record<string, unknown>[];
     const article = graph.find((item) => item['@type'] === 'Article');
+    const webPage = graph.find((item) => item['@type'] === 'WebPage');
     const imageObject = graph.find((item) => item['@type'] === 'ImageObject');
 
     assert.ok(article);
     assert.equal(imageObject, undefined);
     assert.equal('primaryImageOfPage' in (article ?? {}), false);
+    assert.equal('primaryImageOfPage' in (webPage ?? {}), false);
     assert.equal('image' in (article ?? {}), false);
+  });
+
+  it('gives Article an author, publisher and dateModified, and links the WebPage', () => {
+    const peakPageUrl = `${SITE_URL}/${publishedPeakWithImage.slug}/`;
+    const schema = buildPeakPageStructuredData({
+      peak: {
+        ...publishedPeakWithImage,
+        verification: { status: 'verified', lastChecked: '2026-06-24' },
+      } as Peak,
+      peakPageUrl,
+      seoTitle: 'Mount Rainier Guide',
+      seoDescription: 'Field guide to Mount Rainier.',
+    });
+
+    const graph = schema['@graph'] as Record<string, unknown>[];
+    const article = graph.find((item) => item['@type'] === 'Article');
+    const webPage = graph.find((item) => item['@type'] === 'WebPage');
+    const breadcrumb = graph.find((item) => item['@type'] === 'BreadcrumbList');
+
+    assert.equal(article?.dateModified, '2026-06-24');
+    assert.equal((article?.author as Record<string, unknown>)?.['@id'], `${SITE_URL}/#organization`);
+    assert.equal((article?.publisher as Record<string, unknown>)?.['@id'], `${SITE_URL}/#organization`);
+    assert.deepEqual(article?.mainEntityOfPage, { '@id': peakPageUrl });
+    assert.equal(webPage?.['@id'], peakPageUrl);
+    assert.deepEqual(webPage?.breadcrumb, { '@id': `${peakPageUrl}#breadcrumb` });
+    assert.equal(breadcrumb?.['@id'], `${peakPageUrl}#breadcrumb`);
   });
 
   it('keeps Mountain, Article, and BreadcrumbList in the graph', () => {
@@ -94,6 +126,6 @@ describe('buildPeakPageStructuredData', () => {
     const graph = schema['@graph'] as Record<string, unknown>[];
     const types = graph.map((item) => item['@type']);
 
-    assert.deepEqual(types, ['Mountain', 'Article', 'ImageObject', 'BreadcrumbList']);
+    assert.deepEqual(types, ['Mountain', 'WebPage', 'Article', 'ImageObject', 'BreadcrumbList']);
   });
 });

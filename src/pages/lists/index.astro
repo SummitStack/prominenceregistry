@@ -25,6 +25,17 @@ const collectionStructuredData = {
     url: `${SITE_URL}/lists/${list.slug}/`,
   })),
 };
+
+// Matches the visible trail: Prominence Registry / Lists
+const breadcrumbStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  '@id': `${SITE_URL}/lists/#breadcrumb`,
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Prominence Registry', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Lists', item: `${SITE_URL}/lists/` },
+  ],
+};
 ---
 
 <html lang="en">
@@ -34,7 +45,8 @@ const collectionStructuredData = {
   <FathomAnalytics />
   <SeoMeta title={title} description={description} canonical={`${SITE_URL}/lists/`} />
   <OrganizationSchema />
-  <script type="application/ld+json" set:html={JSON.stringify(collectionStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(collectionStructuredData).replace(/</g, '\\u003c')} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }

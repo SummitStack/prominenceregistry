@@ -95,7 +95,12 @@ function collectUrls(value: unknown, urls: string[]): void {
   }
 }
 
-function validatePrimaryImageSchema(slug: string, blocks: JsonObject[], article: JsonObject): void {
+function validatePrimaryImageSchema(
+  slug: string,
+  blocks: JsonObject[],
+  article: JsonObject,
+  webPage: JsonObject | undefined,
+): void {
   const peak = peaksData.find((entry) => entry.slug === slug);
   if (!peak) return;
 
@@ -106,8 +111,8 @@ function validatePrimaryImageSchema(slug: string, blocks: JsonObject[], article:
     if (imageObject) {
       errors.push(`[${slug}] page without hero image must not emit ImageObject JSON-LD`);
     }
-    if ('primaryImageOfPage' in article) {
-      errors.push(`[${slug}] Article.primaryImageOfPage must not be set without a hero image`);
+    if (webPage && 'primaryImageOfPage' in webPage) {
+      errors.push(`[${slug}] WebPage.primaryImageOfPage must not be set without a hero image`);
     }
     return;
   }
@@ -138,18 +143,18 @@ function validatePrimaryImageSchema(slug: string, blocks: JsonObject[], article:
     errors.push(`[${slug}] ImageObject.representativeOfPage must be true`);
   }
 
-  const primaryImage = article.primaryImageOfPage;
+  const primaryImage = webPage?.primaryImageOfPage;
   if (!primaryImage || typeof primaryImage !== 'object') {
-    errors.push(`[${slug}] Article.primaryImageOfPage is missing`);
+    errors.push(`[${slug}] WebPage.primaryImageOfPage is missing`);
     return;
   }
 
   const primaryImageId = (primaryImage as JsonObject)['@id'];
   const imageObjectId = imageObject['@id'];
   if (typeof primaryImageId !== 'string' || primaryImageId.length === 0) {
-    errors.push(`[${slug}] Article.primaryImageOfPage must reference ImageObject @id`);
+    errors.push(`[${slug}] WebPage.primaryImageOfPage must reference ImageObject @id`);
   } else if (typeof imageObjectId === 'string' && primaryImageId !== imageObjectId) {
-    errors.push(`[${slug}] Article.primaryImageOfPage must reference the primary ImageObject`);
+    errors.push(`[${slug}] WebPage.primaryImageOfPage must reference the primary ImageObject`);
   }
 }
 
@@ -163,10 +168,26 @@ function validatePublishedPeak(slug: string, html: string): void {
   const mountain = findByType(blocks, 'Mountain');
   const article = findByType(blocks, 'Article');
   const breadcrumb = findByType(blocks, 'BreadcrumbList');
+  const webPage = findByType(blocks, 'WebPage');
+  const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
 
-  const publisher = article?.publisher as JsonObject | undefined;
-  if (article && (!publisher || publisher['@id'] !== getOrganizationId(SITE_URL))) {
-    errors.push(`[${slug}] Article publisher must carry @id ${getOrganizationId(SITE_URL)}`);
+  for (const role of ['publisher', 'author'] as const) {
+    const entity = article?.[role] as JsonObject | undefined;
+    if (article && (!entity || entity['@id'] !== getOrganizationId(SITE_URL) || typeof entity.name !== 'string')) {
+      errors.push(`[${slug}] Article ${role} must be the Organization (@id ${getOrganizationId(SITE_URL)}, with name)`);
+    }
+  }
+
+  if (!webPage) {
+    errors.push(`[${slug}] published page is missing WebPage JSON-LD`);
+  } else {
+    if (webPage['@id'] !== canonical || webPage.url !== canonical) {
+      errors.push(`[${slug}] WebPage @id and url must equal the canonical URL`);
+    }
+    const isPartOf = webPage.isPartOf as JsonObject | undefined;
+    if (!isPartOf || isPartOf['@id'] !== getWebSiteId(SITE_URL)) {
+      errors.push(`[${slug}] WebPage.isPartOf must reference ${getWebSiteId(SITE_URL)}`);
+    }
   }
 
   if (!mountain) {
@@ -197,7 +218,25 @@ function validatePublishedPeak(slug: string, html: string): void {
       }
     }
 
-    validatePrimaryImageSchema(slug, blocks, article);
+    // schema.org defines primaryImageOfPage on WebPage only.
+    if ('primaryImageOfPage' in article) {
+      errors.push(`[${slug}] Article must not carry primaryImageOfPage (WebPage property)`);
+    }
+
+    const isoDate = /^\d{4}-\d{2}-\d{2}$/;
+    const { datePublished, dateModified } = article;
+    if (typeof dateModified !== 'string' || !isoDate.test(dateModified)) {
+      errors.push(`[${slug}] Article.dateModified must be a YYYY-MM-DD date`);
+    }
+    if (datePublished !== undefined) {
+      if (typeof datePublished !== 'string' || !isoDate.test(datePublished)) {
+        errors.push(`[${slug}] Article.datePublished must be a YYYY-MM-DD date`);
+      } else if (typeof dateModified === 'string' && dateModified < datePublished) {
+        errors.push(`[${slug}] Article.dateModified must not precede datePublished`);
+      }
+    }
+
+    validatePrimaryImageSchema(slug, blocks, article, webPage);
   }
 
   if (!breadcrumb) {
@@ -454,6 +493,56 @@ for (const definition of peakListDefinitions) {
       }
     }
   }
+}
+
+// Other pages with a visible breadcrumb: /lists/, the New England Fifty Finest
+// and Ultras by jut. Their BreadcrumbList must match the visible trail.
+const extraBreadcrumbPages: { label: string; file: string; crumbs: { name: string; item: string }[] }[] = [
+  {
+    label: 'lists',
+    file: path.join(DIST_DIR, 'lists', 'index.html'),
+    crumbs: [
+      { name: 'Prominence Registry', item: `${SITE_URL}/` },
+      { name: 'Lists', item: `${SITE_URL}/lists/` },
+    ],
+  },
+  {
+    label: 'lists/new-england-fifty-finest',
+    file: path.join(DIST_DIR, 'lists', 'new-england-fifty-finest', 'index.html'),
+    crumbs: [
+      { name: 'Prominence Registry', item: `${SITE_URL}/` },
+      { name: 'Lists', item: `${SITE_URL}/lists/` },
+      { name: 'New England Fifty Finest', item: `${SITE_URL}/lists/new-england-fifty-finest/` },
+    ],
+  },
+  {
+    label: 'lists/ultras-by-jut',
+    file: path.join(DIST_DIR, 'lists', 'ultras-by-jut', 'index.html'),
+    crumbs: [
+      { name: 'Prominence Registry', item: `${SITE_URL}/` },
+      { name: 'Lists', item: `${SITE_URL}/lists/` },
+    ],
+  },
+];
+
+for (const page of extraBreadcrumbPages) {
+  if (!fs.existsSync(page.file)) {
+    errors.push(`[${page.label}] missing built page`);
+    continue;
+  }
+  const html = fs.readFileSync(page.file, 'utf8');
+  const breadcrumb = findByType(parseJsonLdBlocks(html), 'BreadcrumbList');
+  const crumbs = Array.isArray(breadcrumb?.itemListElement) ? (breadcrumb.itemListElement as JsonObject[]) : [];
+  if (!breadcrumb) {
+    errors.push(`[${page.label}] BreadcrumbList JSON-LD is missing`);
+    continue;
+  }
+  page.crumbs.forEach((expected, index) => {
+    const crumb = crumbs[index];
+    if (!crumb || crumb.position !== index + 1 || crumb.name !== expected.name || crumb.item !== expected.item) {
+      errors.push(`[${page.label}] BreadcrumbList item ${index + 1} must be ${expected.name} <${expected.item}>`);
+    }
+  });
 }
 
 if (errors.length > 0) {
