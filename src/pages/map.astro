@@ -18,6 +18,8 @@ const TOP_LIST_SIZE = 100;
 // coordinates are left off the map.
 const ranked = getAllPeaksByProminence().map((peak, index) => ({ peak, rank: index + 1 }));
 
+const publishedSlugs = new Set(ranked.filter(({ peak }) => peak.published === true).map(({ peak }) => peak.slug));
+
 const pins = ranked
   .filter(({ peak }) => typeof peak.latitude === 'number' && typeof peak.longitude === 'number')
   .map(({ peak, rank }) => ({
@@ -31,6 +33,9 @@ const pins = ranked
     ultra: peak.prominence >= ULTRA_MIN_PROMINENCE,
     top100: rank <= TOP_LIST_SIZE,
     href: peak.published === true ? `/${peak.slug}/` : null,
+    range: peak.mountainRange,
+    parent: peak.lineParent ?? null,
+    parentHref: peak.lineParentSlug && publishedSlugs.has(peak.lineParentSlug) ? `/${peak.lineParentSlug}/` : null,
   }));
 
 const counts = {
@@ -209,12 +214,22 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
       #peak-map .leaflet-popup-content-wrapper,
       #peak-map .leaflet-popup-tip { background: #181c20; color: #e0e2e8; }
       #peak-map .leaflet-popup-content { margin: 12px 16px; font-family: Inter, system-ui, sans-serif; }
-      .pin-popup-name { font: 700 16px 'Hanken Grotesk', system-ui, sans-serif; margin-bottom: 2px; }
-      .pin-popup-meta { font-size: 13px; color: #c0c7d1; line-height: 1.5; }
-      .pin-popup-rank { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #9bcfff; }
-      .pin-popup-link { display: inline-block; margin-top: 8px; font-weight: 600; color: #9bcfff !important; }
-      .pin-popup-link:hover { color: #ffbe57 !important; }
-      .pin-popup-none { margin-top: 8px; font-size: 13px; color: #8b92a1; }
+      #peak-map .leaflet-popup-content { width: 248px !important; }
+      #peak-map .leaflet-popup-content-wrapper { border: 1px solid #404850; border-radius: 12px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45); }
+      #peak-map .leaflet-popup-close-button { color: #8b92a1; top: 6px; right: 6px; }
+      .pp-top { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+      .pp-rank { font: 500 11px 'JetBrains Mono', ui-monospace, monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #8b92a1; }
+      .pp-badge { font: 600 10px 'JetBrains Mono', ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; color: #0f1419; background: #9bcfff; border-radius: 999px; padding: 1px 7px; }
+      .pp-name { font: 700 18px/1.2 'Hanken Grotesk', system-ui, sans-serif; color: #e0e2e8; }
+      .pp-where { font-size: 12px; color: #8b92a1; margin-top: 2px; }
+      .pp-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; margin: 12px 0 0; padding-top: 10px; border-top: 1px solid #2a3138; }
+      .pp-stats .pp-wide { grid-column: 1 / -1; }
+      .pp-stats dt { font: 500 10px 'JetBrains Mono', ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; color: #8b92a1; }
+      .pp-stats dd { font: 600 15px Inter, system-ui, sans-serif; color: #e0e2e8; margin: 1px 0 0; }
+      .pp-stats dd a { color: #9bcfff !important; text-decoration: underline; text-underline-offset: 2px; }
+      .pp-cta { display: block; margin-top: 12px; padding: 8px 12px; border-radius: 8px; background: #9bcfff; color: #0f1419 !important; font-weight: 600; font-size: 14px; text-align: center; }
+      .pp-cta:hover { background: #ffbe57; }
+      .pp-none { margin-top: 12px; padding: 8px 12px; border-radius: 8px; border: 1px dashed #404850; color: #8b92a1; font-size: 13px; text-align: center; }
       .states { margin-top: 56px; }
       .states h2 {
         font-family: 'Hanken Grotesk', system-ui, sans-serif;
@@ -347,16 +362,22 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
             alt: pin.name,
             zIndexOffset: pin.prom,
           });
+          const parent = pin.parent
+            ? `<div class="pp-wide"><dt>Line parent</dt><dd>${pin.parentHref ? `<a href="${esc(pin.parentHref)}">${esc(pin.parent)}</a>` : esc(pin.parent)}</dd></div>`
+            : '';
           const action = pin.href
-            ? `<a class="pin-popup-link" href="${esc(pin.href)}">Open the guide &rarr;</a>`
-            : '<div class="pin-popup-none">Guide coming soon</div>';
+            ? `<a class="pp-cta" href="${esc(pin.href)}">Open the ${esc(pin.name)} guide &rarr;</a>`
+            : '<div class="pp-none">Guide coming soon</div>';
           marker.bindPopup(
-            `<div class="pin-popup-rank">Rank #${pin.rank}${pin.ultra ? ' · Ultra' : ''}</div>` +
-              `<div class="pin-popup-name">${esc(pin.name)}</div>` +
-              `<div class="pin-popup-meta">${esc(pin.state)} · ${ft(pin.elev)} elevation<br />${ft(pin.prom)} prominence</div>` +
+            `<div class="pp-top"><span class="pp-rank">Rank #${pin.rank}</span>${pin.ultra ? '<span class="pp-badge">Ultra</span>' : ''}</div>` +
+              `<div class="pp-name">${esc(pin.name)}</div>` +
+              `<div class="pp-where">${esc(pin.range)} · ${esc(pin.state)}</div>` +
+              `<dl class="pp-stats"><div><dt>Elevation</dt><dd>${ft(pin.elev)}</dd></div><div><dt>Prominence</dt><dd>${ft(pin.prom)}</dd></div>${parent}</dl>` +
               action,
+            { minWidth: 248, maxWidth: 248 },
           );
           marker.bindTooltip(esc(pin.name), { direction: 'top' });
+          marker.on('popupopen', () => marker.closeTooltip());
           return { pin, marker };
         });
 

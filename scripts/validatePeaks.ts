@@ -37,6 +37,17 @@ if (!failed) {
     peakSlugs.add(peak.slug);
   }
 
+  for (const peak of peakResult.data) {
+    if (peak.lineParentSlug && !peakSlugs.has(peak.lineParentSlug)) {
+      failed = true;
+      console.error(`\npeak "${peak.slug}" has lineParentSlug "${peak.lineParentSlug}", which matches no peak slug`);
+    }
+    if (peak.lineParentSlug === peak.slug) {
+      failed = true;
+      console.error(`\npeak "${peak.slug}" lists itself as its line parent`);
+    }
+  }
+
   for (const route of routeResult.data) {
     if (routeSlugs.has(route.slug)) {
       failed = true;
