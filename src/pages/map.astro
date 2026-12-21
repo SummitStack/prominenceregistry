@@ -366,7 +366,7 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
             ? `<div class="pp-wide"><dt>Line parent</dt><dd>${pin.parentHref ? `<a href="${esc(pin.parentHref)}">${esc(pin.parent)}</a>` : esc(pin.parent)}</dd></div>`
             : '';
           const action = pin.href
-            ? `<a class="pp-cta" href="${esc(pin.href)}">Open the ${esc(pin.name)} guide &rarr;</a>`
+            ? `<a class="pp-cta" href="${esc(pin.href)}">Open the guide &rarr;</a>`
             : '<div class="pp-none">Guide coming soon</div>';
           marker.bindPopup(
             `<div class="pp-top"><span class="pp-rank">Rank #${pin.rank}</span>${pin.ultra ? '<span class="pp-badge">Ultra</span>' : ''}</div>` +
