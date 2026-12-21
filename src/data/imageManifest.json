@@ -1564,5 +1564,23 @@
       "webp": "/images/peaks/optimized/mount-wrightson-card-300.webp",
       "jpg": "/images/peaks/optimized/mount-wrightson-card-300.jpg"
     }
+  },
+  "copper-butte": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/copper-butte-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/copper-butte-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/copper-butte-hero-768.webp",
+      "jpg": "/images/peaks/optimized/copper-butte-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/copper-butte-card-400.webp",
+      "jpg": "/images/peaks/optimized/copper-butte-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/copper-butte-card-300.webp",
+      "jpg": "/images/peaks/optimized/copper-butte-card-300.jpg"
+    }
   }
 }
