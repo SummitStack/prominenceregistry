@@ -1088,6 +1088,26 @@
     }
   },
   {
+    "slug": "three-fingers",
+    "dataSource": "Mt. Baker-Snoqualmie National Forest, ListsOfJohn, wilderness.net, National Register of Historic Places, Wikipedia, Washington Trails Association, The Mountaineers, SummitPost, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-21",
+      "checkedAgainst": [
+        "Mt. Baker-Snoqualmie National Forest",
+        "ListsOfJohn",
+        "wilderness.net",
+        "National Register of Historic Places",
+        "Wikipedia",
+        "Washington Trails Association",
+        "The Mountaineers",
+        "SummitPost",
+        "route documentation"
+      ],
+      "notes": "Elevation: 6,858 ft LiDAR, 6,850 map (ListsOfJohn 16745, 'Three Fingers, South'); Wikipedia 6,858; prior registry 6,865.4 (unsourced). Prominence: 4,494 LiDAR (prior 4,511.5); Wikipedia 4,490; LoJ map rise/saddle figures inconsistent with its LiDAR col, not used. Key col 2,364 ft LiDAR at about 48.02660, -121.44397 (~15 mi SE). Isolation 12.77 mi; line parent Columbia Peak, proximate parent White Chuck Mountain (LoJ). North Peak 6,833 LiDAR (LoJ 49775), Middle 6,797; Beckey treated North as true summit after blasting (cascadeclimbers 2007, secondhand). Boulder River Wilderness high point, 49,343 acres, designated 1984 (USFS; wilderness.net PL 98-339). Lookout (NRHP 87001190, listed July 14 1987): Engles, Bedal (Bedel) and FS carpenter Frank Benesh, 1930-33, top ~15 ft blasted off, 14x14 L-4 cabin, staffed 1933-42; Everett Mountaineers repairs from ~1965 (NRHP), assumed maintenance 1986 (USFS trail page); Friends of Three Fingers Lookout share upkeep (LOTM). First ascent 1929 Bedal and Engles (Wikipedia). Route: USFS Trail 641 page (updated Jun 18 2026): Saddle Lake 2.5 mi, Goat Flat 2.3 mi beyond, Tin Pan Gap 6.2 mi; 'Currently inaccessible due to bridge failure on South Fork Canyon Creek Road (Forest Road 41)'. Order south side to Tin Can Gap, north-side snowfield, back to south face at top of Queest-Alb Glacier, last snowfield, Class 2-3 rock, three ladders (WTA hike page, Mountaineers route page); hawser rope between ladders 2 and 3 (trailcatjim Sept 2026). 15 mi / 4,200 ft (WTA); 16 / 4,400 (Mountaineers); net 3,838. Trailhead ~3,020 ft (SummitPost, stephabegg), coords WTA. Access: bridge ~mile 8 (~1,600 ft), 8.5-8.6 mi bike to trailhead (Mountaineers 2021, trailcatjim 2026); Meadow Mountain Trail 2.3 mi past bridge to Saddle Lake; 24.8 mi via Meadow Mtn (trailcatjim Sept 2026), ~33 mi bike+hike (Mountaineers 2021). WTA alert also lists a washout 4.8 mi up FR 41; 2026 parties drove to the bridge. USFS project 299275: remove failed bridge, build footbridge; no decision (page updated Oct 13 2026). Forest Order 06-05-26-21: FR 41 closed Sept 29-Dec 31 2026, FSR 4110 junction to bridge, 'Being on the road' (USFS alert); LOTM: hard closure incl. foot and bike. Permit: 'Day-use visitors to Wilderness areas may need to fill-out a free, self-issue permit' (MBS wilderness page, forest-wide). Rules (USFS): no camping within 200 ft of Saddle or Bandana Lakes; campfires prohibited from Saddle Lake to Three Fingers; no stock on wilderness trails; bikes prohibited in wilderness. Lookout first come first served, max occupancy 8 (LOTM, FFLA), no reservations (Recreation.gov Boulder River), MBS lookout policy two nights recommended max. Goat Flats privy (LOTM; new pit Sept 2026, trailcatjim). Bears at Goat Flats (WTA); goats and bears (wilderness.net). Ice axe and crampons/traction (WTA, Mountaineers, LOTM); helmet (Mountaineers scramble listing). Season July-October (SummitPost; Mountaineers June-Oct). Hero image: SounderBruce (Dec 31 2015, from Smokey Point), Wikimedia Commons, CC BY-SA 2.0, credited in the page footnote."
+    }
+  },
+  {
     "slug": "kuwohi",
     "dataSource": "National Park Service, ListsOfJohn, route documentation",
     "verification": {
