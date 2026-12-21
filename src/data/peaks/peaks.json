@@ -1018,13 +1018,13 @@
     "name": "Mount Wrightson",
     "state": "AZ",
     "elevation": 9457,
-    "prominence": 4591,
-    "latitude": 31.6959,
-    "longitude": -110.8482,
-    "isolation": 38.8,
+    "prominence": 4590,
+    "latitude": 31.69614,
+    "longitude": -110.84807,
+    "isolation": 38.88,
     "mountainRange": "Santa Rita Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true
   },
   {
     "slug": "currant-mountain",
