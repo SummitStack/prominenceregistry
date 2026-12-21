@@ -1600,5 +1600,23 @@
       "webp": "/images/peaks/optimized/copper-butte-card-300.webp",
       "jpg": "/images/peaks/optimized/copper-butte-card-300.jpg"
     }
+  },
+  "round-mountain-washington": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/round-mountain-washington-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/round-mountain-washington-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/round-mountain-washington-hero-768.webp",
+      "jpg": "/images/peaks/optimized/round-mountain-washington-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/round-mountain-washington-card-400.webp",
+      "jpg": "/images/peaks/optimized/round-mountain-washington-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/round-mountain-washington-card-300.webp",
+      "jpg": "/images/peaks/optimized/round-mountain-washington-card-300.jpg"
+    }
   }
 }

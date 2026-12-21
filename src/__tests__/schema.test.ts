@@ -100,7 +100,7 @@ describe('generateOrganizationSchema', () => {
   it('returns Organization schema', () => {
     const schema = generateOrganizationSchema();
     assert.equal(schema['@type'], 'Organization');
-    assert.equal(schema.url, 'https://prominenceregistry.com');
+    assert.equal(schema.url, 'https://prominenceregistry.com/');
   });
 });
 
