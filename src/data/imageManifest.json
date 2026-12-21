@@ -1331,6 +1331,24 @@
       "jpg": "/images/peaks/optimized/mount-spickard-card-300.jpg"
     }
   },
+  "three-fingers": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/three-fingers-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/three-fingers-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/three-fingers-hero-768.webp",
+      "jpg": "/images/peaks/optimized/three-fingers-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/three-fingers-card-400.webp",
+      "jpg": "/images/peaks/optimized/three-fingers-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/three-fingers-card-300.webp",
+      "jpg": "/images/peaks/optimized/three-fingers-card-300.jpg"
+    }
+  },
   "kuwohi": {
     "heroDesktop": {
       "webp": "/images/peaks/optimized/kuwohi-hero-1440.webp",

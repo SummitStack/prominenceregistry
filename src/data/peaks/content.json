@@ -1585,6 +1585,27 @@
     "footnote": "Summit N 48.96969° W 121.24051°. Elevation 8,983 ft (LiDAR; USGS maps 8,979 ft; NGS lists the survey station \"Glacier\" at 8,980 ft); prominence 4,821 ft (LiDAR; map-based 4,799 ft). North Cascades National Park, Stephen Mather Wilderness. Photo: \"Mount Spickard with Silver Lake\" by the National Park Service, Wikimedia Commons, public domain. Sources: North Cascades National Park | USGS | ListsOfJohn | route documentation."
   },
   {
+    "slug": "three-fingers",
+    "overview": [
+      "Three Fingers is the highest point of the 49,343-acre Boulder River Wilderness, a three-summited rock peak in the western North Cascades of Snohomish County and a fixture on the skyline from Interstate 5. Lidar measures the South Peak, where a fire lookout sits, at 6,858 feet, 25 feet above the North Peak. Fred Beckey's guidebook once named the North Peak the true summit on the grounds that blasting had lowered the South Peak. With 4,494 feet of prominence and 12.77 miles of isolation, it has White Chuck Mountain as its proximate parent.",
+      "Harry Bedal and Harold Engles of Darrington made the first ascent in 1929. Between 1930 and 1933 they and Forest Service carpenter Frank Benesh blasted about 15 feet off the South Peak and built a 14-by-14-foot L-4 lookout cabin on the leveled top, staffed each summer from 1933 to 1942. The Everett Mountaineers began repairs around 1965 and took over its upkeep in 1986, now shared with the Friends of Three Fingers Lookout. The lookout was listed on the National Register of Historic Places in 1987, and the wilderness was designated in 1984."
+    ],
+    "routeDescription": [
+      "The trail starts at Tupso Pass (about 3,020 ft), runs rough and rooty to Saddle Lake at 2.5 miles, and climbs 2.3 more miles to Goat Flats, open heather meadows near 5,000 feet that serve as the usual camp. It continues along the south side of the ridge, mostly above treeline, to Tin Can Gap (about 5,700 ft; Tin Pan Gap on Forest Service pages). Beyond the gap the route crosses a steep snowfield on the north side, returns to the south face at the top of the Queest-Alb Glacier, crosses a last snowfield, and finishes on Class 2 to 3 rock and three nearly vertical, exposed ladders, with a fixed rope between the second and third. From Tupso Pass the climb is about 15 miles round trip with 4,200 feet of gain, and most parties take two days."
+    ],
+    "routeLandmarks": [
+      "Tupso Pass trailhead (approximately 3,020 ft)",
+      "Saddle Lake (approximately 3,900 ft)",
+      "Goat Flats (approximately 5,000 ft)",
+      "Tin Can Gap (approximately 5,700 ft)",
+      "Three Fingers lookout, South Peak (6,858 ft)"
+    ],
+    "permitsClimbing": "No quota or paid permit applies. The Forest Service says wilderness visitors on the Mt. Baker-Snoqualmie may need to fill out a free self-issue permit at the trailhead. Forest Order 06-05-26-21 closes Forest Road 41 to all entry, foot and bike included, from the Forest Road 4110 junction to the bridge over the South Fork of Canyon Creek, September 29 through December 31, 2026, for timber operations; check Forest Service alerts for any extension.",
+    "permitsCamping": "Goat Flats has established sites and a privy and is the main camp; camping is prohibited within 200 feet of Saddle Lake. Campfires are prohibited from Saddle Lake to the summit. The lookout is first come, first served, with no reservations and a maximum occupancy of eight, so carry a tent. Pack stock is prohibited on all wilderness trails, and bikes are not allowed in the wilderness.",
+    "wildlife": "Black bears visit Goat Flats, so secure food; mountain goats also live in the wilderness. Snow usually blocks the route to the lookout until mid- to late summer, and weather can close in fast on the exposed upper ridge.",
+    "footnote": "Summit N 48.16994° W 121.68782° (ListsOfJohn). Tupso Pass trailhead N 48.1972° W 121.7742° (approximately 3,020 ft), end of Forest Road 41; no vehicle access past the failed South Fork Canyon Creek bridge. Elevation 6,858 ft (LiDAR; map 6,850 ft); prominence 4,494 ft (LiDAR; key col about 2,364 ft). North Peak 6,833 ft, Middle Peak 6,797 ft (LiDAR). Boulder River Wilderness, Mt. Baker-Snoqualmie National Forest, Snohomish County. Photo: \"Three Fingers in wintertime, from Smokey Point\" by SounderBruce, Wikimedia Commons, CC BY-SA 2.0, cropped. Sources: Mt. Baker-Snoqualmie National Forest | ListsOfJohn | National Register of Historic Places | route documentation."
+  },
+  {
     "slug": "kuwohi",
     "overview": [
       "Kuwohi is the highest point in Tennessee and in Great Smoky Mountains National Park, a 6,645-foot summit on the crest of the Smokies with the North Carolina-Tennessee line running across the top. The National Park Service ranks it the third-highest summit east of the Mississippi River. Its 4,512 feet of prominence is second in North Carolina only to Mount Mitchell, its parent and the nearest higher ground, 70.7 miles to the east-northeast. The Appalachian Trail reaches its highest point between Georgia and Maine just below the summit tower, and the Mountains-to-Sea Trail starts at the summit.",
