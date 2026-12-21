@@ -67,6 +67,12 @@ export async function GET() {
       priority: '0.6',
     }),
     urlEntry({
+      loc: `${SITE_URL}/map/`,
+      lastmod: registryLastModified,
+      changefreq: 'weekly',
+      priority: '0.8',
+    }),
+    urlEntry({
       loc: `${SITE_URL}/glossary/`,
       changefreq: 'monthly',
       priority: '0.6',

@@ -1,0 +1,389 @@
+---
+import FathomAnalytics from '../components/FathomAnalytics.astro';
+import OrganizationSchema from '../components/OrganizationSchema.astro';
+import SeoMeta from '../components/SeoMeta.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { SITE_URL } from '../lib/constants';
+import { getListOgImage } from '../lib/listOgImage';
+import { MAP_META_DESCRIPTION, MAP_META_TITLE } from '../lib/seoMeta';
+import { getAllPeaksByProminence } from '../data/peakLists';
+import { getStateName } from '../utils/stateNames';
+
+const canonical = `${SITE_URL}/map/`;
+const ULTRA_MIN_PROMINENCE = 5000;
+const TOP_LIST_SIZE = 100;
+
+// Registry order, so the rank shown in each popup matches every other page.
+// Coordinates are used exactly as stored in peaks.json; peaks without
+// coordinates are left off the map.
+const ranked = getAllPeaksByProminence().map((peak, index) => ({ peak, rank: index + 1 }));
+
+const pins = ranked
+  .filter(({ peak }) => typeof peak.latitude === 'number' && typeof peak.longitude === 'number')
+  .map(({ peak, rank }) => ({
+    name: peak.name,
+    state: peak.state,
+    lat: peak.latitude as number,
+    lng: peak.longitude as number,
+    elev: peak.elevation,
+    prom: peak.prominence,
+    rank,
+    ultra: peak.prominence >= ULTRA_MIN_PROMINENCE,
+    top100: rank <= TOP_LIST_SIZE,
+    href: peak.published === true ? `/${peak.slug}/` : null,
+  }));
+
+const counts = {
+  all: pins.length,
+  ultra: pins.filter((pin) => pin.ultra).length,
+  top100: pins.filter((pin) => pin.top100).length,
+  guide: pins.filter((pin) => pin.href).length,
+};
+
+const unmappedTop100 = TOP_LIST_SIZE - counts.top100;
+
+// No-JS and crawler fallback: every mapped peak, grouped by state, linked
+// where a guide exists.
+const byState = new Map<string, typeof pins>();
+for (const pin of pins) {
+  const list = byState.get(pin.state) ?? [];
+  list.push(pin);
+  byState.set(pin.state, list);
+}
+const stateGroups = [...byState.entries()]
+  .map(([code, list]) => ({ code, name: getStateName(code), list }))
+  .sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name));
+
+const ogImage = getListOgImage(ranked.slice(0, 10).map(({ peak }) => peak.slug));
+
+const breadcrumbStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  '@id': `${canonical}#breadcrumb`,
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Prominence Registry', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Peak Map', item: canonical },
+  ],
+};
+
+// Escape "<" so peak names can never close the script tag early.
+const pinsJson = JSON.stringify(pins).replace(/</g, '\\u003c');
+const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <FathomAnalytics />
+    <SeoMeta title={MAP_META_TITLE} description={MAP_META_DESCRIPTION} canonical={canonical} image={ogImage} />
+    <OrganizationSchema />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style is:inline>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: #101418;
+        color: #e0e2e8;
+        font-family: Inter, system-ui, sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+      }
+      .alpine-blur {
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      a { color: inherit; text-decoration: none; }
+      .page-nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1100;
+        background: rgba(16, 20, 24, 0.8);
+        border-bottom: 1px solid #404850;
+      }
+      .page-nav-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+        height: 64px;
+      }
+      @media (min-width: 768px) {
+        .page-nav-inner { padding: 0 48px; }
+      }
+      .page-nav-brand {
+        font-family: 'Hanken Grotesk', system-ui, sans-serif;
+        font-size: 28px;
+        font-weight: 600;
+        color: #e0e2e8;
+      }
+      .page-nav-links { display: none; gap: 32px; }
+      @media (min-width: 768px) {
+        .page-nav-links { display: flex; }
+      }
+      .page-nav-links a { color: #c0c7d1; font-weight: 500; transition: color 0.15s; }
+      .page-nav-links a.active {
+        color: #9bcfff;
+        font-weight: 700;
+        border-bottom: 2px solid #9bcfff;
+        padding-bottom: 4px;
+      }
+      .page-nav-links a:hover { color: #9bcfff; }
+      main { padding: 96px 0 80px; }
+      .container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+      @media (min-width: 768px) {
+        .container { padding: 0 48px; }
+      }
+      .breadcrumb { margin-bottom: 24px; font-size: 14px; color: #8b92a1; }
+      .breadcrumb a:hover { color: #9bcfff; }
+      .page-title {
+        font-family: 'Hanken Grotesk', system-ui, sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin-bottom: 12px;
+      }
+      @media (min-width: 768px) {
+        .page-title { font-size: 48px; }
+      }
+      .intro { color: #c0c7d1; max-width: 720px; margin-bottom: 24px; }
+      .intro a { color: #9bcfff; text-decoration: underline; text-underline-offset: 3px; }
+      .map-controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+      .filter-group { display: flex; flex-wrap: wrap; gap: 8px; }
+      .filter-btn {
+        font: 500 14px Inter, system-ui, sans-serif;
+        color: #c0c7d1;
+        background: #181c20;
+        border: 1px solid #404850;
+        border-radius: 999px;
+        padding: 6px 14px;
+        cursor: pointer;
+        transition: border-color 0.15s, color 0.15s;
+      }
+      .filter-btn:hover { border-color: #9bcfff; color: #e0e2e8; }
+      .filter-btn[aria-pressed='true'] { background: #9bcfff; border-color: #9bcfff; color: #0f1419; }
+      .filter-count { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; opacity: 0.8; margin-left: 4px; }
+      .legend {
+        display: flex;
+        gap: 16px;
+        font-size: 13px;
+        color: #c0c7d1;
+      }
+      .legend span { display: inline-flex; align-items: center; gap: 6px; }
+      .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
+      .legend .dot-guide { background: #9bcfff; border: 2px solid #0f1419; box-shadow: 0 0 0 1px #9bcfff; }
+      .legend .dot-none { background: #8b92a1; border: 2px solid #0f1419; box-shadow: 0 0 0 1px #8b92a1; }
+      #peak-map {
+        height: 68vh;
+        min-height: 420px;
+        border: 1px solid #404850;
+        border-radius: 12px;
+        background: #18212a;
+        overflow: hidden;
+      }
+      .map-note { margin-top: 10px; font-size: 13px; color: #8b92a1; }
+      #peak-map .leaflet-control-attribution,
+      #peak-map .leaflet-control-zoom a {
+        background: rgba(16, 20, 24, 0.88);
+        color: #e0e2e8;
+        border-color: #404850;
+      }
+      #peak-map .leaflet-control-attribution a { color: #9bcfff; }
+      #peak-map .leaflet-popup-content-wrapper,
+      #peak-map .leaflet-popup-tip { background: #181c20; color: #e0e2e8; }
+      #peak-map .leaflet-popup-content { margin: 12px 16px; font-family: Inter, system-ui, sans-serif; }
+      .pin-popup-name { font: 700 16px 'Hanken Grotesk', system-ui, sans-serif; margin-bottom: 2px; }
+      .pin-popup-meta { font-size: 13px; color: #c0c7d1; line-height: 1.5; }
+      .pin-popup-rank { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #9bcfff; }
+      .pin-popup-link { display: inline-block; margin-top: 8px; font-weight: 600; color: #9bcfff !important; }
+      .pin-popup-link:hover { color: #ffbe57 !important; }
+      .pin-popup-none { margin-top: 8px; font-size: 13px; color: #8b92a1; }
+      .states { margin-top: 56px; }
+      .states h2 {
+        font-family: 'Hanken Grotesk', system-ui, sans-serif;
+        font-size: 26px;
+        margin-bottom: 8px;
+      }
+      .states > p { color: #c0c7d1; margin-bottom: 24px; }
+      .state-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 24px 32px;
+      }
+      .state-grid h3 {
+        font-size: 13px;
+        font-family: 'JetBrains Mono', ui-monospace, monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #8b92a1;
+        margin-bottom: 8px;
+      }
+      .state-grid ul { list-style: none; font-size: 14px; line-height: 1.8; }
+      .state-grid a { color: #9bcfff; }
+      .state-grid a:hover { color: #ffbe57; }
+      .state-grid .no-guide { color: #8b92a1; }
+    </style>
+  </head>
+  <body>
+    <nav class="page-nav alpine-blur">
+      <div class="page-nav-inner">
+        <a href="/" class="page-nav-brand">Prominence Registry</a>
+        <div class="page-nav-links">
+          <a href="/#database">Directory</a>
+          <a href="/map/" class="active">Map</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/about/">About</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Prominence Registry</a> / <span aria-current="page">Peak Map</span></nav>
+        <h1 class="page-title">Map of the Lower 48's Most Prominent Peaks</h1>
+        <p class="intro">
+          All {counts.ultra} <a href="/lists/lower-48-ultras/">ultra-prominent peaks</a> and the rest of the
+          registry on one map. Blue pins have a full route guide: tap one for elevation, prominence and the link.
+        </p>
+
+        <div class="map-controls">
+          <div class="filter-group" role="group" aria-label="Show peaks">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All peaks<span class="filter-count">{counts.all}</span></button>
+            <button type="button" class="filter-btn" data-filter="ultra" aria-pressed="false">Ultras<span class="filter-count">{counts.ultra}</span></button>
+            <button type="button" class="filter-btn" data-filter="top100" aria-pressed="false">Top 100<span class="filter-count">{counts.top100}</span></button>
+            <button type="button" class="filter-btn" data-filter="guide" aria-pressed="false">With a guide<span class="filter-count">{counts.guide}</span></button>
+          </div>
+          <div class="legend" aria-hidden="true">
+            <span><i class="dot-guide"></i>Guide</span>
+            <span><i class="dot-none"></i>Guide coming</span>
+          </div>
+        </div>
+
+        <div id="peak-map" role="region" aria-label="Interactive map of prominent peaks"></div>
+        <p class="map-note">Larger pins have more prominence.{unmappedTop100 > 0 && ` ${unmappedTop100} Top 100 peaks have no summit coordinates in the registry yet, so they are not shown.`}</p>
+
+        <section class="states" aria-labelledby="states-heading">
+          <h2 id="states-heading">Peaks by state</h2>
+          <p>Every peak on the map, highest prominence first within each state.</p>
+          <div class="state-grid">
+            {stateGroups.map((group) => (
+              <div>
+                <h3>{group.name} · {group.list.length}</h3>
+                <ul>
+                  {group.list.map((pin) => (
+                    <li>
+                      {pin.href
+                        ? <a href={pin.href}>{pin.name}</a>
+                        : <span class="no-guide">{pin.name}</span>}
+                      {' '}<span class="no-guide">{formatFt(pin.prom)}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <SiteFooter />
+
+    <script type="application/json" id="peak-pins" set:html={pinsJson} />
+    <script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script is:inline>
+      (() => {
+        const mapEl = document.getElementById('peak-map');
+        const dataEl = document.getElementById('peak-pins');
+        if (!mapEl || !dataEl || !window.L) return;
+
+        const pins = JSON.parse(dataEl.textContent || '[]');
+        const L = window.L;
+        const map = L.map(mapEl, { scrollWheelZoom: false, worldCopyJump: false });
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 17,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer nofollow">OpenStreetMap</a> contributors',
+        }).addTo(map);
+
+        // Scroll zoom only after the map is clicked, so the page still scrolls past it.
+        map.on('click', () => map.scrollWheelZoom.enable());
+        mapEl.addEventListener('mouseleave', () => map.scrollWheelZoom.disable());
+
+        const ft = (n) => `${n.toLocaleString('en-US')} ft`;
+        const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        const maxProm = Math.max(...pins.map((p) => p.prom));
+        const minProm = Math.min(...pins.map((p) => p.prom));
+        const radius = (prom) => 5 + 7 * Math.sqrt((prom - minProm) / (maxProm - minProm || 1));
+
+        const entries = pins.map((pin) => {
+          const marker = L.circleMarker([pin.lat, pin.lng], {
+            radius: radius(pin.prom),
+            color: '#0f1419',
+            weight: 2,
+            fillColor: pin.href ? '#9bcfff' : '#8b92a1',
+            fillOpacity: pin.href ? 0.95 : 0.75,
+          });
+          const action = pin.href
+            ? `<a class="pin-popup-link" href="${esc(pin.href)}">Open the guide &rarr;</a>`
+            : '<div class="pin-popup-none">Guide coming soon</div>';
+          marker.bindPopup(
+            `<div class="pin-popup-rank">Rank #${pin.rank}${pin.ultra ? ' · Ultra' : ''}</div>` +
+              `<div class="pin-popup-name">${esc(pin.name)}</div>` +
+              `<div class="pin-popup-meta">${esc(pin.state)} · ${ft(pin.elev)} elevation<br />${ft(pin.prom)} prominence</div>` +
+              action,
+          );
+          marker.bindTooltip(esc(pin.name), { direction: 'top', offset: [0, -6] });
+          return { pin, marker };
+        });
+
+        const layer = L.layerGroup().addTo(map);
+        const tests = {
+          all: () => true,
+          ultra: (p) => p.ultra,
+          top100: (p) => p.top100,
+          guide: (p) => Boolean(p.href),
+        };
+
+        function show(filter) {
+          const test = tests[filter] || tests.all;
+          layer.clearLayers();
+          const shown = entries.filter(({ pin }) => test(pin));
+          // Smaller pins first so big peaks stay on top where they overlap.
+          shown
+            .sort((a, b) => a.pin.prom - b.pin.prom)
+            .forEach(({ marker }) => layer.addLayer(marker));
+          if (shown.length > 0) {
+            map.fitBounds(L.latLngBounds(shown.map(({ pin }) => [pin.lat, pin.lng])), { padding: [24, 24] });
+          }
+          document.querySelectorAll('.filter-btn').forEach((btn) => {
+            btn.setAttribute('aria-pressed', String(btn.dataset.filter === filter));
+          });
+        }
+
+        document.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => show(btn.dataset.filter));
+        });
+
+        const requested = new URLSearchParams(window.location.search).get('show');
+        show(requested && tests[requested] ? requested : 'all');
+      })();
+    </script>
+  </body>
+</html>

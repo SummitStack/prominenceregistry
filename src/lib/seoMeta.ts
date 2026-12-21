@@ -19,6 +19,11 @@ export const LISTS_META_TITLE = 'Prominence Peak Lists | Prominence Registry';
 export const LISTS_META_DESCRIPTION =
   'Ranked prominence lists for the Lower 48: the 57 ultras, the Top 100, ultras by jut, California prominence lists and the New England Fifty Finest.';
 
+export const MAP_META_TITLE = 'Lower 48 Ultra-Prominent Peaks Map | Prominence Registry';
+
+export const MAP_META_DESCRIPTION =
+  "Interactive map of the Lower 48's 57 ultra-prominent peaks and Top 100 prominence peaks. Tap a pin for elevation, prominence and the route guide.";
+
 export const GLOSSARY_META_DESCRIPTION =
   'Definitions of prominence, isolation, key col, YDS class, exposure, glacier travel, and other terms used throughout Prominence Registry.';
 
