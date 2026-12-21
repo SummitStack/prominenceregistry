@@ -57,12 +57,12 @@ const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
     'Avalanche Gulch guide with summit pass rules, Bunny Flat approach, Helen Lake camping, spring snow gear, hazards, and season timing.',
   'grand-teton':
     'Plan Grand Teton with route options, climbing permits, camping zones, technical gear, exposure, hazards, and season timing.',
-  'santiago-peak':
-    "Hike Santiago Peak, Orange County's highest point: Holy Jim Trail closed to May 2027, Maple Springs Road approach, Adventure Pass parking, no permit.",
   'mount-olympus':
     'Plan Mount Olympus with Blue Glacier access, wilderness permits, camps, glacier travel, summit block climbing, and approach mileage.',
   'kings-peak':
     'Plan Kings Peak with the Henrys Fork route, Uinta access, mileage, gain, camping, altitude, season timing, and summit logistics.',
+  'santiago-peak':
+    "Hike Santiago Peak, Orange County's highest point: Holy Jim Trail closed to May 2027, Maple Springs Road approach, Adventure Pass parking, no permit.",
   'pikes-peak':
     'Plan Pikes Peak with Barr Trail, mileage, elevation gain, altitude, season timing, access, camping options, and summit logistics.',
   'mount-mitchell':
