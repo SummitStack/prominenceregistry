@@ -1857,5 +1857,27 @@
     "permitsCamping": "The High Chisos has designated backpacking campsites only, each with an animal-proof food locker. Toll Mountain (TM-1) sits near the top of Pinnacles Pass, about 80 yards off the Pinnacles Trail, and the three Pinnacles sites are on a short spur off the trail about 2.5 miles up; the Colima sites lie off-route on the saddle south of Emory. None has reliable water, so carry about a gallon per person per day. Campfires are prohibited (gas stoves only), pets are not allowed on trails, and groups are limited to 15. The Chisos Basin Campground (63 sites, $16 per night) takes reservations.",
     "wildlife": "Black bears and mountain lions live in the Chisos; store food in the lockers. Summer days are hot and the upper trail has little shade, so fall through spring is the main season. Snow is rare and generally light, but freezing temperatures are possible in the Chisos in winter.",
     "footnote": "Summit N 29.24604° W 103.30532° (ListsOfJohn). Chisos Basin Trailhead N 29.2701° W 103.3010° (approximately 5,400 ft), Chisos Basin Visitor Center parking lot. Elevation 7,833 ft (LiDAR; map 7,825 ft; NPS 7,832 ft); prominence 4,498 ft (LiDAR; map 4,495 ft; key col about 3,335 ft). Big Bend National Park, Brewster County. Photo: \"Emory Peak from the Chisos Basin\" by Adavyd, Wikimedia Commons, CC BY-SA 3.0, cropped. Sources: National Park Service | ListsOfJohn | route documentation."
+  },
+  {
+    "slug": "mount-wrightson",
+    "overview": [
+      "Mount Wrightson is the highest point in the Santa Rita Mountains and in Santa Cruz County, a 9,457-foot summit about 37 miles south of Tucson that stands roughly 6,500 feet above the Santa Cruz Valley. Its 4,590 feet of prominence is measured to a key col near Sonoita, about 11 miles east, and no higher ground lies within 38 miles. Miller Peak in the Huachuca Mountains is its line parent. The range is a Madrean sky island, with oak woodland below and ponderosa pine and Douglas-fir on the upper slopes.",
+      "The peak carries the name of William Wrightson, who with Gilbert Hopkins was a partner in a Santa Rita mining company; both were killed by Apaches near Fort Buchanan in 1865, and adjacent Mount Hopkins, site of the Whipple Observatory, is named for his partner. Some call the summit Old Baldy, the name of its main trail. A fire lookout stood on top from 1928 until the late 1950s, and parts of its stone foundation remain. The summit is the high point of the 25,260-acre Mount Wrightson Wilderness, designated in 1984, above Madera Canyon, one of the best-known birding areas in the Southwest."
+    ],
+    "routeDescription": [
+      "The Old Baldy Trail #372, the shortest and steepest way up, starts at the Mount Wrightson Picnic Area at the top of Madera Canyon Road (5,463 ft). It gains Josephine Saddle (7,080 ft) in 2.2 miles of oak and pine, passing a memorial to three Boy Scouts who died in a November 1958 storm, then switchbacks past Bellows Spring to Baldy Saddle at about 8,800 feet. The final mile follows the Crest Trail #144 up rocky switchbacks on the north side to the open summit. Round trip is 10.8 miles with about 4,000 feet of gain, usually 5 to 8 hours.",
+      "The Super Trail #134 joins at both saddles after a longer, gentler line around the south side, about 8 miles one way; a common loop climbs one trail and descends the other, about 12 to 13 miles."
+    ],
+    "routeLandmarks": [
+      "Mount Wrightson Picnic Area trailhead (5,463 ft)",
+      "Josephine Saddle (7,080 ft)",
+      "Bellows Spring (approximately 8,200 ft)",
+      "Baldy Saddle (approximately 8,800 ft)",
+      "Mount Wrightson summit (9,457 ft)"
+    ],
+    "permitsClimbing": "No permit is required to hike or camp in the Mount Wrightson Wilderness. Madera Canyon has a day-use fee of $8 per vehicle per day or $10 per vehicle per week, paid on site or through Recreation.gov; Coronado National Forest annual and America the Beautiful passes are accepted. The trailhead lot is day use only, 6 a.m. to 10 p.m.",
+    "permitsCamping": "Backpackers camp at Baldy Saddle (about 8,800 ft), an almost treeless saddle below the summit. The route has no developed sites, and spring water must be treated. Motorized and mechanized equipment, including bikes, is prohibited in the wilderness, and a forest-wide order limits camping to 14 days in any 60. The trailhead has vault toilets but no potable water.",
+    "wildlife": "Black bears live in the Santa Ritas; in October 2016 the Forest Service closed both trails to Josephine Saddle after multiple bear sightings, so keep food secured. July to September monsoon storms bring a lightning risk to the open summit, and the lower trail is hot in summer.",
+    "footnote": "Summit N 31.69614° W 110.84807° (ListsOfJohn). Mount Wrightson Picnic Area trailhead N 31.71167° W 110.87417° (5,463 ft), end of Madera Canyon Road. Elevation 9,457 ft (LiDAR; map 9,453 ft; Forest Service 9,453 ft); prominence 4,590 ft (LiDAR; map 4,591 ft; key col about 4,867 ft near Sonoita). Coronado National Forest, Santa Cruz County. Photo: \"Mount Wrightson from Madera Canyon\" by Mikesanchez1109, Wikimedia Commons, CC BY-SA 3.0, cropped. Sources: Coronado National Forest | ListsOfJohn | route documentation."
   }
 ]

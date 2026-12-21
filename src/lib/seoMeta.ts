@@ -42,6 +42,7 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'mount-marcy': 'Mount Marcy Hiking Guide: Route, Permits, Elevation & Difficulty',
   'mount-shuksan': 'Mount Shuksan Climbing Guide: Route, Permits, Gear & Difficulty',
   'emory-peak': 'Emory Peak Hiking Guide: Big Bend Trail, Permits & Summit Scramble',
+  'mount-wrightson': 'Mount Wrightson Hiking Guide: Old Baldy Trail, Madera Canyon & Permits',
 };
 
 const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
@@ -71,6 +72,8 @@ const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
     'Climb Mount Shuksan via Sulphide Glacier: 9,130 ft, 4,405 ft prominence, overnight backcountry permit required, technical summit pyramid.',
   'emory-peak':
     "Hike Emory Peak, Big Bend's highest point, via the Pinnacles Trail: 10.5 miles round trip, 2,500 ft gain, Class 3 summit scramble, no day-hike permit.",
+  'mount-wrightson':
+    "Hike Mount Wrightson, the Santa Rita Mountains' highest point, via Old Baldy Trail: 10.8 miles round trip, 4,000 ft gain, $8 day-use fee, no permit.",
   'sierra-blanca-peak':
     'Sierra Blanca Peak guide with access rules, route context, permits, elevation, prominence, terrain notes, and planning cautions.',
   'mcdonald-peak':

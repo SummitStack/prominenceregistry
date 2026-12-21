@@ -1315,5 +1315,25 @@
       ],
       "notes": "Elevation: 7,833 ft LiDAR, 7,825 ft map (ListsOfJohn 16747); NPS fact sheet 7,832 ft; Wikipedia 7,825 ft NGVD29; prior registry 7,812 (unsourced). Prominence: 4,498 ft LiDAR, 4,495 map, key col 3,335 ft LiDAR at about 29.60655, -103.58096; Wikipedia 4,485. Isolation 42.22 mi (was 46.2); line parent Mount Livermore (~109 mi NNW by coordinates); TX prominence rank 1, TX elevation rank 11 (LoJ). Route: NPS Emory Peak Trail page: Pinnacles Trail 3.8 mi to junction, Emory Peak Trail 1.4 mi, 10.5 mi RT, 2,500 ft, 6-8 hr, last 0.25 mi steep, final 25 ft exposed scramble without rope, rails or artificial handholds; NPS Mountain Hikes page gives 10.5 or 10.0 mi depending on copy (min distance 10.0). Net gain 7,833 - 5,401 (Chisos Basin, NPS fact sheet) = 2,432. Higher of two summit outcrops (SummitPost log Nov 2021, FKT route). Bear boxes at junction (Hiking Project, Earth Trekkers, SummitPost); composting toilet at Pinnacles Pass (NPS Chisos camping guide). Trailhead coords from onX map centre (no official). Fees: $30 vehicle / $25 motorcycle / $15 individual, 7 days (NPS fees). Backcountry $10/night; Chisos permits Recreation.gov Nov 1-Apr 30, in person May 1-Oct 31 (NPS backpacking page updated Nov 29 2026). Camping guide 2020: designated sites with food lockers, TM-1 80 yd off Pinnacles Trail at top of Pinnacles Pass, PI sites on spur ~2.5 mi up, Colima on saddle south of Emory, no campfires, no pets, max group 15. Basin Campground 63 sites, $16. Basin construction closure cancelled (NPS Apr 1 2026); alerts Dec 10 2026 show Basin VC open, lodge restaurant closed. Basin water: Oak Spring pump failure Dec 23 2025 (NPS), so the page says carry all water. Basin Road 6 mi, grades to 15%, trailers >20 ft / RVs >24 ft not recommended (NPS paved roads). Geology 38-32 Ma rhyolite, pyroclastic-flow pinnacles; Chisos only US range entirely within a national park (NPS Chisos Mountains wayside). Naming: William H. Emory, chief surveyor of 1852 boundary survey (Wikipedia). Park 801,163 acres, established 1944 (NPS fact sheet). Hero image: Adavyd, Wikimedia Commons, CC BY-SA 3.0, credited in the page footnote."
     }
+  },
+  {
+    "slug": "mount-wrightson",
+    "dataSource": "Coronado National Forest, ListsOfJohn, wilderness.net, Wikipedia, Arizona Highways, HikeArizona, SummitPost, Hiking Project, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-21",
+      "checkedAgainst": [
+        "Coronado National Forest",
+        "ListsOfJohn",
+        "wilderness.net",
+        "Wikipedia",
+        "Arizona Highways",
+        "HikeArizona",
+        "SummitPost",
+        "Hiking Project",
+        "route documentation"
+      ],
+      "notes": "Elevation: 9,457 ft LiDAR, 9,453 map (ListsOfJohn 16739); Forest Service 9,453; wilderness.net 9,452; Wikipedia 9,456 NAVD88. Prominence: 4,590 LiDAR, 4,591 map (prior registry 4,591), key col 4,867 ft LiDAR at about 31.67462, -110.65793, near Sonoita ~11 mi E; Wikipedia 4,578. Isolation 38.88 mi (was 38.8); line and proximate parent Miller Peak (LoJ). Class 1, Santa Cruz County high point, AZ prominence rank 8 (LoJ). Relief ~6,500 ft above Santa Cruz Valley (Green Valley 2,979 ft; FS/wilderness.net '7,000 ft' figure not used). Route: Old Baldy #372 from Mount Wrightson Picnic Area (5,463 ft, 31.71167, -110.87417, FS): Josephine Saddle 2.2 mi / 7,080 ft (Arizona Highways, Wikipedia), Bellows Spring ~8,200 ft (FS map), Baldy Saddle ~8,800 ft (SummitPost), final ~1 mi Crest Trail #144 north side; 10.8 mi RT (Wikipedia, AZH, SummitPost; HikeArizona 10.4; SP GPS 10.91), ~4,000 ft (net 3,994); 5-8 hr from trip-report times (inference). FS route pages give no mileage and list summit elevation as trailhead elevation (error). Super Trail ~8 mi one way (Wikipedia 8.1 uncited, Arizona Daily Star 8.2); loop 12-13 mi (HAZ loop guide 12.8; Sep 2025 GPS 12.11). Josephine Saddle memorial to three Boy Scouts, storm Nov 15 1958. Naming: William Wrightson, partner with Gilbert Hopkins in Salero Mining Co. (1857), both killed by Apaches near Fort Buchanan Feb 17 1865 (Wikipedia, citing Official Records). Lookout 1928, removed late 1950s, foundation remains (GVRHC library, Arizona Highways). Wilderness 25,260 acres, designated Aug 28 1984 (wilderness.net, FS). Fees: $8/vehicle/day, $10/week, Recreation.gov site pass 74388; Coronado annual and Interagency passes accepted; day use 6 a.m.-10 p.m., vault toilets, no potable water (FS picnic-area page updated Jun 12 2026). No permit on any FS page. 14 days in any 60 (Order 03-05-00-26-012, Dec 3 2026); no fire restrictions (alerts read Dec 19 2026). Bears: FS closed Old Baldy and Super to Josephine Saddle Oct 2016 after multiple sightings (KOLD). Winter ice: Jan 23 2026 trip report, microspikes last 2 mi. No current closures found. Hero image: Mikesanchez1109 (Nov 17 2013, from Madera Canyon), Wikimedia Commons, CC BY-SA 3.0, credited in the page footnote."
+    }
   }
 ]

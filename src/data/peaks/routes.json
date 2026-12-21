@@ -6230,5 +6230,85 @@
         "href": "https://www.nps.gov/bibe/planyourvisit/fees.htm"
       }
     ]
+  },
+  {
+    "slug": "mount-wrightson",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "5–8 hours",
+    "distance": 10.8,
+    "distanceMin": 10.4,
+    "distanceMax": 10.9,
+    "distanceDisplay": "10.8 miles round-trip",
+    "gain": 4000,
+    "gainMin": 3994,
+    "gainMax": 4100,
+    "gainDisplay": "4,000 ft",
+    "season": "April-October",
+    "bestRoute": "Old Baldy Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit is needed to hike or camp in the Mount Wrightson Wilderness. Madera Canyon charges a day-use fee of $8 per vehicle per day or $10 per vehicle per week, paid on site or through Recreation.gov; Coronado National Forest annual and America the Beautiful passes are accepted.",
+    "permitFee": "$8 per vehicle",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/mount-wrightson.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "bears",
+      "heat-exhaustion",
+      "dehydration"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "The Mount Wrightson Picnic Area at the end of Madera Canyon Road is day use only, open 6 a.m. to 10 p.m., with vault toilets and no potable water. The Forest Service lists both Old Baldy and Super trails as open year-round.",
+    "hasSafetyNote": true,
+    "safetyNote": "In winter the shaded upper trail, from below Baldy Saddle to the summit, holds snow and ice after storms; a January 2026 party wore microspikes for the last 2 miles. The trailhead has no potable water and the springs on the route need treatment, so fill up at the Madera Picnic Area or Bog Springs Campground lower in the canyon.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Forest Service: Old Baldy Trail #372",
+        "description": "Trail description, access and conditions from the Coronado National Forest.",
+        "href": "https://www.fs.usda.gov/r03/coronado/recreation/old-baldy-372"
+      },
+      {
+        "section": "route-details",
+        "label": "Forest Service: Super Trail #134",
+        "description": "The longer, more moderate route to Josephine and Baldy saddles.",
+        "href": "https://fs.usda.gov/r03/coronado/recreation/super-134-loop"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Mount Wrightson Picnic Area and Trailhead",
+        "description": "Day-use fee, hours, passes and facilities at the trailhead.",
+        "href": "https://fs.usda.gov/r03/coronado/recreation/mount-wrightson-picnic-area-and-trailhead"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Mount Wrightson Wilderness",
+        "description": "Wilderness overview and regulations from the Coronado National Forest.",
+        "href": "https://www.fs.usda.gov/r03/coronado/recreation/mount-wrightson-wilderness"
+      }
+    ]
   }
 ]
