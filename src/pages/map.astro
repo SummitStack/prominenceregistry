@@ -37,7 +37,6 @@ const counts = {
   all: pins.length,
   ultra: pins.filter((pin) => pin.ultra).length,
   top100: pins.filter((pin) => pin.top100).length,
-  guide: pins.filter((pin) => pin.href).length,
 };
 
 const unmappedTop100 = TOP_LIST_SIZE - counts.top100;
@@ -188,9 +187,9 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
         color: #c0c7d1;
       }
       .legend span { display: inline-flex; align-items: center; gap: 6px; }
-      .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
-      .legend .dot-guide { background: #9bcfff; border: 2px solid #0f1419; box-shadow: 0 0 0 1px #9bcfff; }
-      .legend .dot-none { background: #8b92a1; border: 2px solid #0f1419; box-shadow: 0 0 0 1px #8b92a1; }
+      .peak-icon { background: none; border: none; }
+      .peak-icon svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45)); }
+      .state-grid li[hidden], .state-group[hidden] { display: none; }
       #peak-map {
         height: 68vh;
         min-height: 420px;
@@ -269,11 +268,10 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
             <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All peaks<span class="filter-count">{counts.all}</span></button>
             <button type="button" class="filter-btn" data-filter="ultra" aria-pressed="false">Ultras<span class="filter-count">{counts.ultra}</span></button>
             <button type="button" class="filter-btn" data-filter="top100" aria-pressed="false">Top 100<span class="filter-count">{counts.top100}</span></button>
-            <button type="button" class="filter-btn" data-filter="guide" aria-pressed="false">With a guide<span class="filter-count">{counts.guide}</span></button>
           </div>
           <div class="legend" aria-hidden="true">
-            <span><i class="dot-guide"></i>Guide</span>
-            <span><i class="dot-none"></i>Guide coming</span>
+            <span><svg viewBox="0 0 24 20" width="16" height="13"><path d="M12 1 23 19H1Z" fill="#9bcfff" stroke="#0f1419" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 1 15.5 6.7 13.5 8.5 12 7 10.5 8.5 8.5 6.7Z" fill="#f0f4f8" opacity=".85"/></svg>Guide</span>
+            <span><svg viewBox="0 0 24 20" width="16" height="13"><path d="M12 1 23 19H1Z" fill="#8b92a1" stroke="#0f1419" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 1 15.5 6.7 13.5 8.5 12 7 10.5 8.5 8.5 6.7Z" fill="#f0f4f8" opacity=".85"/></svg>Guide coming</span>
           </div>
         </div>
 
@@ -282,14 +280,14 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
 
         <section class="states" aria-labelledby="states-heading">
           <h2 id="states-heading">Peaks by state</h2>
-          <p>Every peak on the map, highest prominence first within each state.</p>
+          <p id="states-note">Every peak on the map, highest prominence first within each state.</p>
           <div class="state-grid">
             {stateGroups.map((group) => (
-              <div>
-                <h3>{group.name} · {group.list.length}</h3>
+              <div class="state-group">
+                <h3>{group.name} · <span class="state-count">{group.list.length}</span></h3>
                 <ul>
                   {group.list.map((pin) => (
-                    <li>
+                    <li data-ultra={String(pin.ultra)} data-top100={String(pin.top100)}>
                       {pin.href
                         ? <a href={pin.href}>{pin.name}</a>
                         : <span class="no-guide">{pin.name}</span>}
@@ -333,12 +331,21 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
         const radius = (prom) => 5 + 7 * Math.sqrt((prom - minProm) / (maxProm - minProm || 1));
 
         const entries = pins.map((pin) => {
-          const marker = L.circleMarker([pin.lat, pin.lng], {
-            radius: radius(pin.prom),
-            color: '#0f1419',
-            weight: 2,
-            fillColor: pin.href ? '#9bcfff' : '#8b92a1',
-            fillOpacity: pin.href ? 0.95 : 0.75,
+          const size = Math.round(radius(pin.prom) * 2.6);
+          const fill = pin.href ? '#9bcfff' : '#8b92a1';
+          const icon = L.divIcon({
+            className: 'peak-icon',
+            html: `<svg viewBox="0 0 24 20" aria-hidden="true"><path d="M12 1 23 19H1Z" fill="${fill}" stroke="#0f1419" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 1 15.5 6.7 13.5 8.5 12 7 10.5 8.5 8.5 6.7Z" fill="#f0f4f8" opacity=".85"/></svg>`,
+            iconSize: [size, Math.round(size * 0.84)],
+            iconAnchor: [size / 2, Math.round(size * 0.84)],
+            popupAnchor: [0, -Math.round(size * 0.84)],
+            tooltipAnchor: [0, -Math.round(size * 0.84)],
+          });
+          const marker = L.marker([pin.lat, pin.lng], {
+            icon,
+            title: pin.name,
+            alt: pin.name,
+            zIndexOffset: pin.prom,
           });
           const action = pin.href
             ? `<a class="pin-popup-link" href="${esc(pin.href)}">Open the guide &rarr;</a>`
@@ -349,7 +356,7 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
               `<div class="pin-popup-meta">${esc(pin.state)} · ${ft(pin.elev)} elevation<br />${ft(pin.prom)} prominence</div>` +
               action,
           );
-          marker.bindTooltip(esc(pin.name), { direction: 'top', offset: [0, -6] });
+          marker.bindTooltip(esc(pin.name), { direction: 'top' });
           return { pin, marker };
         });
 
@@ -358,7 +365,6 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
           all: () => true,
           ultra: (p) => p.ultra,
           top100: (p) => p.top100,
-          guide: (p) => Boolean(p.href),
         };
 
         function show(filter) {
@@ -375,6 +381,23 @@ const formatFt = (value: number) => `${value.toLocaleString('en-US')} ft`;
           document.querySelectorAll('.filter-btn').forEach((btn) => {
             btn.setAttribute('aria-pressed', String(btn.dataset.filter === filter));
           });
+          // Keep the state list below in step with the map.
+          document.querySelectorAll('.state-group').forEach((group) => {
+            let visible = 0;
+            group.querySelectorAll('li').forEach((li) => {
+              const keep = filter === 'all' || li.dataset[filter] === 'true';
+              li.hidden = !keep;
+              if (keep) visible += 1;
+            });
+            group.hidden = visible === 0;
+            const count = group.querySelector('.state-count');
+            if (count) count.textContent = String(visible);
+          });
+          const note = document.getElementById('states-note');
+          if (note) {
+            const label = { all: 'Every peak on the map', ultra: 'The ultras on the map', top100: 'The Top 100 peaks on the map' }[filter] || 'Every peak on the map';
+            note.textContent = `${label}, highest prominence first within each state.`;
+          }
         }
 
         document.querySelectorAll('.filter-btn').forEach((btn) => {
