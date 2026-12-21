@@ -848,14 +848,15 @@
     "slug": "round-mountain-washington",
     "name": "Round Mountain",
     "state": "WA",
-    "elevation": 5344,
-    "prominence": 4810,
-    "latitude": 48.3265,
-    "longitude": -121.7507,
-    "isolation": 8.67,
+    "elevation": 5369,
+    "prominence": 4840,
+    "latitude": 48.32646,
+    "longitude": -121.75085,
+    "isolation": 8.68,
     "mountainRange": "Cascade Range",
     "easiestYdsClass": "2",
-    "published": false
+    "heroImageAlt": "Round Mountain's snow-streaked summit rising above forested ridges, seen from Darrington on a clear spring morning",
+    "published": true
   },
   {
     "slug": "ruby-dome",
