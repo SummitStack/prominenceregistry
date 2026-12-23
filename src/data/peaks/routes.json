@@ -6472,6 +6472,86 @@
     ]
   },
   {
+    "slug": "mica-mountain",
+    "difficulty": 4,
+    "days": 2,
+    "daysMin": 1,
+    "daysMax": 2,
+    "daysDisplay": "1–2 days",
+    "distance": 19,
+    "distanceMin": 17.2,
+    "distanceMax": 21,
+    "distanceDisplay": "18–21 miles round-trip",
+    "gain": 4700,
+    "gainMin": 4200,
+    "gainMax": 5000,
+    "gainDisplay": "4,500–5,000 ft",
+    "season": "April-November",
+    "bestRoute": "Turkey Creek Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit is needed to day hike, but Saguaro National Park requires an entrance pass for every visitor, hikers included: $15 per person on foot, $25 per vehicle, or $45 for an annual park pass, sold at the Rincon Mountain Visitor Center and on Recreation.gov. Overnight trips need a backcountry campsite reservation on Recreation.gov at $8 per campsite per night.",
+    "permitFee": "$15 per person",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/mica-mountain.jpg",
+    "hazards": [
+      "dehydration",
+      "heat-exhaustion",
+      "lightning-exposure",
+      "bears"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "The trailhead is about 16.4 miles north of I-10 exit 297 on Mescal Road (Forest Road 35), which the park calls Happy Valley Road; streams cross it in summer and winter, and the park encourages high-clearance or four-wheel-drive vehicles. The park says the last 1.5 miles of Forest Road 4408 require a lifted truck or jeep with four-wheel drive, so parties without one park in the sycamores 0.4 mile up the road and walk, adding about 3 miles round trip.",
+    "hasSafetyNote": true,
+    "safetyNote": "Water on the route is unreliable: in late May 2025 Deer Head Spring and the fenced pool at Manning Camp were dry and campers filtered stagnant pools below it, so carry at least a gallon per person per day and treat all surface water. In the 2020 burn areas near Manning Camp, stay on trail; the park warns of stump holes, slick ash and needles, and fire-weakened trees that can fall.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Saguaro National Park: Wilderness camping",
+        "description": "Campgrounds, distances from each trailhead, water and fire rules for the Rincon Mountain District.",
+        "href": "https://www.nps.gov/sagu/planyourvisit/camping.htm"
+      },
+      {
+        "section": "route-details",
+        "label": "Saguaro National Park: Current conditions",
+        "description": "Road, trail and burn-area notes for the Rincon Mountain District.",
+        "href": "https://www.nps.gov/sagu/planyourvisit/conditions.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Recreation.gov: Saguaro National Park Wilderness Permits",
+        "description": "Reserve Manning Camp and Spud Rock campsites.",
+        "href": "https://www.recreation.gov/camping/campgrounds/10028678"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Saguaro National Park: Fees and passes",
+        "description": "Entrance pass prices and where to buy them.",
+        "href": "https://www.nps.gov/sagu/planyourvisit/fees.htm"
+      }
+    ]
+  },
+  {
     "slug": "round-mountain-washington",
     "difficulty": 3,
     "days": 1,

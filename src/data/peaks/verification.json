@@ -1377,6 +1377,26 @@
     }
   },
   {
+    "slug": "mica-mountain",
+    "dataSource": "National Park Service (Saguaro NP), Recreation.gov, ListsOfJohn, USGS, Coronado National Forest, Arizona Trail Association, HikeArizona, SummitPost, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22",
+      "checkedAgainst": [
+        "National Park Service",
+        "Recreation.gov",
+        "ListsOfJohn",
+        "USGS",
+        "Coronado National Forest",
+        "Arizona Trail Association",
+        "HikeArizona",
+        "SummitPost",
+        "route documentation"
+      ],
+      "notes": "Elevation: 8,669 ft LiDAR, 8,664 map (ListsOfJohn 16738); GNIS/Wikipedia 8,668; NPS geology page about 8,666. Prominence: 4,595 LiDAR, 4,604 map (prior registry 4,600.1; Wikipedia 4,608 uncited); key col 4,074 ft LiDAR (4,060 map) at 31.99137, -110.43448, ~17.0 mi SSE (computed). Isolation 21.04 mi (was 20.4); proximate parent Mount Lemmon, line parent Ramsey Peak (LoJ). Class 1; Saguaro NP and Saguaro Wilderness highpoint; AZ prominence rank 7 (LoJ). Registry rank 77 (ties St. Helens at 4,595, sorts first on elevation). Downtown Tucson ~22 mi straight line (computed). Geology: metamorphic core complex, Pinal Schist ~1.7 Ga, granites ~1.4 Ga, lower-plate mylonite, detachment 20-30 Ma (NPS). Wilderness 57,930 ac, 1976 (NPS). Helens II Fire 2003 affected nearly all ~1,000 ac of mixed conifer on Mica (USGS FS 2005-3140); 2020 Spud Rock Fire (~760 ac, lightning) ~0.5 mi east of Manning Cabin and Mica Bowl Fire (~24 ac) (NPS Aug 22 2020). Manning cabin 1905, homestead 1904, Levi Manning one-term mayor, NPS 1940, NRHP 1975 (NPS article). Summit: rounded forested dome, benchmark, lookout footings (surgent Apr 2010; themtsarecalling 2020; HikeArizona 2025). Route: Turkey Creek Trail #34 from end of FR 4408 (~4,600-4,626 ft, HikeArizona/surgent), 4.82 mi to ~7,300 ft (HikeArizona; Hiking Project ~7,263); boundary saddle 4,980 ft ~2 mi, Mud Hole Spring ~6,000 ft 3.3 mi, Deer Head Spring ~7,100 ft 4.5 mi (surgent 2010, upper TH); Spud Rock camp 7,400 ft 5.3 mi and Manning Camp 7,920 ft 7.5 mi from Turkey Creek TH (NPS camping table); Mica Mountain Trail 1.4 mi from 0.1 mi past Manning to North Fire Loop 0.1 mi below summit (HikeArizona 16633), Manning-summit ~1.6 mi. Totals: surgent 17.2 mi RT / ~4,200 ft direct via Fire Loop (2010); NPS-derived 18.2 via Manning; May 2025 GPS 8.85 mi / 4,017 ft TH-Manning (~21 RT); SummitPost ~20 mi / ~5,000 ft. Net gain 4,043. Roads: Mescal Rd = FR 35, which NPS calls Happy Valley Road; stream crossings summer and winter, high clearance/4WD highly encouraged (NPS conditions Sep 9 2026); FR 4408 last 1.5 mi lifted truck or jeep, 4WD minimum (NPS camping); FS Feb 2023 'extremely weather-worn', OHV only; stock 4Runner/Tacoma May 2023 (HikeArizona thread); sycamore parking 0.4 mi up FR 4408. AZT Passage 9 ends at junction just below Mica, summit 0.4 mi side trip (aztrail.org). Douglas Spring ~13.5 mi, Tanque Verde Ridge ~15.5 mi to Mica (NPS). Permits: entrance pass required for all visitors incl. hikers, $15/person, $25/vehicle, $45 annual (NPS fees; page silent on FS-trailhead entry); campsite reservation $8/site/night Recreation.gov; six designated campgrounds only; 6/site, 18/group, 10 days total, 5 consecutive nights per camp (Recreation.gov). Manning 6 sites, perennial spring dried twice (NPS), fenced, collect downstream (Recreation.gov); dry inside fence May 24-26 2025, Deer Head dry (HikeArizona photosets 76810/77135). Fires in fire rings with dead and downed wood (Recreation.gov, compendium), Stage 2 restrictions ban all fires when in effect. Bears only at higher elevations (NPS); bear boxes provided at campsites. Heat rules, monsoon, winter snow (Recreation.gov). Conditions Sep 9 2026: all east-district trails open; 2020 burn-area hazards. 2026 Box Fire closures (June) did not include Mica/Manning. Hero: 'Rincon Peak 4' by Saguaro National Park (Flickr, Sep 8 2011), Commons, CC BY 2.0; camera on Rincon Peak looking north at the Mica massif (identification inferred from camera location/direction; cs.wikipedia uses it for Mica), credited in footnote."
+    }
+  },
+  {
     "slug": "round-mountain-washington",
     "dataSource": "ListsOfJohn, Mount Baker-Snoqualmie National Forest, SummitPost, trip reports",
     "verification": {
