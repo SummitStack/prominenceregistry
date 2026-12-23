@@ -1672,5 +1672,23 @@
       "webp": "/images/peaks/optimized/currant-mountain-card-300.webp",
       "jpg": "/images/peaks/optimized/currant-mountain-card-300.jpg"
     }
+  },
+  "grapevine-peak": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/grapevine-peak-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/grapevine-peak-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/grapevine-peak-hero-768.webp",
+      "jpg": "/images/peaks/optimized/grapevine-peak-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/grapevine-peak-card-400.webp",
+      "jpg": "/images/peaks/optimized/grapevine-peak-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/grapevine-peak-card-300.webp",
+      "jpg": "/images/peaks/optimized/grapevine-peak-card-300.jpg"
+    }
   }
 }

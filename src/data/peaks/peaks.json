@@ -1151,14 +1151,15 @@
     "slug": "grapevine-peak",
     "name": "Grapevine Peak",
     "state": "NV",
-    "elevation": 8738.8,
-    "prominence": 4560.8,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 17.7,
-    "mountainRange": "Great Basin Ranges",
+    "elevation": 8739,
+    "prominence": 4561,
+    "latitude": 36.96526,
+    "longitude": -117.14982,
+    "isolation": 17.78,
+    "lineParent": "Magruder Mountain",
+    "mountainRange": "Grapevine Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "abajo-peak",

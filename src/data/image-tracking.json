@@ -602,6 +602,13 @@
       "needs_image": "no"
     },
     {
+      "slug": "grapevine-peak",
+      "name": "Grapevine Peak",
+      "primary_image_url": "https://www.flickr.com/photos/daveynin/26123741754/",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "round-mountain-washington",
       "name": "Round Mountain",
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Round_Mountain_5340%27.jpg",
