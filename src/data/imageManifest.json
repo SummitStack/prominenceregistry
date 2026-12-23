@@ -1654,5 +1654,23 @@
       "webp": "/images/peaks/optimized/round-mountain-washington-card-300.webp",
       "jpg": "/images/peaks/optimized/round-mountain-washington-card-300.jpg"
     }
+  },
+  "currant-mountain": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/currant-mountain-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/currant-mountain-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/currant-mountain-hero-768.webp",
+      "jpg": "/images/peaks/optimized/currant-mountain-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/currant-mountain-card-400.webp",
+      "jpg": "/images/peaks/optimized/currant-mountain-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/currant-mountain-card-300.webp",
+      "jpg": "/images/peaks/optimized/currant-mountain-card-300.jpg"
+    }
   }
 }

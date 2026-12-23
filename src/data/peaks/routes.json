@@ -6552,6 +6552,93 @@
     ]
   },
   {
+    "slug": "currant-mountain",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "1 day",
+    "distance": 7,
+    "distanceMin": 6.7,
+    "distanceMax": 7.8,
+    "distanceDisplay": "About 7 miles round-trip",
+    "gain": 4200,
+    "gainMin": 3900,
+    "gainMax": 4400,
+    "gainDisplay": "3,900–4,400 ft",
+    "season": "June-September",
+    "bestRoute": "East Drainage and South Ridge",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit is required to climb Currant Mountain, and there is no fee. Wilderness rules apply: groups are limited to 15 people and 15 stock animals, and bicycles and motor vehicles are prohibited.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/currant-mountain.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "exposure",
+      "lightning-exposure",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav",
+      "rock-scrambling-loose"
+    ],
+    "gear": [
+      "water_capacity",
+      "helmet",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "helmet",
+        "trekking-poles",
+        "compass"
+      ],
+      "secondary": [
+        "shell-jacket",
+        "insulating-layer",
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From US 6 about 30 miles southwest of Ely, turn west on White Pine Road (County Road 1163) and drive 10.6 miles, about a mile past White River Campground, then turn left on Forest Road 407 for 1.7 miles to a junction where 2WD vehicles park. High-clearance 4WD vehicles can turn right, ford the stream and continue about 0.5 mile to a small spot at the creek with room for one car and perhaps two tents.",
+    "hasSafetyNote": true,
+    "safetyNote": "The creek at the parking spot is the last water, and the wilderness has no springs near the crest, so carry all water for the day. Above the logging road turnoff near 8,100 feet the route appears on no USGS map, and the mapped road bends north toward Duckwater Peak; the side gully's entrance is hidden by debris and easy to miss.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Friends of Nevada Wilderness: Currant Mountain Wilderness",
+        "description": "Terrain, water and access roads for the White Pine Range crest.",
+        "href": "https://www.nevadawilderness.org/currant_mountain_wilderness"
+      },
+      {
+        "section": "route-details",
+        "label": "InciWeb: Broom Canyon Fire (2024)",
+        "description": "Updates on the 2024 lightning fire on Currant Mountain.",
+        "href": "https://inciweb.wildfire.gov/nvhtf-broom-canyon-fire"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Wilderness Connect: Currant Mountain Wilderness",
+        "description": "Designation history and wilderness regulations.",
+        "href": "https://www.wilderness.net/visit-wilderness/?ID=147"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Humboldt-Toiyabe National Forest: Ely Ranger District",
+        "description": "White River Campground status and district alerts.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/ely-ranger-district"
+      }
+    ]
+  },
+  {
     "slug": "round-mountain-washington",
     "difficulty": 3,
     "days": 1,

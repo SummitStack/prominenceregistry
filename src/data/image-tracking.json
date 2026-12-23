@@ -595,6 +595,13 @@
       "needs_image": "no"
     },
     {
+      "slug": "currant-mountain",
+      "name": "Currant Mountain",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:2014-07-17_09_43_24_View_of_Currant_Mountain_from_U.S._Route_6_about_128_miles_east_of_the_Esmeralda_County_Line_in_Nye_County,_Nevada.JPG",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "round-mountain-washington",
       "name": "Round Mountain",
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Round_Mountain_5340%27.jpg",
