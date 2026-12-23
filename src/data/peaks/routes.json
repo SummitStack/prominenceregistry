@@ -6234,6 +6234,81 @@
     ]
   },
   {
+    "slug": "santiago-peak",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "7–10 hours",
+    "distance": 16,
+    "distanceMin": 15.8,
+    "distanceMax": 18,
+    "distanceDisplay": "16 miles round-trip",
+    "gain": 4000,
+    "gainMin": 3940,
+    "gainMax": 4400,
+    "gainDisplay": "4,000 ft",
+    "season": "October-March",
+    "bestRoute": "Holy Jim Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit is required to hike. An Adventure Pass ($5 per day, $30 per year) or America the Beautiful pass is required to park at Forest Service trailheads such as Maple Springs. The Holy Jim Trail is closed through May 26, 2027.",
+    "permitFee": "$5 per vehicle per day",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/santiago-peak.jpg",
+    "hazards": [
+      "heat-exhaustion",
+      "dehydration",
+      "wind-extreme-weather",
+      "hypothermia"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "sunglasses",
+        "microspikes"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Forest Order 02-26-09 closes the Holy Jim Trail, Holy Jim Road and Trabuco Canyon Road through May 26, 2027 for the 2024 Airport Fire burn area; the closure boundary follows Main Divide Road along the crest, and the Holy Jim side is closed. The open approach is from the north: from the gate at the end of Silverado Canyon Road, Maple Springs Road (5S04) climbs to Main Divide Road and the summit, about 12 miles one way on foot, or a long, rough drive in a high-clearance vehicle when the roads are open. Maple Springs Road closes for wet weather and fire danger.",
+    "hasSafetyNote": true,
+    "safetyNote": "Main Divide Road forms the closure boundary below the summit, so stay on the road, and expect downed trees in the 2018 and 2024 burn areas. The route has no reliable water and summer heat can top 100°F; carry all water, and plan on October through March.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Airport Fire burned area closure",
+        "description": "Forest order, closed roads and trails, and closure dates from the Cleveland National Forest.",
+        "href": "https://fs.usda.gov/r05/cleveland/alerts/airport-fire-burned-area-closure"
+      },
+      {
+        "section": "route-details",
+        "label": "Silverado Canyon / Maple Springs",
+        "description": "Trailhead, pass requirement and facilities for the northern approach.",
+        "href": "https://www.fs.usda.gov/r05/cleveland/recreation/silverado-canyonmaple-springs"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Adventure Pass",
+        "description": "Day and annual pass prices and where passes are honored.",
+        "href": "https://www.fs.usda.gov/r05/passes/adventure-pass"
+      }
+    ]
+  },
+  {
     "slug": "emory-peak",
     "difficulty": 3,
     "days": 1,

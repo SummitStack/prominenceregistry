@@ -1419,15 +1419,16 @@
     "slug": "santiago-peak",
     "name": "Santiago Peak",
     "state": "CA",
-    "elevation": 5690,
-    "prominence": 4397,
-    "latitude": 33.7105,
+    "elevation": 5689,
+    "prominence": 4391,
+    "latitude": 33.71055,
     "longitude": -117.5342,
-    "isolation": 33.6,
+    "isolation": 34.92,
     "lineParent": "Thomas Mountain",
     "mountainRange": "Santa Ana Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "heroImageAlt": "Santiago Peak dusted with snow under clouds and blue sky, with radio towers on the summit, seen from Rancho Santa Margarita",
+    "published": true
   },
   {
     "slug": "remmel-mountain",
