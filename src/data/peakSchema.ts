@@ -59,6 +59,10 @@ export const PeakSchema = z.object({
   latitude: z.number().optional().nullable(),
   longitude: z.number().optional().nullable(),
   isolation: z.number().optional().nullable(),
+  /** Line parent as ListsOfJohn gives it, in display form ("Mount X", unnamed peaks as "Peak 11734"). */
+  lineParent: z.string().min(1).optional(),
+  /** Registry slug of the line parent, only when the parent is itself a registry peak. */
+  lineParentSlug: z.string().min(1).optional(),
   mountainRange: z.string().min(1),
   easiestYdsClass: YdsClassSchema.optional().nullable(),
   published: z.boolean(),

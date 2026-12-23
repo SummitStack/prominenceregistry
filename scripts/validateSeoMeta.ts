@@ -11,6 +11,8 @@ import {
   HOMEPAGE_META_TITLE,
   LISTS_META_DESCRIPTION,
   LISTS_META_TITLE,
+  MAP_META_DESCRIPTION,
+  MAP_META_TITLE,
   MAX_META_DESCRIPTION_LENGTH,
   MAX_META_TITLE_LENGTH,
 } from '../src/lib/seoMeta.ts';
@@ -61,11 +63,13 @@ checkDescription('homepage', HOMEPAGE_META_DESCRIPTION);
 checkDescription('glossary', GLOSSARY_META_DESCRIPTION);
 checkDescription('about', ABOUT_META_DESCRIPTION);
 checkDescription('lists', LISTS_META_DESCRIPTION);
+checkDescription('map', MAP_META_DESCRIPTION);
 
 checkTitle('homepage', HOMEPAGE_META_TITLE);
 checkTitle('glossary', GLOSSARY_META_TITLE);
 checkTitle('about', ABOUT_META_TITLE);
 checkTitle('lists', LISTS_META_TITLE);
+checkTitle('map', MAP_META_TITLE);
 
 const publishedPeaks = peaksData.filter((peak) => peak.published === true);
 
@@ -84,7 +88,7 @@ for (const list of curatedPeakLists) {
   checkTitle(`lists/${list.slug}`, `${list.title} | Prominence Registry`);
 }
 
-const pageCount = publishedPeaks.length + 4 + peakListDefinitions.length + curatedPeakLists.length;
+const pageCount = publishedPeaks.length + 5 + peakListDefinitions.length + curatedPeakLists.length;
 
 if (errors.length > 0) {
   console.error('\n❌ SEO meta validation failed:\n');

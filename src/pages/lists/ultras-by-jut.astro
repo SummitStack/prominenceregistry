@@ -274,6 +274,9 @@ function getRankLabel(rank: number): string {
       .jut-body { grid-area: body; }
       .jut-value { grid-area: value; align-self: start; }
     }
+    .map-link { margin-top: 20px; font-size: 15px; }
+    .map-link a { color: #64b5f6; font-weight: 600; }
+    .map-link a:hover { color: #ffbe57; }
   </style>
 </head>
 <body>
@@ -307,6 +310,7 @@ function getRankLabel(rank: number): string {
           <div class="summary-value">{steepest.name} · {steepest.baseAngle.toFixed(1)}°</div>
         </div>
       </div>
+      <p class="map-link"><a href="/map/?show=ultra">See the 57 ultras on the map &rarr;</a></p>
     </section>
 
     <section class="ranked" aria-labelledby="ranked-heading" data-nosnippet>
