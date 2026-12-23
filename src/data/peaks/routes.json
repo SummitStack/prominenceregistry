@@ -6803,5 +6803,81 @@
         "href": "https://fs.usda.gov/r06/mbs/alerts"
       }
     ]
+  },
+  {
+    "slug": "abajo-peak",
+    "difficulty": 1,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "Half day",
+    "distance": 4,
+    "distanceMin": 3.8,
+    "distanceMax": 4.2,
+    "distanceDisplay": "About 4 miles round-trip",
+    "gain": 1200,
+    "gainMin": 1100,
+    "gainMax": 1300,
+    "gainDisplay": "1,100–1,300 ft",
+    "season": "June-October",
+    "bestRoute": "North Creek Pass and Cooley Pass",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required to hike or drive to the summit. Forest Road 0079 to North Creek Pass and the summit road, Forest Road 0087, close in winter, and both were closed as of December 2026.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/abajo-peak.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "wind-extreme-weather"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "insulating_layer",
+      "waterproof_shell",
+      "trekking_poles"
+    ],
+    "requiredGear": {
+      "priority": [
+        "shell-jacket",
+        "insulating-layer",
+        "trekking-poles"
+      ],
+      "secondary": [
+        "microspikes",
+        "sunscreen",
+        "hat"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Both roads to the peak are closed as of December 2026. On December 18, 2026, the Forest Service reported North Creek Road (Forest Road 0079) impassable, with significant washouts, portions of the road gone and the gate closed for public safety. It posted the Abajo Peak road (Forest Road 0087) impassable from flooding on November 2, 2026, and its December 19 road report lists that road closed by snow at higher elevations. North Creek Pass closes every winter and the Forest Service publishes no opening date; its March 2026 reports still showed the North Creek gates closed for winter and the summit road blocked by snow. SummitPost puts the usual opening of North Creek Pass in early to mid June and the summit road from late June into October, though one party drove to the top on May 21, 2026, in a low-snow year. To reach North Creek Pass, take 200 South west from Monticello and turn southwest onto Abajo Drive (County Road 101), paved about 6 to 7 miles to Dalton Springs Campground; about half a mile past the campground, turn left (south) on Forest Road 0079 and climb about 3.5 to 4 miles to the pass. The summit road starts on County Road 102 toward Lloyds Lake and runs about 12.7 miles from Monticello to the top. Call the Monticello Ranger District at 435-636-3340 before driving.",
+    "hasSafetyNote": true,
+    "safetyNote": "Monsoon thunderstorms build over the range from mid-July to mid-September, so start early and be off the summit before they form. Radio-frequency exposure signs mark the service road near the towers; leave the equipment alone.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Forest Service: Abajo Peak and South Peak Roads",
+        "description": "Current conditions for the summit road.",
+        "href": "https://www.fs.usda.gov/r04/manti-lasal/recreation/abajo-peak-and-south-peak-roads"
+      },
+      {
+        "section": "route-details",
+        "label": "Forest Service: Moab and Monticello road conditions",
+        "description": "Winter 2026 washout and closure updates, including North Creek Road.",
+        "href": "https://www.fs.usda.gov/r04/manti-lasal/alerts/hazardous-road-conditions-moab-monticello-ranger-districts-winter-2026"
+      },
+      {
+        "section": "route-details",
+        "label": "Forest Service: Manti-La Sal current conditions",
+        "description": "Links to the latest South Zone road and trail report.",
+        "href": "https://www.fs.usda.gov/r04/manti-lasal/conditions"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Forest Service: Buckboard Campground",
+        "description": "Sites, fees, season and current status.",
+        "href": "https://www.fs.usda.gov/r04/manti-lasal/recreation/buckboard-campground"
+      }
+    ]
   }
 ]
