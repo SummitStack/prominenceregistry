@@ -1417,6 +1417,23 @@
     }
   },
   {
+    "slug": "grapevine-peak",
+    "dataSource": "National Park Service (Death Valley NP), ListsOfJohn, USGS, Desert Peaks Section, SummitPost, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-23",
+      "checkedAgainst": [
+        "National Park Service",
+        "ListsOfJohn",
+        "USGS",
+        "Desert Peaks Section",
+        "SummitPost",
+        "route documentation"
+      ],
+      "notes": "Elevation 8,739 LiDAR / 8,738 map (ListsOfJohn 16741); Wikipedia 8,743 NAVD88 citing NGS GS0784 GRAPE RESET; USGS 3DEP at summit 8,738. Prominence 4,561 LiDAR / 4,558 map (repo 4,560.8; Wikipedia 4,562); key col 4,178 LiDAR at LoJ link 37.08508, -117.25577 (3DEP 4,178), ~10.1 mi NW (computed). Isolation 17.78 (repo 17.7). Proximate parent Tin Mountain, line parent Magruder Mountain (LoJ; not in registry). NV prominence rank 17 (LoJ, Wikipedia); 4th in Nye County (Wikipedia). Class 2 (LoJ; DPS list class 1). Registry rank 82 (4,561 between Currant 4,580 and Abajo 4,555; no shift). Death Valley Wilderness, DVNP (LoJ). Grapevine Mountains ~22 mi NW-SE, northern Amargosa Range, named for wild grapes (Wikipedia, citing WPA 1941). Pinyon/juniper (SummitPost; adventuretaco 2026); volcanic rock (climber.org 2008; GSA map ash-flow tuffs per check 1). Summit radio antenna (SP route; Huntin Daddy Jan 2021), ammo-box register (Burd 2007; adventuretaco Oct 2026). Road: NPS access map 'High-clearance first 15 miles off Hwy 95 (road is not signed), then 4WD last 3 miles'; 'very rough, narrow, steep technical section'; 'impassable in winter due to deep snow'. NPS alert fall 2026 'last 3 miles badly washed out and impassable to all vehicles' (dropped by Dec 1 2026; quoted by brianrussguides, destination4x4 Nov 2026, adventuretaco Oct 2026 who drove it after clearing debris). NPS conditions Dec 17 2026: storm impacts expected on all dirt roads after Dec 1 flooding. DPS road guide: US 95 0.6 mi N of MP 71, gate, 6.5 left, 0.5 cattle guard, 3.7 crossroad, 1.6 fork right (Strozzi left), 4.9 to wash, 3.8 wash to rough 4WD, 2WD park in its last mile, 0.8 mi 4WD to 7,520 saddle. Turnoff 37.04927, -116.77191 (Stav is Lost 2020). Mine shaft parking 36.95182, -117.11166 (SP; Stav TH 36.95193, -117.11136); 3DEP 6,888. Saddle 36.95409, -117.12261 (SP route); 3DEP 7,511, DPS 7,520. Route (DPS guide; SP Phinney Canyon route; Stav 2020 same direction; Huntin Daddy 2021; Burd 2007): road W ~0.8 mi to saddle; N ~0.25 mi faint path, east of crest; forested east ridge below 8,000; WNW just over a mile, two ~100-ft dips; saddle 0.7 mi E of summit; final ~750 ft through pinyon and short talus. RT from mine shaft 6 mi/2,500 (SP), 6 mi/2,700 (DPS), 6.33 mi/2,758 (SP GPX Aug 2010); from saddle ~4 mi/1,800 (DPS). Washout adds roughly 2 mi each way (estimate). Fees: $30 private vehicle / $15 person, 7 days, card/digital only (NPS fees page, updated Jan 1 2026). Camping: roadside at least 1 mile from paved roads, developed areas or day-use roads; free voluntary permit; 12 people / 4 vehicles; fire pan, pack out ash, no wood gathering (NPS backcamp page, updated Oct 2 2026). Campsite at saddle (adventuretaco). Water: none (climber.org 2008). Hero: 'View of Grapevine Mountains' by daveynin, Flickr 26123741754, CC BY 2.0 (Mar 21 2016, Scotty's Castle Road), western foothills, summit not in view; cropped, credited in footnote."
+    }
+  },
+  {
     "slug": "round-mountain-washington",
     "dataSource": "ListsOfJohn, Mount Baker-Snoqualmie National Forest, SummitPost, trip reports",
     "verification": {

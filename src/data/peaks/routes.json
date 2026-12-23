@@ -6639,6 +6639,88 @@
     ]
   },
   {
+    "slug": "grapevine-peak",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "1 day",
+    "distance": 6.3,
+    "distanceMin": 6,
+    "distanceMax": 6.5,
+    "distanceDisplay": "About 6 miles round-trip",
+    "gain": 2700,
+    "gainMin": 2500,
+    "gainMax": 2800,
+    "gainDisplay": "2,500–2,800 ft",
+    "season": "April-November",
+    "bestRoute": "Phinney Canyon Saddle and East Ridge",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit is needed to day hike. Death Valley National Park charges an entrance fee of $30 per private vehicle or $15 per person on foot, valid for 7 days and sold on Recreation.gov and at park visitor centers; the park accepts cards and digital payment only.",
+    "permitFee": "$30 per vehicle",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/grapevine-peak.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "dehydration",
+      "heat-exhaustion"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "compass",
+        "insulating-layer"
+      ],
+      "secondary": [
+        "shell-jacket",
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Phinney Canyon Road is unsigned. From Beatty, drive north on US 95 and turn west 0.6 mile past milepost 71, pass through the gate about 75 yards in, keep left at the fork at 6.5 miles and bear right at the Strozzi Ranch fork at about 12.3 miles. The mine shaft is about 21 miles in. The National Park Service rates the road high-clearance, with a final 4WD section that is very rough, narrow and has a steep technical stretch, and it is impassable in winter snow. In fall 2026 the park reported the last 3 miles badly washed out and impassable to all vehicles, which would add roughly 2 miles each way on foot, and it expects storm damage on all dirt roads after the December 1, 2026 flooding; call the park at 760-786-3200 before driving.",
+    "hasSafetyNote": true,
+    "safetyNote": "There is no water on the route or in Phinney Canyon, so carry all water for the day. The parking area sits beside an abandoned mine shaft; stay out of old workings.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "NPS: Death Valley Backcountry and Wilderness Access map",
+        "description": "Phinney Canyon Road clearance rating and backcountry camping rules.",
+        "href": "https://www.nps.gov/deva/planyourvisit/upload/508-backcountry-and-wilderness-access-map_.pdf"
+      },
+      {
+        "section": "route-details",
+        "label": "NPS: Death Valley alerts and conditions",
+        "description": "Current dirt road status after flooding.",
+        "href": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "NPS: Death Valley fees and passes",
+        "description": "Entrance fees and where to buy a pass.",
+        "href": "https://www.nps.gov/deva/planyourvisit/fees.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "NPS: Death Valley backcountry camping",
+        "description": "Roadside camping rules, voluntary permits and group limits.",
+        "href": "https://www.nps.gov/deva/planyourvisit/backcamp.htm"
+      }
+    ]
+  },
+  {
     "slug": "round-mountain-washington",
     "difficulty": 3,
     "days": 1,
