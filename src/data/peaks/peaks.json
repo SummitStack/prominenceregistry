@@ -1093,14 +1093,15 @@
     "slug": "mica-mountain",
     "name": "Mica Mountain",
     "state": "AZ",
-    "elevation": 8667.8,
-    "prominence": 4600.1,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 20.4,
-    "mountainRange": "Southwest Basins and Ranges",
+    "elevation": 8669,
+    "prominence": 4595,
+    "latitude": 32.21986,
+    "longitude": -110.54348,
+    "isolation": 21.04,
+    "lineParent": "Ramsey Peak",
+    "mountainRange": "Rincon Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true
   },
   {
     "slug": "mount-saint-helens",

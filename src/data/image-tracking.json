@@ -588,6 +588,13 @@
       "needs_image": "no"
     },
     {
+      "slug": "mica-mountain",
+      "name": "Mica Mountain",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Rincon_Peak_4_(6128138361).jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "round-mountain-washington",
       "name": "Round Mountain",
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Round_Mountain_5340%27.jpg",

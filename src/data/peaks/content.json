@@ -1922,6 +1922,30 @@
     "footnote": "Summit N 31.69614° W 110.84807° (ListsOfJohn). Mount Wrightson Picnic Area trailhead N 31.71167° W 110.87417° (5,463 ft), end of Madera Canyon Road. Elevation 9,457 ft (LiDAR; map 9,453 ft; Forest Service 9,453 ft); prominence 4,590 ft (LiDAR; map 4,591 ft; key col about 4,867 ft near Sonoita). Coronado National Forest, Santa Cruz County. Photo: \"Mount Wrightson from Madera Canyon\" by Mikesanchez1109, Wikimedia Commons, CC BY-SA 3.0, cropped. Sources: Coronado National Forest | ListsOfJohn | route documentation."
   },
   {
+    "slug": "mica-mountain",
+    "overview": [
+      "Mica Mountain is the high point of both the Rincon Mountains and Saguaro National Park, an 8,669-foot summit about 22 miles east of downtown Tucson. Its 4,595 feet of prominence drops to a 4,074-foot key col some 17 miles south-southeast, and no higher ground stands within 21 miles; the nearest higher summit is Mount Lemmon in the Santa Catalinas. It ranks seventh in Arizona by prominence. The top is a rounded, wooded dome with a benchmark and the concrete footings of a former fire lookout, and trees block most of the view.",
+      "The Rincons are a metamorphic core complex of Pinal Schist about 1.7 billion years old and granites about 1.4 billion years old, with lower-plate granites stretched into mylonite along a detachment fault 20 to 30 million years ago. Mica is the high point of the 57,930-acre Saguaro Wilderness, designated in 1976, which spans six biotic communities from desert scrub to mixed conifer. The 2003 Helens II Fire affected nearly all of the mountain's roughly 1,000 acres of mixed conifer, and two lightning fires burned here in 2020, one about half a mile east of Manning Camp, the 1905 summer cabin of former Tucson mayor Levi Manning, now used by park researchers and rangers."
+    ],
+    "routeDescription": [
+      "The Turkey Creek Trail on the east side is the shortest route. It starts at the end of Forest Road 4408 at 4,621 feet and follows a ridge between Turkey Creek and Mesquite Canyon to the park boundary at a 4,980-foot saddle about 2 miles in, then passes Mud Hole Spring (about 6,000 ft) and Deer Head Spring (about 7,100 ft) before ending near 7,300 feet after about 4.8 miles. Connecting trails pass Spud Rock camp (7,400 ft) and gain the crest near 7,800 feet. Manning Camp (7,920 ft) is 7.5 miles from the trailhead by the park's count, and the summit is about 1.6 miles beyond on the Mica Mountain Trail. The round trip runs 18 to 21 miles with 4,500 to 5,000 feet of gain, all Class 1 trail, and many parties split it with a night at Manning Camp.",
+      "The Arizona Trail reaches a junction just below the summit, and longer approaches from Tucson start at the Douglas Spring trailhead (about 13.5 miles one way) and the Tanque Verde Ridge trailhead (about 15.5 miles)."
+    ],
+    "routeLandmarks": [
+      "Turkey Creek trailhead, end of FR 4408 (4,621 ft)",
+      "Park boundary saddle (4,980 ft)",
+      "Mud Hole Spring (about 6,000 ft)",
+      "Deer Head Spring (about 7,100 ft)",
+      "Spud Rock camp (7,400 ft)",
+      "Manning Camp (7,920 ft)",
+      "Mica Mountain summit (8,669 ft)"
+    ],
+    "permitsClimbing": "No permit is needed to day hike to the summit, but Saguaro National Park requires an entrance pass for every visitor, hikers included: $15 per person on foot, $25 per vehicle, or $45 for an annual park pass, sold at the Rincon Mountain Visitor Center and on Recreation.gov. Overnight trips require a backcountry campsite reservation on Recreation.gov at $8 per campsite per night.",
+    "permitsCamping": "Camping is allowed only at the park's six designated wilderness campgrounds. Manning Camp (7,920 ft) has six sites under ponderosa pine and a fenced perennial spring near the cabin that the park says has dried up only twice; collect water below the enclosure, not inside it. Spud Rock Spring (7,400 ft) has three sites and seasonal water. Campfires are allowed in Manning Camp's fire rings with dead and downed wood unless fire restrictions are in effect. Limits are 6 people per site, 18 per group and 5 consecutive nights at one camp, and scented items go in the bear-proof boxes provided at campsites.",
+    "wildlife": "Black bears live only in the higher elevations of the Rincons, so store food in the bear boxes. Summer heat in the desert below can top 100°F, and the park advises leaving trailheads before noon year-round and before sunrise in summer. July to September monsoon storms bring lightning and flash floods, and snow is common on the upper trails in winter.",
+    "footnote": "Summit N 32.21986° W 110.54348° (ListsOfJohn). Turkey Creek trailhead N 32.17679° W 110.48208° (4,621 ft), end of Forest Road 4408, off Mescal Road (FR 35) about 16.4 miles north of I-10 exit 297. Elevation 8,669 ft (LiDAR; map 8,664 ft; GNIS 8,668 ft); prominence 4,595 ft (LiDAR; map 4,604 ft; key col 4,074 ft about 17 miles SSE). Saguaro National Park, Rincon Mountain District, Pima County. Photo: \"Rincon Peak 4\", looking north from Rincon Peak, by Saguaro National Park, Wikimedia Commons, CC BY 2.0, cropped. Sources: National Park Service | ListsOfJohn | route documentation."
+  },
+  {
     "slug": "round-mountain-washington",
     "overview": [
       "Round Mountain crowns the block of forested foothills between the North Fork Stillaguamish valley, the Sauk and Skagit rivers and the Puget lowland, an area SummitPost calls Logger's Island. The 5,369-foot summit stands about 9 miles northwest of Darrington in Skagit County, on the western edge of the North Cascades in Mount Baker-Snoqualmie National Forest. Among the 100 most prominent peaks in the contiguous United States, only New York's Mount Marcy has a lower summit.",
