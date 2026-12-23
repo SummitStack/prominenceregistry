@@ -1946,6 +1946,29 @@
     "footnote": "Summit N 32.21986° W 110.54348° (ListsOfJohn). Turkey Creek trailhead N 32.17679° W 110.48208° (4,621 ft), end of Forest Road 4408, off Mescal Road (FR 35) about 16.4 miles north of I-10 exit 297. Elevation 8,669 ft (LiDAR; map 8,664 ft; GNIS 8,668 ft); prominence 4,595 ft (LiDAR; map 4,604 ft; key col 4,074 ft about 17 miles SSE). Saguaro National Park, Rincon Mountain District, Pima County. Photo: \"Rincon Peak 4\", looking north from Rincon Peak, by Saguaro National Park, Wikimedia Commons, CC BY 2.0, cropped. Sources: National Park Service | ListsOfJohn | route documentation."
   },
   {
+    "slug": "currant-mountain",
+    "overview": [
+      "Currant Mountain is the highest point of Nevada's White Pine Range, an 11,518-foot limestone summit about 37 miles southwest of Ely near the Nye County line. It is the 21st-highest peak in Nevada and the 16th most prominent, and no higher ground stands within 53 miles. Its 4,580 feet of prominence falls to a 6,938-foot key col about 38 miles to the north. The summit is the southernmost and highest of three spires on a thin limestone ridge, joined to the next spire north by a narrow, exposed catwalk.",
+      "The peak is also the high point of the 47,357-acre Currant Mountain Wilderness, designated in 1989 and enlarged in 2006 and managed by the Ely Ranger District of the Humboldt-Toiyabe National Forest. White limestone cliffs line the crest. Pinyon and juniper cover the lower slopes, giving way above 9,000 feet to white fir, limber pine and bristlecone pine on north- and east-facing slopes, and desert bighorn sheep live among the cliffs. In 2024 the lightning-caused Broom Canyon Fire burned more than 8,000 acres on the mountain, on both sides of the ridge."
+    ],
+    "routeDescription": [
+      "No trail reaches the summit. The standard route leaves a creek crossing at about 7,800 feet and follows the old road west (Forest Road 644 on some maps) for about 0.5 mile, turning off before the road bends north onto a faint logging road that runs southwest about 0.6 mile. Leave the logging road where it enters an avalanche gully near 8,650 feet. Everything above is cross-country: up the debris-filled gully, into a smaller, steeper gully that branches right near 9,250 feet behind a debris pile (class 2 slabs, though a class 3 crack may be easier), past a cliff top with bristlecones, and up about 1,000 feet of loose limestone scree to the south ridge near 11,000 feet.",
+      "From the ridge the summit lies north, reached on class 2 talus along the west side or along the crest with a short class 3 downclimb. The round trip is about 6 miles with 3,700 to 4,000 feet of gain, a long day. Some parties continue north to Duckwater Peak, bypassing the summit catwalk on west-side talus."
+    ],
+    "routeLandmarks": [
+      "Creek crossing parking (about 7,800 ft)",
+      "Logging road turnoff (about 8,100 ft)",
+      "Avalanche gully (about 8,650 ft)",
+      "Side gully entrance (about 9,250 ft)",
+      "South ridge (about 11,000 ft)",
+      "Currant Mountain summit (11,518 ft)"
+    ],
+    "permitsClimbing": "No permit is required to climb Currant Mountain, and there is no fee. Wilderness rules apply: groups are limited to 15 people and 15 stock animals, and bicycles and motor vehicles are prohibited.",
+    "permitsCamping": "White River Campground, about 3 road miles back from the creek parking, is a small, rustic Forest Service campground. Dispersed camping is possible along the forest roads, and the creek parking spot has room for perhaps two tents. Carry all water from the creek; there is none above it.",
+    "wildlife": "Desert bighorn sheep use the limestone cliffs, and mule deer and elk range through the wilderness. Trip reports describe hard summer heat even in early morning and afternoon thunderstorms over the crest, and early-season parties have found snow in the route gully.",
+    "footnote": "Summit N 38.90975° W 115.42462° (ListsOfJohn). Creek parking N 38.92198° W 115.38618° (about 7,800 ft). White Pine Road turn from US 6: 38.93085, -115.17313; Forest Road 407 turn: 38.94411, -115.36127; 2WD parking at the 4WD spur: 38.92382, -115.37881. Route: logging road turnoff 38.92088, -115.39577; avalanche gully 38.91420, -115.40382; side gully entrance 38.90779, -115.40764; top of side gully 38.90654, -115.41360; south ridge 38.90482, -115.41978; class 3 downclimb 38.90886, -115.42363 (SummitPost route waypoints). White Pine Road is also Forest Road 405, and Forest Road 407 appears as County Road 1164 on some maps. Elevation 11,518 ft (LiDAR; map 11,513 ft); prominence 4,580 ft (LiDAR; map 4,575 ft; key col 6,938 ft about 38 miles N). Currant Mountain Wilderness, Humboldt-Toiyabe National Forest, White Pine County. Photo: view of Currant Mountain from US 6, by Famartin, Wikimedia Commons, CC BY-SA 4.0, cropped. Sources: U.S. Forest Service | ListsOfJohn | route documentation."
+  },
+  {
     "slug": "round-mountain-washington",
     "overview": [
       "Round Mountain crowns the block of forested foothills between the North Fork Stillaguamish valley, the Sauk and Skagit rivers and the Puget lowland, an area SummitPost calls Logger's Island. The 5,369-foot summit stands about 9 miles northwest of Darrington in Skagit County, on the western edge of the North Cascades in Mount Baker-Snoqualmie National Forest. Among the 100 most prominent peaks in the contiguous United States, only New York's Mount Marcy has a lower summit.",

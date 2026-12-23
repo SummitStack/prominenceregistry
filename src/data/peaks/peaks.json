@@ -1138,14 +1138,14 @@
     "name": "Currant Mountain",
     "state": "NV",
     "elevation": 11518,
-    "prominence": 4575,
-    "latitude": 38.9097,
-    "longitude": -115.4246,
-    "isolation": 52.8,
+    "prominence": 4580,
+    "latitude": 38.90975,
+    "longitude": -115.42462,
+    "isolation": 53.19,
     "lineParent": "South Schell Peak",
     "mountainRange": "White Pine Range",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "grapevine-peak",
