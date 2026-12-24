@@ -66,6 +66,8 @@ export const PeakSchema = z.object({
   mountainRange: z.string().min(1),
   easiestYdsClass: YdsClassSchema.optional().nullable(),
   published: z.boolean(),
+  /** True only when both elevation and prominence are LiDAR values (see verification notes). Shown as a LiDAR mark in list tables. */
+  lidar: z.literal(true).optional(),
 });
 
 export const PeakRouteSchema = z.object({

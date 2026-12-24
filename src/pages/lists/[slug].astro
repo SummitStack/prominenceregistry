@@ -25,6 +25,7 @@ type Props = {
 
 const { definition } = Astro.props as Props;
 const peaks = definition.getPeaks();
+const hasLidarPeaks = peaks.some((peak) => peak.lidar === true);
 const prominenceRankBySlug = getProminenceRankBySlug();
 const canonical = `${SITE_URL}/lists/${definition.slug}/`;
 const title = `${definition.title} | Prominence Registry`;
@@ -278,6 +279,23 @@ const mapFilter = MAP_FILTERS[definition.slug] ?? null;
       padding: 32px 16px;
     }
     .range-cell { color: #8b92a1; font-size: 13px; }
+    .lidar-mark {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 5px;
+      border: 1px solid #2f4a5f;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      color: #64b5f6;
+      text-decoration: none;
+      vertical-align: 1px;
+      cursor: help;
+    }
+    .table-legend { margin-top: 8px; }
+    .table-legend .lidar-mark { margin-left: 0; margin-right: 6px; }
+    .table-legend a { color: #64b5f6; }
     .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; }
     .list-intro { max-width: 760px; }
     .list-intro p {
@@ -362,6 +380,9 @@ const mapFilter = MAP_FILTERS[definition.slug] ?? null;
       <div class="table-header">
         <h2 id="list-table-heading">Ranked Peaks</h2>
         <p class="table-desc">Published guide pages are linked. Registry-only records are shown as plain text until their guide pages are ready.</p>
+        {hasLidarPeaks && (
+          <p class="table-desc table-legend"><abbr class="lidar-mark" title="Elevation and prominence from LiDAR elevation data">LiDAR</abbr> The peak's elevation and prominence both come from LiDAR elevation data. Unmarked figures are map, survey or other published values. <a href="/methodology/#why-numbers-differ">Why our numbers differ</a>.</p>
+        )}
       </div>
       <div class="filter-bar">
         <div class="filter-controls">
@@ -437,7 +458,12 @@ const mapFilter = MAP_FILTERS[definition.slug] ?? null;
                 <td>{peak.state}</td>
                 <td class="range-cell">{peak.mountainRange}</td>
                 <td>{peak.elevation.toLocaleString()} ft</td>
-                <td>{peak.prominence.toLocaleString()} ft</td>
+                <td>
+                  {peak.prominence.toLocaleString()} ft
+                  {peak.lidar === true && (
+                    <abbr class="lidar-mark" title="Elevation and prominence from LiDAR elevation data">LiDAR</abbr>
+                  )}
+                </td>
                 <td>{peak.isolation ?? '—'} mi</td>
                 <td>{peak.easiestYdsClass ?? '—'}</td>
               </tr>
