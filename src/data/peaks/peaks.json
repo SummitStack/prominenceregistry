@@ -1194,14 +1194,15 @@
     "slug": "swasey-peak",
     "name": "Swasey Peak",
     "state": "UT",
-    "elevation": 9675.8,
-    "prominence": 4521.1,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 40.7,
-    "mountainRange": "Great Basin Ranges",
+    "elevation": 9675,
+    "prominence": 4520,
+    "latitude": 39.38805,
+    "longitude": -113.31624,
+    "isolation": 41.42,
+    "lineParent": "Indian Peak",
+    "mountainRange": "House Range",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "kuwohi",
