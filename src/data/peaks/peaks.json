@@ -1249,17 +1249,18 @@
     "published": true
   },
   {
-    "slug": "signal-peak-nevada",
+    "slug": "signal-peak-utah",
     "name": "Signal Peak",
-    "state": "NV",
-    "elevation": 10370.3,
-    "prominence": 4490,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 35.0,
-    "mountainRange": "Great Basin Ranges",
+    "state": "UT",
+    "elevation": 10370,
+    "prominence": 4507,
+    "latitude": 37.31953,
+    "longitude": -113.49212,
+    "isolation": 35.01,
+    "lineParent": "Mount Grafton",
+    "mountainRange": "Pine Valley Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "cache-peak",

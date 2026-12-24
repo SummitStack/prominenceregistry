@@ -1726,5 +1726,23 @@
       "webp": "/images/peaks/optimized/swasey-peak-card-300.webp",
       "jpg": "/images/peaks/optimized/swasey-peak-card-300.jpg"
     }
+  },
+  "signal-peak-utah": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/signal-peak-utah-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/signal-peak-utah-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/signal-peak-utah-hero-768.webp",
+      "jpg": "/images/peaks/optimized/signal-peak-utah-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/signal-peak-utah-card-400.webp",
+      "jpg": "/images/peaks/optimized/signal-peak-utah-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/signal-peak-utah-card-300.webp",
+      "jpg": "/images/peaks/optimized/signal-peak-utah-card-300.jpg"
+    }
   }
 }

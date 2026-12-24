@@ -6964,5 +6964,88 @@
         "href": "https://www.blm.gov/office/fillmore-field-office"
       }
     ]
+  },
+  {
+    "slug": "signal-peak-utah",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "5–9 hours",
+    "distance": 10,
+    "distanceMin": 9.5,
+    "distanceMax": 10.5,
+    "distanceDisplay": "9.5–10.5 miles round-trip",
+    "gain": 4300,
+    "gainMin": 4000,
+    "gainMax": 4600,
+    "gainDisplay": "4,000–4,600 ft",
+    "season": "June, September-October",
+    "bestRoute": "Oak Grove Trail",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. Oak Grove Road's upper 4.2 miles open April 30 to November 1, and a fire-danger order closes it to vehicles through January 1, 2027; the Pine Valley Recreation Area is closed through at least January 15, 2027.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/signal-peak-utah.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "lightning-exposure",
+      "heat-exhaustion",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "compass"
+      ],
+      "secondary": [
+        "shell-jacket",
+        "insulating-layer",
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From I-15, take Exit 23 at Leeds (from the south, Exit 22 and Main Street 1.5 miles) to Silver Reef Drive, which becomes Oak Grove Road (Forest Road 032). Pavement ends at a bridge about 1.6 miles in; stay right at the fork 1.5 miles past it, and the road ends at Oak Grove Campground 7.0 miles past the bridge. The Forest Service travel map opens the upper 4.2 miles only from April 30 to November 1, and Order 0407-26-09 closes the road to motor vehicles from the lower Oak Grove Road gate, about 4 miles below the campground, through January 1, 2027; similar fire-danger orders ran in 2024 and 2025. A second gate about half a mile below the campground has been locked in fall. The Pine Valley Recreation Area, north of the peak, is closed through at least January 15, 2027, after the 2025 Forsyth Fire and floods. When dry and recently graded, the steep, narrow gravel road is passable in a low-clearance car. Call the Pine Valley Ranger District at 435-688-3200 for current status.",
+    "hasSafetyNote": true,
+    "safetyNote": "Further Water is the only dependable water on the route and has been dry in September and October, so carry all water from the trailhead. The forested summit has little view, so carry the summit coordinates or a GPS track to avoid stopping on Point 10,320 or Point 10,217.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Dixie NF: Summit Trail",
+        "description": "Trail number, season and use rules for the crest trail.",
+        "href": "https://www.fs.usda.gov/r04/dixie/recreation/trails/summit-trail"
+      },
+      {
+        "section": "route-details",
+        "label": "Dixie NF: Oak Grove and Browse roads closure",
+        "description": "Order 0407-26-09, vehicle closure through January 1, 2027.",
+        "href": "https://www.fs.usda.gov/r04/dixie/alerts/fire-danger-closure-oak-grove-and-browse-roads"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Dixie NF: Pine Valley Mountain Wilderness",
+        "description": "Wilderness size, terrain and ranger district contacts.",
+        "href": "https://fs.usda.gov/r04/dixie/wilderness"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Dixie NF: Pine Valley Area closure",
+        "description": "Order 0407-26-01, Pine Valley Recreation Area closed through January 15, 2027.",
+        "href": "https://www.fs.usda.gov/r04/dixie/alerts/pine-valley-area-and-trail-road-closure-order-0407-26-01"
+      }
+    ]
   }
 ]
