@@ -1266,15 +1266,15 @@
     "slug": "cache-peak",
     "name": "Cache Peak",
     "state": "ID",
-    "elevation": 10343,
-    "prominence": 4479,
-    "latitude": 42.1856,
-    "longitude": -113.6611,
-    "isolation": 81.8,
+    "elevation": 10342,
+    "prominence": 4496,
+    "latitude": 42.18558,
+    "longitude": -113.66108,
+    "isolation": 83.37,
     "lineParent": "Marys River Peak",
-    "mountainRange": "Albion Range",
+    "mountainRange": "Albion Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "mount-mcloughlin",
