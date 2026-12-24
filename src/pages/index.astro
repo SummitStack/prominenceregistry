@@ -9,7 +9,7 @@ import SeoMeta from '../components/SeoMeta.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { SITE_URL } from '../lib/constants';
 import { HOMEPAGE_META_DESCRIPTION, HOMEPAGE_META_TITLE } from '../lib/seoMeta';
-import { compareByProminence, getProminenceRankBySlug } from '../data/peakLists';
+import { compareByProminence, getLower48Ultras, getProminenceRankBySlug } from '../data/peakLists';
 
 const eligibleFeaturedPeaks = peaksData.filter(
   (peak) =>
@@ -30,6 +30,12 @@ const publishedPeaks = peaksData
       peak.slug.length > 0
   )
   .sort(compareByProminence);
+
+// Stat cards are computed from the registry data so they stay current as
+// guide pages are published.
+const ultraCount = getLower48Ultras().length;
+const guidePageCount = publishedPeaks.length;
+const guideStateCount = new Set(publishedPeaks.map((peak) => peak.state)).size;
 
 const itemListStructuredData = {
   '@context': 'https://schema.org',
@@ -629,15 +635,15 @@ const itemListStructuredData = {
     <section class="stats-section" aria-label="Site statistics">
       <div class="stats-grid">
         <div class="stats-card">
-          <div class="stats-number">57</div>
+          <div class="stats-number">{ultraCount}</div>
           <div class="stats-card-label">Ultra-Prominent Peaks</div>
         </div>
         <div class="stats-card">
-          <div class="stats-number">5,000 ft</div>
-          <div class="stats-card-label">Min Prominence Threshold</div>
+          <div class="stats-number">{guidePageCount}</div>
+          <div class="stats-card-label">Peak Guide Pages</div>
         </div>
         <div class="stats-card">
-          <div class="stats-number">48</div>
+          <div class="stats-number">{guideStateCount}</div>
           <div class="stats-card-label">States Covered</div>
         </div>
         <div class="stats-card">
