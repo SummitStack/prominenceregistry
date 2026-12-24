@@ -1295,14 +1295,15 @@
     "slug": "rock-creek-butte",
     "name": "Rock Creek Butte",
     "state": "OR",
-    "elevation": 9110.4,
-    "prominence": 4470,
-    "latitude": null,
-    "longitude": null,
-    "isolation": 43.4,
-    "mountainRange": "Columbia Plateau",
+    "elevation": 9111,
+    "prominence": 4476,
+    "latitude": 44.81675,
+    "longitude": -118.10367,
+    "isolation": 43.41,
+    "lineParent": "Warren Peak",
+    "mountainRange": "Elkhorn Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true
   },
   {
     "slug": "northwest-peak",
