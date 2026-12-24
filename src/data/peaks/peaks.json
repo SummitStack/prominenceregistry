@@ -287,7 +287,8 @@
     "lineParent": "Cerro Barajas",
     "mountainRange": "Pinaleño Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-san-antonio",
@@ -315,7 +316,8 @@
     "lineParent": "Lavender Peak",
     "mountainRange": "La Sal Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "telescope-peak",
@@ -784,7 +786,8 @@
     "lineParent": "Cerro Rumurachi",
     "mountainRange": "Chiricahua Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-eddy",
@@ -812,7 +815,8 @@
     "lineParent": "Webb Peak",
     "mountainRange": "Huachuca Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-marcy",
@@ -855,7 +859,8 @@
     "lineParent": "Peak 9420",
     "mountainRange": "Jackson Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "south-yolla-bolly-mountain",
@@ -870,7 +875,8 @@
     "lineParentSlug": "mount-eddy",
     "mountainRange": "Northwest U.S. Coast Ranges",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-tobin",
@@ -898,7 +904,8 @@
     "lineParent": "Peak 11343",
     "mountainRange": "East Humboldt Range",
     "easiestYdsClass": "2+",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "culebra-peak",
@@ -928,7 +935,8 @@
     "lineParentSlug": "borah-peak",
     "mountainRange": "Pioneer Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "round-mountain-washington",
@@ -943,7 +951,8 @@
     "mountainRange": "Cascade Range",
     "easiestYdsClass": "2",
     "heroImageAlt": "Round Mountain's snow-streaked summit rising above forested ridges, seen from Darrington on a clear spring morning",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "ruby-dome",
@@ -971,7 +980,8 @@
     "lineParent": "Peak 9220",
     "mountainRange": "San Emigdio Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-spickard",
@@ -986,7 +996,8 @@
     "lineParentSlug": "mount-shuksan",
     "mountainRange": "Skagit Range",
     "easiestYdsClass": "3+",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "troy-peak",
@@ -1000,7 +1011,8 @@
     "lineParent": "\"Eagle Feather Peak\"",
     "mountainRange": "Grant Range",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "granite-peak-montana",
@@ -1030,7 +1042,8 @@
     "mountainRange": "Columbia Mountains",
     "easiestYdsClass": "1",
     "heroImageAlt": "Copper Butte's forested summit cone with standing burned snags, seen from a dirt clearing below under a clear blue sky",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-baldy-arizona",
@@ -1059,7 +1072,8 @@
     "lineParent": "Hayden Peak",
     "mountainRange": "Tushar Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "matterhorn-nevada",
@@ -1073,7 +1087,8 @@
     "lineParent": "Ward Mountain",
     "mountainRange": "Jarbidge Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "scotchman-peak",
@@ -1101,7 +1116,8 @@
     "lineParent": "Ramsey Peak",
     "mountainRange": "Rincon Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-saint-helens",
@@ -1131,7 +1147,8 @@
     "lineParentSlug": "miller-peak",
     "mountainRange": "Santa Rita Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "currant-mountain",
@@ -1145,7 +1162,8 @@
     "lineParent": "South Schell Peak",
     "mountainRange": "White Pine Range",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "grapevine-peak",
@@ -1159,7 +1177,8 @@
     "lineParent": "Magruder Mountain",
     "mountainRange": "Grapevine Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "abajo-peak",
@@ -1173,7 +1192,8 @@
     "lineParent": "Burro Mountain",
     "mountainRange": "Abajo Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "crestone-peak",
@@ -1202,7 +1222,8 @@
     "lineParent": "Indian Peak",
     "mountainRange": "House Range",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "kuwohi",
@@ -1217,7 +1238,8 @@
     "lineParentSlug": "mount-mitchell",
     "mountainRange": "Great Smoky Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "three-fingers",
@@ -1232,7 +1254,8 @@
     "mountainRange": "Cascade Range",
     "easiestYdsClass": "3",
     "heroImageAlt": "Three Fingers, its three rock summits and upper slopes covered in snow, above forested foothills under a clear blue sky",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "emory-peak",
@@ -1246,7 +1269,8 @@
     "lineParent": "Mount Livermore",
     "mountainRange": "Chisos Mountains",
     "easiestYdsClass": "3",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "signal-peak-utah",
@@ -1260,7 +1284,8 @@
     "lineParent": "Mount Grafton",
     "mountainRange": "Pine Valley Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "cache-peak",
@@ -1274,7 +1299,8 @@
     "lineParent": "Marys River Peak",
     "mountainRange": "Albion Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-mcloughlin",
@@ -1303,7 +1329,8 @@
     "lineParent": "Warren Peak",
     "mountainRange": "Elkhorn Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "northwest-peak",
@@ -1404,7 +1431,8 @@
     "lineParentSlug": "mount-cleveland",
     "mountainRange": "Livingston Range",
     "easiestYdsClass": "4",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "granite-peak-nevada",
@@ -1433,7 +1461,8 @@
     "mountainRange": "Santa Ana Mountains",
     "easiestYdsClass": "1",
     "heroImageAlt": "Santiago Peak dusted with snow under clouds and blue sky, with radio towers on the summit, seen from Rancho Santa Margarita",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "remmel-mountain",
@@ -1517,7 +1546,8 @@
     "lineParent": "Mount Adams (NH)",
     "mountainRange": "Longfellow Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "chicoma-mountain",
@@ -1558,7 +1588,8 @@
     "lineParent": "Mount Harvard",
     "mountainRange": "San Juan Mountains",
     "easiestYdsClass": "2",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "scott-peak",
@@ -2402,7 +2433,8 @@
     "lineParent": "Eylar Mountain",
     "mountainRange": "Diablo Range",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "copernicus-peak",
@@ -2443,7 +2475,8 @@
     "lineParentSlug": "mount-washington",
     "mountainRange": "Franconia Range",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-mansfield",
@@ -2457,6 +2490,7 @@
     "lineParent": "Mount Adams (NH)",
     "mountainRange": "Green Mountains",
     "easiestYdsClass": "1",
-    "published": true
+    "published": true,
+    "lidar": true
   }
 ]
