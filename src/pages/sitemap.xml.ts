@@ -39,7 +39,7 @@ function urlEntry({
  * data the page routes use, so a newly published peak or list lands here on
  * the next build. scripts/validateSitemap.ts (postbuild) fails the build if a
  * built page without noindex is missing from this file, or if a URL here has
- * no built page. Pages marked noindex (methodology, image-review, unpublished
+ * no built page. Pages marked noindex (image-review, unpublished
  * peaks) stay out on purpose.
  */
 export async function GET() {
@@ -74,6 +74,11 @@ export async function GET() {
     }),
     urlEntry({
       loc: `${SITE_URL}/glossary/`,
+      changefreq: 'monthly',
+      priority: '0.6',
+    }),
+    urlEntry({
+      loc: `${SITE_URL}/methodology/`,
       changefreq: 'monthly',
       priority: '0.6',
     }),
