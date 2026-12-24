@@ -1690,5 +1690,23 @@
       "webp": "/images/peaks/optimized/grapevine-peak-card-300.webp",
       "jpg": "/images/peaks/optimized/grapevine-peak-card-300.jpg"
     }
+  },
+  "abajo-peak": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/abajo-peak-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/abajo-peak-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/abajo-peak-hero-768.webp",
+      "jpg": "/images/peaks/optimized/abajo-peak-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/abajo-peak-card-400.webp",
+      "jpg": "/images/peaks/optimized/abajo-peak-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/abajo-peak-card-300.webp",
+      "jpg": "/images/peaks/optimized/abajo-peak-card-300.jpg"
+    }
   }
 }

@@ -1165,15 +1165,15 @@
     "slug": "abajo-peak",
     "name": "Abajo Peak",
     "state": "UT",
-    "elevation": 11362,
-    "prominence": 4555,
+    "elevation": 11360,
+    "prominence": 4557,
     "latitude": 37.8395,
-    "longitude": -109.4624,
-    "isolation": 39.9,
+    "longitude": -109.46245,
+    "isolation": 40.35,
     "lineParent": "Burro Mountain",
     "mountainRange": "Abajo Mountains",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true
   },
   {
     "slug": "crestone-peak",
