@@ -642,6 +642,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:City_of_Rocks_NR.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "rock-creek-butte",
+      "name": "Rock Creek Butte",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Rock_Creek_Lake.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

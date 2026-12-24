@@ -7130,5 +7130,88 @@
         "href": "https://www.nps.gov/ciro/planyourvisit/directions.htm"
       }
     ]
+  },
+  {
+    "slug": "rock-creek-butte",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "7–10 hours",
+    "distance": 12.3,
+    "distanceMin": 11,
+    "distanceMax": 13.5,
+    "distanceDisplay": "11–13.5 miles round-trip",
+    "gain": 3800,
+    "gainMin": 3700,
+    "gainMax": 3900,
+    "gainDisplay": "3,700–3,900 ft",
+    "season": "July-October",
+    "bestRoute": "Twin Lakes",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. Snow closes the forest roads to the Twin Lakes Trailhead in winter; the usual season is July through October.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/rock-creek-butte.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "loose-rock-scree",
+      "off-trail-navigation",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "trekking_poles",
+      "water_capacity",
+      "waterproof_shell",
+      "insulating_layer"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "water-capacity",
+        "compass"
+      ],
+      "secondary": [
+        "shell-jacket",
+        "insulating-layer",
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Baker City, drive OR-7 about 22 miles toward Sumpter and turn right (north) onto Deer Creek Road between mileposts 28 and 29, bearing left at the fork just off the highway. Follow Deer Creek Road, which becomes Forest Road 6550, about 4 miles to the Deer Creek Campground junction, then continue straight on Forest Road 030 to the \"Twin Lakes Trail 1/2 mile\" sign. Low-clearance cars park there and take the old lower trail, which joins the main trail at a log footbridge about a mile up; high clearance is recommended for the steep, rutted last half mile. Snow closes the forest roads in winter, and the usual season is July through October. In December 2026 the McCully Fire closure order, in effect through December 31, kept the Elkhorn Crest Trail open and did not name the Twin Lakes Trail or Forest Road 030. From Marble Pass to Elkhorn Peak, the land east of the crest is the Baker City Watershed, closed to all entry; stay on Forest Road 6510 and the crest trail. Call the Whitman Ranger District at (541) 523-6391 for current conditions.",
+    "hasSafetyNote": true,
+    "safetyNote": "Afternoon thunderstorms, sometimes with hail, build over the Elkhorn crest in summer, and the off-trail slopes above the crest trail offer no shelter from lightning, so plan to be off the summit by early afternoon. Water is scarce along the crest trail; fill and treat it at Twin Lakes.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Wallowa-Whitman NF: Elkhorn Crest Trail #1611",
+        "description": "Trail description, season, allowed uses and listed hazards.",
+        "href": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/elkhorn-crest-national-recreation-trail-1611"
+      },
+      {
+        "section": "route-details",
+        "label": "Wallowa-Whitman NF: Marble Pass Trailhead",
+        "description": "Alternate south trailhead: directions, road condition and facilities.",
+        "href": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/marble-pass-trailhead"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Wallowa-Whitman NF: Alerts",
+        "description": "Current closure orders, including the 2026 McCully Fire order.",
+        "href": "https://www.fs.usda.gov/r06/wallowa-whitman/alerts"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Wallowa-Whitman NF: Whitman Ranger District",
+        "description": "Baker City office, hours and phone for road and trail conditions.",
+        "href": "https://www.fs.usda.gov/r06/wallowa-whitman/offices/whitman-ranger-district"
+      }
+    ]
   }
 ]

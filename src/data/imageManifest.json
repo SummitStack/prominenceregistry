@@ -1762,5 +1762,23 @@
       "webp": "/images/peaks/optimized/cache-peak-card-300.webp",
       "jpg": "/images/peaks/optimized/cache-peak-card-300.jpg"
     }
+  },
+  "rock-creek-butte": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/rock-creek-butte-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/rock-creek-butte-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/rock-creek-butte-hero-768.webp",
+      "jpg": "/images/peaks/optimized/rock-creek-butte-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/rock-creek-butte-card-400.webp",
+      "jpg": "/images/peaks/optimized/rock-creek-butte-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/rock-creek-butte-card-300.webp",
+      "jpg": "/images/peaks/optimized/rock-creek-butte-card-300.jpg"
+    }
   }
 }
