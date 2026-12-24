@@ -27,6 +27,11 @@ export const MAP_META_DESCRIPTION =
 export const GLOSSARY_META_DESCRIPTION =
   'Definitions of prominence, isolation, key col, YDS class, exposure, glacier travel, and other terms used throughout Prominence Registry.';
 
+export const METHODOLOGY_META_TITLE = 'Methodology | Prominence Registry';
+
+export const METHODOLOGY_META_DESCRIPTION =
+  'How Prominence Registry sources, verifies and presents elevation, prominence, route and permit data, and why its figures can differ from other sources.';
+
 export const ABOUT_META_DESCRIPTION =
   'Learn why Prominence Registry publishes carefully sourced route, permit and planning guides to the most prominent peaks of the Lower 48, ultras and beyond.';
 

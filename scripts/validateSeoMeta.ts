@@ -15,6 +15,8 @@ import {
   MAP_META_TITLE,
   MAX_META_DESCRIPTION_LENGTH,
   MAX_META_TITLE_LENGTH,
+  METHODOLOGY_META_DESCRIPTION,
+  METHODOLOGY_META_TITLE,
 } from '../src/lib/seoMeta.ts';
 
 const errors: string[] = [];
@@ -64,12 +66,14 @@ checkDescription('glossary', GLOSSARY_META_DESCRIPTION);
 checkDescription('about', ABOUT_META_DESCRIPTION);
 checkDescription('lists', LISTS_META_DESCRIPTION);
 checkDescription('map', MAP_META_DESCRIPTION);
+checkDescription('methodology', METHODOLOGY_META_DESCRIPTION);
 
 checkTitle('homepage', HOMEPAGE_META_TITLE);
 checkTitle('glossary', GLOSSARY_META_TITLE);
 checkTitle('about', ABOUT_META_TITLE);
 checkTitle('lists', LISTS_META_TITLE);
 checkTitle('map', MAP_META_TITLE);
+checkTitle('methodology', METHODOLOGY_META_TITLE);
 
 const publishedPeaks = peaksData.filter((peak) => peak.published === true);
 
