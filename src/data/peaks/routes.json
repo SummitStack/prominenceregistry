@@ -6879,5 +6879,90 @@
         "href": "https://www.fs.usda.gov/r04/manti-lasal/recreation/buckboard-campground"
       }
     ]
+  },
+  {
+    "slug": "swasey-peak",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "Half day",
+    "distance": 3.6,
+    "distanceMin": 3.2,
+    "distanceMax": 4,
+    "distanceDisplay": "3.2–4 miles round-trip",
+    "gain": 1850,
+    "gainMin": 1700,
+    "gainMax": 2000,
+    "gainDisplay": "1,700–2,000 ft",
+    "season": "April-June, September-October",
+    "bestRoute": "Southeast Ridge",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. The peak is on BLM land in the Swasey Mountain Wilderness Study Area; no road closures were posted as of December 2026, and the road may be impassable without four-wheel drive in winter.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/swasey-peak.jpg",
+    "hazards": [
+      "off-trail-navigation",
+      "loose-rock-scree",
+      "dehydration",
+      "heat-exhaustion"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "gaiters",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "gaiters",
+        "compass"
+      ],
+      "secondary": [
+        "shell-jacket",
+        "insulating-layer",
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "No closures were posted for the House Range roads as of December 2026. From the US 6/50 junction in Delta, drive west toward Hinckley and at mile 32.4 turn right onto the dirt road signed for Long Ridge Reservoir (7 miles) and Death Canyon (21 miles). Pass the reservoir at mile 39.0, the Notch Peak Loop junction at mile 40.8 and the Marjum Pass junction at mile 42.4, then continue straight past the Swasey Spring junction at mile 47.2 and the Death Canyon junction at mile 51.0 to the pass at mile 53.4, the start of the Southeast Ridge. For the West Ridge, continue past the sharp bend at Sinbad Creek and Sinbad Spring to the road's end, about 55 miles from Delta. A two-wheel-drive car can make the drive when the road is dry, though it is rougher past Death Canyon; in winter the road needs four-wheel drive and may be impassable. A 2010 trip report describes a flat tire on sharp limestone, so carry a full-size spare. Call the BLM Fillmore Field Office at 435-743-3100 for current conditions.",
+    "hasSafetyNote": true,
+    "safetyNote": "Neither route passes a reliable water source, so carry all water for the day. Sinbad Spring, a livestock trough beside the road about 0.7 mile before the road's end, flowed in October 2023; treat its water and do not count on it.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "BLM: Swasey Mountain Wilderness Study Area",
+        "description": "Cliffs, bristlecone pine, caves and wildlife of the northern House Range.",
+        "href": "https://www.blm.gov/programs/national-conservation-lands/utah/swasey-mountain-wsa"
+      },
+      {
+        "section": "route-details",
+        "label": "BLM: House Range Recreation Area",
+        "description": "Access, dispersed camping and Fillmore Field Office contacts.",
+        "href": "https://www.blm.gov/visit/house-range-recreation-area"
+      },
+      {
+        "section": "permits-camping",
+        "label": "BLM Utah: Dispersed camping",
+        "description": "Stay limits, campsite selection and campfire guidance.",
+        "href": "https://www.blm.gov/utah/fact-sheet/blm-utah-dispersed-camping"
+      },
+      {
+        "section": "permits-camping",
+        "label": "BLM: Fillmore Field Office",
+        "description": "Office hours and contacts for road and fire conditions.",
+        "href": "https://www.blm.gov/office/fillmore-field-office"
+      }
+    ]
   }
 ]
