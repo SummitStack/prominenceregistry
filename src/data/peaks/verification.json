@@ -422,7 +422,7 @@
         "ListsOfJohn",
         "USGS"
       ],
-      "notes": "Elevation 9,495 ft per user editorial; prior database value 9,499 ft. Prominence 4,475 ft (ListsOfJohn); key col 5,020 ft; line parent South Sister; isolation 71.76 mi. Trailhead coordinates approximate (N 42.376° W 122.313°); confirm via USFS map or USGS GNIS before map display. Trailhead elevation omitted from stats bar: Mountaineers cites 5,775 ft, Hike Oregon cites 5,575 ft, USFS does not specify. Overnight wilderness permit requirement unconfirmed; article directs readers to confirm with High Cascades Ranger District."
+      "notes": "Elevation 9,495 ft per user editorial; prior database value 9,499 ft. Prominence 4,501 ft (ListsOfJohn 16750 LiDAR: summit 9,501 LiDAR / 9,495 map, key col 5,000 LiDAR / 5,020 map; previously 4,475 map, updated Dec 25 2026 on Chris's request; elevation kept at 9,495 per editorial, so no LiDAR mark; registry rank 91 -> 87, above Emory 4,498); key col 5,000 ft LiDAR (5,020 map); line parent South Sister; isolation 71.76 mi. Trailhead coordinates approximate (N 42.376° W 122.313°); confirm via USFS map or USGS GNIS before map display. Trailhead elevation omitted from stats bar: Mountaineers cites 5,775 ft, Hike Oregon cites 5,575 ft, USFS does not specify. Overnight wilderness permit requirement unconfirmed; article directs readers to confirm with High Cascades Ranger District."
     }
   },
   {
