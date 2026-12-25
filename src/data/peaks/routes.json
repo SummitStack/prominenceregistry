@@ -7213,5 +7213,85 @@
         "href": "https://www.fs.usda.gov/r06/wallowa-whitman/offices/whitman-ranger-district"
       }
     ]
+  },
+  {
+    "slug": "northwest-peak",
+    "difficulty": 1,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "2.5–3.5 hours",
+    "distance": 4.6,
+    "distanceMin": 4.4,
+    "distanceMax": 5,
+    "distanceDisplay": "4.4–5 miles round-trip",
+    "gain": 1600,
+    "gainMin": 1550,
+    "gainMax": 1650,
+    "gainDisplay": "About 1,600 ft",
+    "season": "July-September",
+    "bestRoute": "Northwest Peak Trail #169",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. Forest Road 338 is a groomed snowmobile route in winter and snow lingers on the upper trail into late June or July; the usual season is July through September.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/northwest-peak.jpg",
+    "hazards": [
+      "bears",
+      "lightning-exposure",
+      "loose-rock-scree",
+      "dehydration"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "trekking_poles",
+      "water_capacity",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "shell-jacket",
+        "insulating-layer"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Yaak, drive the Yaak River Road (S-508) west about 2 to 3 miles and turn right (north) onto Pete Creek Road, Forest Road 338, just past mile marker 27. Follow FR 338 about 19 to 20 miles to the trailhead; a 2017 guide says to turn left onto West Fork Road around mile 13, then right onto Winkum Creek Road, staying on FR 338. The road is gravel and then dirt, single lane, and passable by passenger cars in summer; trip reports describe the lower miles as partly paved. The trailhead pullout holds about two cars. From Troy, take US 2 about 10.5 miles and S-508 about 27 miles to FR 338. In winter FR 338 is a groomed snowmobile route, with plowed parking at the S-508 turnoff. In December 2026 no Kootenai National Forest alert named FR 338 or the trail, and the Forest Service storm-damage map listed Trail 169 as cleared in June 2026. Call the Three Rivers Ranger District at (406) 295-4693 for current conditions.",
+    "hasSafetyNote": true,
+    "safetyNote": "The summit plateau is bare talus with no dependable shelter, and the lookout is under restoration and may be boarded up, so turn back from the open slopes when thunderstorms build. Carry all the water you need from the car.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Kootenai NF: Yaak Area",
+        "description": "Forest Service overview of Yaak trails, campgrounds and the Northwest Peaks Scenic Area.",
+        "href": "https://www.fs.usda.gov/r01/kootenai/recreation/yaak-area"
+      },
+      {
+        "section": "route-details",
+        "label": "National Historic Lookout Register: Northwest Peak",
+        "description": "History of the 1929 gable-roof L-4 lookout on the summit.",
+        "href": "https://nhlr.org/lookouts/us/mt/northwest-peak-lookout/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Kootenai NF: Alerts",
+        "description": "Current closures, including storm-damage road and trail status.",
+        "href": "https://www.fs.usda.gov/r01/kootenai/alerts"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Kootenai NF: Three Rivers Ranger District",
+        "description": "Troy office, hours and phone for road and trail conditions.",
+        "href": "https://fs.usda.gov/r01/kootenai/offices/three-rivers-ranger-district-troy-ranger-station"
+      }
+    ]
   }
 ]

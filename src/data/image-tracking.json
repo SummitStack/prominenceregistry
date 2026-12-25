@@ -649,6 +649,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Rock_Creek_Lake.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "northwest-peak",
+      "name": "Northwest Peak",
+      "primary_image_url": "https://www.flickr.com/photos/forestservicenw/27330835913/",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

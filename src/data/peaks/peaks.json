@@ -1337,14 +1337,14 @@
     "name": "Northwest Peak",
     "state": "MT",
     "elevation": 7709,
-    "prominence": 4455,
+    "prominence": 4461,
     "latitude": 48.9632,
     "longitude": -115.9683,
-    "isolation": 24.1,
+    "isolation": 24.2,
     "lineParent": "Peak 7750",
-    "mountainRange": "Columbia Mountains",
-    "easiestYdsClass": "2",
-    "published": false
+    "mountainRange": "Purcell Mountains",
+    "easiestYdsClass": "1",
+    "published": true
   },
   {
     "slug": "junipero-serra-peak",
