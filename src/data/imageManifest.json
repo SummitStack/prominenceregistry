@@ -1780,5 +1780,23 @@
       "webp": "/images/peaks/optimized/rock-creek-butte-card-300.webp",
       "jpg": "/images/peaks/optimized/rock-creek-butte-card-300.jpg"
     }
+  },
+  "northwest-peak": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/northwest-peak-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/northwest-peak-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/northwest-peak-hero-768.webp",
+      "jpg": "/images/peaks/optimized/northwest-peak-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/northwest-peak-card-400.webp",
+      "jpg": "/images/peaks/optimized/northwest-peak-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/northwest-peak-card-300.webp",
+      "jpg": "/images/peaks/optimized/northwest-peak-card-300.jpg"
+    }
   }
 }
