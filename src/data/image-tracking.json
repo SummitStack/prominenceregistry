@@ -663,6 +663,20 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Junipero_Serra_Peak,_California.JPG",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "hualapai-peak",
+      "name": "Hualapai Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mt._Hualapai_Peak_-_panoramio.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
+      "slug": "table-mountain-montana",
+      "name": "Table Mountain",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Table_Mountain_and_West,_East_Peak.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

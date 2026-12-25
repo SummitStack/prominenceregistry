@@ -7374,5 +7374,160 @@
         "href": "https://www.recreation.gov/camping/campgrounds/273874"
       }
     ]
+  },
+  {
+    "slug": "hualapai-peak",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "3–5 hours",
+    "distance": 8,
+    "distanceMin": 7,
+    "distanceMax": 9,
+    "distanceDisplay": "7–9 miles round-trip",
+    "gain": 2700,
+    "gainMin": 2200,
+    "gainMax": 3300,
+    "gainDisplay": "2,200–3,300 ft",
+    "season": "April-June, September-November",
+    "bestRoute": "Potato Patch Loop and Hualapai Peak Trail",
+    "ydsClass": "3",
+    "permitRequired": false,
+    "permitSeason": "No permit is needed beyond the Hualapai Mountain Park day-use pass, $12 per vehicle (based on four occupants), sunrise to sunset; on snow days the park charges $10 per person over age 12. The usual seasons are April to June and September to early November; snow and ice can linger on the upper route into April, and July to September brings monsoon thunderstorms.",
+    "permitFee": "$12 per vehicle",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/hualapai-peak.jpg",
+    "hazards": [
+      "scrambling-exposed",
+      "off-trail-navigation",
+      "lightning-exposure",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling"
+    ],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "gloves",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Interstate 40 at Kingman, take exit 51 (Stockton Hill Road) south into town and follow Hualapai Mountain Road southeast about 11.5 miles to Hualapai Mountain Park; the road is paved to the park entrance and ranger station at 6250 Hualapai Mountain Road. Past the ranger station, follow the signs for the hiking trails to the upper trailhead at the end of Levi Levi Camp Road, past the rental cabins and campsites. The lower Main Trailhead, with parking and restrooms, adds about a mile each way. Some parties have found a locked gate on the park road below the upper trailhead, which can add up to about 1.5 miles of road walking each way. Pay the $12 day-use fee at the ranger station or self-pay kiosk. In December 2026 the county posted no closures for the park; call Mohave County Parks at (877) 757-0915 after winter storms.",
+    "hasSafetyNote": true,
+    "safetyNote": "Leave the road one switchback below its end at the cairn and climb the brushy chute on the northeast side; parties who try the south side at the road end often end up on Class 4 rock. Snow and ice can linger on the upper route into April and make the top block slick.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Mohave County Parks: Hualapai Mountain Park trails",
+        "description": "Trail system, junction names and elevations, and park trail rules.",
+        "href": "https://parks.mohave.gov/parks/hualapai-mountain-park/trails/"
+      },
+      {
+        "section": "route-details",
+        "label": "SummitPost: Hualapai Peak",
+        "description": "Route notes and climber reports on the summit scramble.",
+        "href": "https://www.summitpost.org/hualapai-peak/151776"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Hualapai Mountain Park fees",
+        "description": "Day-use, snow-day, camping and cabin rates.",
+        "href": "https://parks.mohave.gov/parks/hualapai-mountain-park/fees"
+      }
+    ]
+  },
+  {
+    "slug": "table-mountain-montana",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "4–6 hours",
+    "distance": 7.5,
+    "distanceMin": 7,
+    "distanceMax": 8,
+    "distanceDisplay": "7–8 miles round-trip",
+    "gain": 3400,
+    "gainMin": 3000,
+    "gainMax": 3500,
+    "gainDisplay": "3,000–3,500 ft",
+    "season": "July-September",
+    "bestRoute": "Red Mountain Ridge",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. The lookout road is not plowed and is usually snowbound from about October into June, and snow can fill the couloirs along the ridge into early July, so most parties go from July through September. General rifle season runs into late November.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/table-mountain-montana.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "scrambling-exposed",
+      "loose-rock-scree",
+      "wind-extreme-weather",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav"
+    ],
+    "gear": [
+      "insulating_layer",
+      "waterproof_shell",
+      "trekking_poles",
+      "water_capacity"
+    ],
+    "requiredGear": {
+      "priority": [
+        "insulating-layer",
+        "shell-jacket",
+        "trekking-poles",
+        "water-capacity"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "gloves",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Butte, take Harrison Avenue south to Montana Highway 2 and drive east about 8 miles, then turn right on Roosevelt Drive, the Highland Road (Forest Road 84), and follow it about 9 miles to the Highland Picnic Area near the crest. Follow the Highland Lookout signs on Forest Road 8520 for about a mile; SummitPost then turns left on Forest Road 668 for 1.5 miles to a four-way junction near the ridgetop and right on Forest Road 8514 for 2.1 miles to parking just before a gate, at about 8,950 feet. FR 84 is fine for passenger cars in summer, but the last two miles of the lookout road are rough, with sharp rock, and need high clearance. Some private land lies between the picnic area and the lookout road, so stay on these roads. The gate has been found both locked and open; start walking there either way. The roads are not plowed. In December 2026 no Beaverhead-Deerlodge National Forest alert named the Highland Mountains; call the Butte Ranger District at (406) 494-2147 for road conditions.",
+    "hasSafetyNote": true,
+    "safetyNote": "The ridge has no water and stays above treeline from the lookout to the summit, so carry all your water and turn back before afternoon thunderstorms. Early in the season, stay off the snow couloirs along the cirque rim.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "SummitPost: Table Mountain (Highland Mountains)",
+        "description": "Route notes, road directions and climber log for the ridge from Red Mountain.",
+        "href": "https://www.summitpost.org/table-mountain-highland-mountains/816267"
+      },
+      {
+        "section": "route-details",
+        "label": "Beaverhead-Deerlodge NF: Alerts",
+        "description": "Current Forest Service closures and road notices.",
+        "href": "https://www.fs.usda.gov/r01/beaverhead-deerlodge/alerts"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Hells Canyon Guard Station",
+        "description": "Forest Service rental cabin on the south side of the Highland Mountains.",
+        "href": "https://www.fs.usda.gov/r01/beaverhead-deerlodge/recreation/hells-canyon-guard-station"
+      }
+    ]
   }
 ]

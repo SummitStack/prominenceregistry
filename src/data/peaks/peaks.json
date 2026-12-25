@@ -1365,15 +1365,16 @@
     "slug": "hualapai-peak",
     "name": "Hualapai Peak",
     "state": "AZ",
-    "elevation": 8426,
-    "prominence": 4439,
+    "elevation": 8421,
+    "prominence": 4457,
     "latitude": 35.0751,
     "longitude": -113.8979,
-    "isolation": 95.2,
+    "isolation": 96.14,
     "lineParent": "Bill Williams Mountain",
     "mountainRange": "Hualapai Mountains",
-    "easiestYdsClass": "1",
-    "published": false
+    "easiestYdsClass": "3",
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-shuksan",
@@ -1394,15 +1395,16 @@
     "slug": "table-mountain-montana",
     "name": "Table Mountain",
     "state": "MT",
-    "elevation": 10228,
-    "prominence": 4422,
+    "elevation": 10223,
+    "prominence": 4399,
     "latitude": 45.7426,
     "longitude": -112.4619,
-    "isolation": 19.3,
+    "isolation": 19.29,
     "lineParent": "Peak 10354",
     "mountainRange": "Highland Mountains",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "mount-stimson",
