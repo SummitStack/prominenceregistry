@@ -656,6 +656,13 @@
       "primary_image_url": "https://www.flickr.com/photos/forestservicenw/27330835913/",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "junipero-serra-peak",
+      "name": "Junipero Serra Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Junipero_Serra_Peak,_California.JPG",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

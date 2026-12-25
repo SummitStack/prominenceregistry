@@ -1350,15 +1350,16 @@
     "slug": "junipero-serra-peak",
     "name": "Junipero Serra Peak",
     "state": "CA",
-    "elevation": 5865,
-    "prominence": 4447,
+    "elevation": 5858,
+    "prominence": 4441,
     "latitude": 36.1457,
     "longitude": -121.4191,
-    "isolation": 131.8,
+    "isolation": 133.44,
     "lineParent": "San Emigdio Mountain",
     "mountainRange": "Santa Lucia Range",
     "easiestYdsClass": "1",
-    "published": false
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "hualapai-peak",

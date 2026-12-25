@@ -7293,5 +7293,86 @@
         "href": "https://fs.usda.gov/r01/kootenai/offices/three-rivers-ranger-district-troy-ranger-station"
       }
     ]
+  },
+  {
+    "slug": "junipero-serra-peak",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "5–7 hours",
+    "distance": 11.5,
+    "distanceMin": 11,
+    "distanceMax": 12,
+    "distanceDisplay": "11–12 miles round-trip",
+    "gain": 3800,
+    "gainMin": 3700,
+    "gainMax": 4000,
+    "gainDisplay": "3,700–4,000 ft",
+    "season": "November-April",
+    "bestRoute": "Santa Lucia Trail",
+    "ydsClass": "1",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. A free California campfire permit is needed to use a stove outside designated sites. Memorial Park Campground is closed as of December 2026. Most parties climb from November through April; summer heat at the trailhead can pass 100°F.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/junipero-serra-peak.jpg",
+    "hazards": [
+      "heat-exhaustion",
+      "dehydration",
+      "off-trail-navigation",
+      "hypothermia"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "water_capacity",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "water-capacity",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "insect-repellent",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From US 101 near King City, take Jolon Road (County Road G14) south about 17 miles to Jolon and turn right on Mission Road into Fort Hunter Liggett. After about 5 miles turn left on Del Venturi Road, which becomes Milpitas Road, crosses two paved creek fords and enters the Los Padres National Forest about 12 to 13 miles from Mission Road; the trailhead is about 4.5 miles farther, by Memorial Park Campground. The road is paved most of the way, with dirt for the last stretch. Mission Road is open to the public without base vetting, but ID checks can happen at any time: carry a REAL ID, passport or other accepted ID for every adult, plus the driver's license, registration and proof of insurance. The fords can be gated after heavy rain, and the Army can close Del Venturi Road. As of December 2026 no Forest Service order closes the Santa Lucia Trail or Milpitas Road, but the campground is closed. Call the Monterey Ranger District at (831) 385-5434 before going, and ask where to park if the lot by the campground is gated.",
+    "hasSafetyNote": true,
+    "safetyNote": "The route has no reliable water after spring and little shade below the north-side pines, so carry all the water you need and avoid hot summer days. The old lookout tower has no cab floor.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Ventana Wilderness Alliance: Santa Lucia Peak Trail",
+        "description": "Volunteer trail conditions and reports for the summit spur.",
+        "href": "https://www.ventanawild.org/trails/ventana-wilderness-trails/santa-lucia-peak-trail"
+      },
+      {
+        "section": "route-details",
+        "label": "Fort Hunter Liggett: Visitor information",
+        "description": "ID requirements for driving through the Army installation to the trailhead.",
+        "href": "https://home.army.mil/liggett/about/visitor-information"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Los Padres NF: Alerts",
+        "description": "Current Monterey Ranger District closure orders, including fire and storm-damage closures.",
+        "href": "https://www.fs.usda.gov/r05/lospadres/alerts"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Recreation.gov: Memorial Park Campground",
+        "description": "Campground status, sites and facilities near the trailhead.",
+        "href": "https://www.recreation.gov/camping/campgrounds/273874"
+      }
+    ]
   }
 ]

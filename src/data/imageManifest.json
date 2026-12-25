@@ -1798,5 +1798,23 @@
       "webp": "/images/peaks/optimized/northwest-peak-card-300.webp",
       "jpg": "/images/peaks/optimized/northwest-peak-card-300.jpg"
     }
+  },
+  "junipero-serra-peak": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/junipero-serra-peak-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/junipero-serra-peak-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/junipero-serra-peak-hero-768.webp",
+      "jpg": "/images/peaks/optimized/junipero-serra-peak-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/junipero-serra-peak-card-400.webp",
+      "jpg": "/images/peaks/optimized/junipero-serra-peak-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/junipero-serra-peak-card-300.webp",
+      "jpg": "/images/peaks/optimized/junipero-serra-peak-card-300.jpg"
+    }
   }
 }
