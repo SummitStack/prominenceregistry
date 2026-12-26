@@ -677,6 +677,13 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Table_Mountain_and_West,_East_Peak.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "mount-stimson",
+      "name": "Mount Stimson",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Mount_Stimson,_southwest_aspect.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
     }
   ]
 }

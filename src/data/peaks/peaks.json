@@ -1410,16 +1410,17 @@
     "slug": "mount-stimson",
     "name": "Mount Stimson",
     "state": "MT",
-    "elevation": 10146,
-    "prominence": 4402,
+    "elevation": 10151,
+    "prominence": 4429,
     "latitude": 48.5142,
     "longitude": -113.6104,
-    "isolation": 30.0,
+    "isolation": 30.41,
     "lineParent": "Mount Cleveland",
     "lineParentSlug": "mount-cleveland",
     "mountainRange": "Lewis Range",
     "easiestYdsClass": "3",
-    "published": false
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "kintla-peak",
