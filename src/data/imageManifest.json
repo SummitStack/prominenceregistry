@@ -1852,5 +1852,23 @@
       "webp": "/images/peaks/optimized/table-mountain-montana-card-300.webp",
       "jpg": "/images/peaks/optimized/table-mountain-montana-card-300.jpg"
     }
+  },
+  "mount-stimson": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/mount-stimson-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/mount-stimson-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/mount-stimson-hero-768.webp",
+      "jpg": "/images/peaks/optimized/mount-stimson-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/mount-stimson-card-400.webp",
+      "jpg": "/images/peaks/optimized/mount-stimson-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/mount-stimson-card-300.webp",
+      "jpg": "/images/peaks/optimized/mount-stimson-card-300.jpg"
+    }
   }
 }

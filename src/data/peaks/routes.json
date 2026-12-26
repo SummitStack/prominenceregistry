@@ -7529,5 +7529,102 @@
         "href": "https://www.fs.usda.gov/r01/beaverhead-deerlodge/recreation/hells-canyon-guard-station"
       }
     ]
+  },
+  {
+    "slug": "mount-stimson",
+    "difficulty": 8,
+    "days": 4,
+    "daysMin": 4,
+    "daysMax": 5,
+    "daysDisplay": "4–5 days",
+    "distance": 52,
+    "distanceMin": 50,
+    "distanceMax": 54,
+    "distanceDisplay": "~52 miles round-trip",
+    "gain": 9500,
+    "gainMin": 9000,
+    "gainMax": 10000,
+    "gainDisplay": "~9,500 ft",
+    "season": "Late July-mid September",
+    "bestRoute": "Southeast Spur",
+    "ydsClass": "3",
+    "permitRequired": true,
+    "permitSeason": "Wilderness use permit required for all overnight camping; advance reservations on Recreation.gov, about 30% of sites held for walk-up permits. Nyack and Coal Creek campgrounds open July 15, and most summit dates fall from late July to mid-September, after Middle Fork runoff drops.",
+    "permitFee": "$10 + $7 per person per night",
+    "permitStatus": "limited",
+    "heroImage": "/images/peaks/mount-stimson.jpg",
+    "hazards": [
+      "water-crossing",
+      "scrambling-exposed",
+      "exposure",
+      "loose-rock-scree",
+      "rockfall",
+      "off-trail-navigation",
+      "bears",
+      "lightning-exposure"
+    ],
+    "technicalRequirements": [
+      "water-crossings",
+      "exposed-scrambling",
+      "rock-scrambling-loose",
+      "off-trail-nav"
+    ],
+    "gear": [
+      "helmet",
+      "bear_canister",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "helmet",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "emergency-comm"
+      ],
+      "secondary": [
+        "gloves",
+        "water-capacity",
+        "insect-repellent"
+      ]
+    },
+    "hasCallout": false,
+    "callout": "",
+    "hasSafetyNote": true,
+    "safetyNote": "Ask the Apgar permit office where to cross the Middle Fork, since the channels shift with flow and season. On the Pinchot traverse, hold about 7,500 feet; lines higher or lower run into cliffs, and cairns are sparse.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "SummitPost: Southeast Spur via Beaver Woman Lake",
+        "description": "Route notes for the Pinchot traverse and the Southeast Spur from the Martha's Basin lakes.",
+        "href": "https://www.summitpost.org/southeast-spur-via-beaver-woman-lake/349597"
+      },
+      {
+        "section": "route-details",
+        "label": "Trail Status Reports",
+        "description": "Trail clearing and downed-tree notes for the Walton, Coal Creek and Nyack area from Glacier National Park.",
+        "href": "https://www.nps.gov/glac/planyourvisit/trailstatusreports.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "How Do I Get a Wilderness Permit?",
+        "description": "Permit fees, walk-up permits and the required safety videos from Glacier National Park.",
+        "href": "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Wilderness Camping Advance Reservations",
+        "description": "Early-access lotteries and general on-sale for Glacier wilderness campsites.",
+        "href": "https://www.nps.gov/glac/planyourvisit/backcountry-reservations.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Superintendent's Compendium",
+        "description": "Nyack/Coal Creek Camping Zone, food storage and fire rules for Glacier National Park.",
+        "href": "https://www.nps.gov/glac/learn/management/compendium.htm"
+      }
+    ]
   }
 ]
