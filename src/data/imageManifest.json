@@ -1870,5 +1870,23 @@
       "webp": "/images/peaks/optimized/mount-stimson-card-300.webp",
       "jpg": "/images/peaks/optimized/mount-stimson-card-300.jpg"
     }
+  },
+  "granite-peak-nevada": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/granite-peak-nevada-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/granite-peak-nevada-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/granite-peak-nevada-hero-768.webp",
+      "jpg": "/images/peaks/optimized/granite-peak-nevada-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/granite-peak-nevada-card-400.webp",
+      "jpg": "/images/peaks/optimized/granite-peak-nevada-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/granite-peak-nevada-card-300.webp",
+      "jpg": "/images/peaks/optimized/granite-peak-nevada-card-300.jpg"
+    }
   }
 }

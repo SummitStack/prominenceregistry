@@ -7626,5 +7626,84 @@
         "href": "https://www.nps.gov/glac/learn/management/compendium.htm"
       }
     ]
+  },
+  {
+    "slug": "granite-peak-nevada",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "3–4 hours",
+    "distance": 6.4,
+    "distanceMin": 6,
+    "distanceMax": 6.5,
+    "distanceDisplay": "6–6.5 miles round-trip",
+    "gain": 2000,
+    "gainMin": 1800,
+    "gainMax": 2100,
+    "gainDisplay": "1,800–2,100 ft",
+    "season": "July-September",
+    "bestRoute": "East Ridge",
+    "ydsClass": "2+",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. Snow can block Hinkey Summit Road and the summit roads from November into June, and the jeep road above the pass is muddy early in the season, so most parties go from July through September.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/granite-peak-nevada.jpg",
+    "hazards": [
+      "lightning-exposure",
+      "scrambling-exposed",
+      "exposure",
+      "wind-extreme-weather",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "off-trail-nav",
+      "exposed-scrambling"
+    ],
+    "gear": [
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell",
+      "water_capacity"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "water-capacity"
+      ],
+      "secondary": [
+        "sunscreen",
+        "hat",
+        "gloves",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Winnemucca, take US 95 north about 22 miles to Nevada 290 and follow it 18 miles to Paradise Valley. At the four-way stop turn right, then immediately left on the signed Hinkey Summit Road (Forest Road 50084, often written FR 084). Pavement ends about 3 miles out; the rest is steep, winding gravel, about 15 miles in all to Hinkey Summit at about 7,900 feet. Passenger cars are not advised beyond the pass. From the north, the road climbs from US 95 about 13 to 14 miles south of McDermitt via Buckskin Canyon, about 25 miles, on a clay surface that is poor after rain. Snow can block the summit roads from November to June. In September 2026 the McConnell Fire closure was scaled back and Hinkey Summit Road, Lye Creek Campground and Buckskin Road reopened; the forest orders page listed no Santa Rosa District orders in its November 17, 2026 update. Call the Santa Rosa Ranger District at (775) 623-5025 ext. 4 for road conditions.",
+    "hasSafetyNote": true,
+    "safetyNote": "Near the top a short trough opens at its lower end onto a cliff several hundred feet high, where a fall would be fatal. The ridge is exposed, so be off it before afternoon thunderstorms.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "SummitPost: Granite Peak (NV)",
+        "description": "Road directions, red tape and climber log for the Humboldt County high point.",
+        "href": "https://www.summitpost.org/granite-peak-nv/151971"
+      },
+      {
+        "section": "route-details",
+        "label": "SummitPost: East Side route",
+        "description": "Start points on the Forest Road 536 jeep road and the east ridge to the summit.",
+        "href": "https://www.summitpost.org/east-side/162590"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Humboldt-Toiyabe NF: Santa Rosa Ranger District",
+        "description": "District recreation sites, including Lye Creek Campground.",
+        "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/santa-rosa-ranger-district"
+      }
+    ]
   }
 ]

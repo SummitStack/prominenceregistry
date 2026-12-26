@@ -1442,15 +1442,16 @@
     "slug": "granite-peak-nevada",
     "name": "Granite Peak",
     "state": "NV",
-    "elevation": 9732,
-    "prominence": 4400,
+    "elevation": 9737,
+    "prominence": 4401,
     "latitude": 41.6681,
     "longitude": -117.5889,
-    "isolation": 82.4,
+    "isolation": 82.84,
     "lineParent": "Jacks Peak",
     "mountainRange": "Santa Rosa Range",
-    "easiestYdsClass": "2",
-    "published": false
+    "easiestYdsClass": "2+",
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "santiago-peak",
