@@ -1,6 +1,8 @@
 ---
 import SiteFooter from '../components/SiteFooter.astro';
 import FathomAnalytics from '../components/FathomAnalytics.astro';
+import AdSenseHead from '../components/AdSenseHead.astro';
+import SiteNav from '../components/SiteNav.astro';
 import SeoMeta from '../components/SeoMeta.astro';
 import { SITE_URL } from '../lib/constants';
 import { ABOUT_META_DESCRIPTION } from '../lib/seoMeta';
@@ -25,6 +27,7 @@ const paragraphs = [
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <FathomAnalytics />
+    <AdSenseHead />
     <SeoMeta
       title="About Prominence Registry | Ultra-Prominent Peak Guides"
       description={ABOUT_META_DESCRIPTION}
@@ -152,17 +155,7 @@ const paragraphs = [
     </style>
   </head>
   <body>
-    <nav class="page-nav alpine-blur">
-      <div class="page-nav-inner">
-        <a href="/" class="page-nav-brand">Prominence Registry</a>
-        <div class="page-nav-links">
-          <a href="/#database">Directory</a>
-          <a href="/map/">Maps</a>
-          <a href="/glossary/">Glossary</a>
-          <a href="/about/" class="active">About</a>
-        </div>
-      </div>
-    </nav>
+    <SiteNav active="about" />
 
     <main>
       <div class="container">

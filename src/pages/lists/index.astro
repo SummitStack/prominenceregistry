@@ -1,5 +1,7 @@
 ---
 import FathomAnalytics from '../../components/FathomAnalytics.astro';
+import AdSenseHead from '../../components/AdSenseHead.astro';
+import SiteNav from '../../components/SiteNav.astro';
 import OrganizationSchema from '../../components/OrganizationSchema.astro';
 import SeoMeta from '../../components/SeoMeta.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
@@ -43,6 +45,7 @@ const breadcrumbStructuredData = {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <FathomAnalytics />
+  <AdSenseHead />
   <SeoMeta title={title} description={description} canonical={`${SITE_URL}/lists/`} />
   <OrganizationSchema />
   <script type="application/ld+json" set:html={JSON.stringify(collectionStructuredData).replace(/</g, '\\u003c')} />
@@ -131,6 +134,7 @@ const breadcrumbStructuredData = {
   </style>
 </head>
 <body>
+  <SiteNav active="lists" spacer />
   <main class="container">
     <section class="hero">
       <div class="breadcrumb"><a href="/">Prominence Registry</a> / Lists</div>

@@ -1,5 +1,7 @@
 ---
 import FathomAnalytics from '../../components/FathomAnalytics.astro';
+import AdSenseHead from '../../components/AdSenseHead.astro';
+import SiteNav from '../../components/SiteNav.astro';
 import OrganizationSchema from '../../components/OrganizationSchema.astro';
 import SeoMeta from '../../components/SeoMeta.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
@@ -74,6 +76,7 @@ function getRankLabel(rank: number): string {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <FathomAnalytics />
+  <AdSenseHead />
   <SeoMeta title={title} description={description} canonical={canonical} image={ogImage} />
   <OrganizationSchema />
   <script type="application/ld+json" set:html={JSON.stringify(itemListStructuredData).replace(/</g, '\\u003c')} />
@@ -245,6 +248,7 @@ function getRankLabel(rank: number): string {
   </style>
 </head>
 <body>
+  <SiteNav active="lists" spacer />
   <main class="container">
     <section class="hero">
       <div class="breadcrumb"><a href="/">Prominence Registry</a> / <a href="/lists/">Lists</a> / {NEW_ENGLAND_FIFTY_FINEST_TITLE}</div>

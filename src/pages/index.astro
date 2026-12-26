@@ -5,6 +5,8 @@ import { getCardImage, hasPeakImages } from '../utils/imageHelpers';
 import { selectFeaturedPeaks } from '../utils/featuredPeaks';
 import OrganizationSchema from '../components/OrganizationSchema.astro';
 import FathomAnalytics from '../components/FathomAnalytics.astro';
+import AdSenseHead from '../components/AdSenseHead.astro';
+import SiteNav from '../components/SiteNav.astro';
 import SeoMeta from '../components/SeoMeta.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { SITE_URL } from '../lib/constants';
@@ -62,6 +64,7 @@ const itemListStructuredData = {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <FathomAnalytics />
+  <AdSenseHead />
   <SeoMeta
     title={HOMEPAGE_META_TITLE}
     description={HOMEPAGE_META_DESCRIPTION}
@@ -449,6 +452,7 @@ const itemListStructuredData = {
   </style>
 </head>
 <body>
+  <SiteNav spacer />
   <div class="container">
     <div class="hero">
       <h1>Prominence Registry</h1>

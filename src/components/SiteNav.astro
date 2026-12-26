@@ -1,0 +1,170 @@
+---
+/**
+ * Site-wide top navigation. Fixed 64px bar; on screens under 768px the links
+ * collapse into a Menu button (a native <details>, so it works without JS).
+ * Pages that don't already pad their content for a fixed bar pass `spacer`.
+ */
+interface Props {
+  active?: 'directory' | 'lists' | 'maps' | 'glossary' | 'about';
+  spacer?: boolean;
+}
+
+const { active, spacer = false } = Astro.props;
+
+const links = [
+  { key: 'directory', href: '/#database', label: 'Directory' },
+  { key: 'lists', href: '/lists/', label: 'Lists' },
+  { key: 'maps', href: '/map/', label: 'Maps' },
+  { key: 'glossary', href: '/glossary/', label: 'Glossary' },
+  { key: 'about', href: '/about/', label: 'About' },
+] as const;
+---
+
+<nav class="site-nav" aria-label="Main">
+  <div class="site-nav-inner">
+    <a href="/" class="site-nav-brand">Prominence Registry</a>
+    <div class="site-nav-links">
+      {links.map((link) => (
+        <a
+          href={link.href}
+          class={active === link.key ? 'active' : undefined}
+          aria-current={active === link.key ? 'page' : undefined}
+        >
+          {link.label}
+        </a>
+      ))}
+    </div>
+    <details class="site-nav-menu">
+      <summary aria-label="Menu">
+        <span class="site-nav-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="site-nav-menu-label">Menu</span>
+      </summary>
+      <div class="site-nav-panel">
+        {links.map((link) => (
+          <a
+            href={link.href}
+            class={active === link.key ? 'active' : undefined}
+            aria-current={active === link.key ? 'page' : undefined}
+          >
+            {link.label}
+          </a>
+        ))}
+      </div>
+    </details>
+  </div>
+</nav>
+{spacer && <div class="site-nav-spacer" aria-hidden="true"></div>}
+
+<script is:inline>
+  (function () {
+    var nav = document.querySelector('.site-nav');
+    if (!nav) return;
+    var menu = nav.querySelector('.site-nav-menu');
+    window.addEventListener('scroll', function () {
+      nav.classList.toggle('nav-scrolled', window.scrollY > 10);
+    });
+    if (menu) {
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { menu.removeAttribute('open'); });
+      });
+      document.addEventListener('click', function (e) {
+        if (menu.hasAttribute('open') && !menu.contains(e.target)) menu.removeAttribute('open');
+      });
+    }
+  })();
+</script>
+
+<style>
+  .site-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    background: rgba(16, 20, 24, 0.85);
+    border-bottom: 1px solid #404850;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: box-shadow 0.15s;
+    font-family: Inter, system-ui, sans-serif;
+  }
+  .site-nav.nav-scrolled { box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4); }
+  .site-nav-inner {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    height: 64px;
+    box-sizing: border-box;
+  }
+  .site-nav-brand {
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #e0e2e8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .site-nav-links { display: none; gap: 32px; }
+  .site-nav-links a,
+  .site-nav-panel a {
+    color: #c0c7d1;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.15s;
+  }
+  .site-nav-links a:hover,
+  .site-nav-panel a:hover { color: #9bcfff; }
+  .site-nav-links a.active {
+    color: #9bcfff;
+    font-weight: 700;
+    border-bottom: 2px solid #9bcfff;
+    padding-bottom: 4px;
+  }
+  .site-nav-panel a.active { color: #9bcfff; font-weight: 700; }
+
+  .site-nav-menu summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    cursor: pointer;
+    color: #e0e2e8;
+    font-weight: 500;
+    padding: 10px 12px;
+    border: 1px solid #404850;
+    border-radius: 8px;
+    user-select: none;
+  }
+  .site-nav-menu summary::-webkit-details-marker { display: none; }
+  .site-nav-bars { display: inline-flex; flex-direction: column; gap: 3px; }
+  .site-nav-bars span { display: block; width: 16px; height: 2px; background: currentColor; border-radius: 1px; }
+  .site-nav-panel {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    background: #101418;
+    border-bottom: 1px solid #404850;
+    padding: 8px 16px 16px;
+  }
+  .site-nav-panel a {
+    padding: 14px 0;
+    border-bottom: 1px solid #232a31;
+    font-size: 17px;
+  }
+  .site-nav-panel a:last-child { border-bottom: 0; }
+  .site-nav-spacer { height: 64px; }
+
+  @media (min-width: 768px) {
+    .site-nav-inner { padding: 0 48px; }
+    .site-nav-brand { font-size: 28px; }
+    .site-nav-links { display: flex; }
+    .site-nav-menu { display: none; }
+  }
+</style>
