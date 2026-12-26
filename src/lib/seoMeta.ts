@@ -58,9 +58,12 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'mica-mountain': 'Mica Mountain Hike: Turkey Creek Trail, Manning Camp & Permits',
   'copper-butte': 'Copper Butte Hiking Guide: Old Stage Trail, Kettle Crest & Lookout Site',
   'round-mountain-washington': 'Round Mountain Hiking Guide: Darrington Trail, Coney Pass & Winter Route',
+  'granite-peak-nevada': 'Granite Peak (Nevada) Hiking Guide: Hinkey Summit Route & Difficulty',
 };
 
 const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
+  'granite-peak-nevada':
+    'Granite Peak, the Santa Rosa Range and Humboldt County high point in Nevada: East Ridge route from Hinkey Summit, Class 2+, access, camping and season.',
   'mount-rainier':
     'Plan Mount Rainier via Disappointment Cleaver with permits, camps, glacier gear, hazards, season timing, and summit logistics.',
   'mount-whitney':
