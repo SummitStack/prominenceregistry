@@ -7959,5 +7959,89 @@
         "href": "https://www.wildlife.nh.gov/get-outside/hiking-safety"
       }
     ]
+  },
+  {
+    "slug": "remmel-mountain",
+    "difficulty": 5,
+    "days": 2,
+    "daysMin": 2,
+    "daysMax": 3,
+    "daysDisplay": "2–3 days",
+    "distance": 32,
+    "distanceMin": 32,
+    "distanceMax": 33,
+    "distanceDisplay": "32–33 miles round-trip",
+    "gain": 6000,
+    "gainMin": 5500,
+    "gainMax": 6400,
+    "gainDisplay": "5,500–6,400 ft",
+    "season": "Mid-July–early October",
+    "bestRoute": "Chewuch and Four Point Creek Trails",
+    "ydsClass": "2",
+    "permitRequired": true,
+    "permitSeason": "Free self-issued Pasayten Wilderness permit required, filled out at the trailhead; no advance reservations. Thirtymile Trailhead parking takes a Northwest Forest Pass, Interagency pass, Digital Day Pass or $5 day fee. The West Chewuch roads are closed to wheeled vehicles December 1 to April 1.",
+    "permitFee": "Free (wilderness)",
+    "permitStatus": "self-register",
+    "heroImage": "/images/peaks/remmel-mountain.jpg",
+    "hazards": [
+      "water-crossing",
+      "bears",
+      "lightning-exposure",
+      "loose-rock-scree",
+      "dehydration"
+    ],
+    "technicalRequirements": [
+      "water-crossings"
+    ],
+    "gear": [
+      "trekking_poles",
+      "bear_canister",
+      "insulating_layer",
+      "waterproof_shell"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "water-capacity",
+        "emergency-comm"
+      ],
+      "secondary": [
+        "insect-repellent",
+        "compass",
+        "sunscreen"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Winthrop, County Road 1213 (West Chewuch Road) runs about 6 miles north to Forest Road 51, and FR 51 continues about 29 miles to its end at the Thirtymile Trailhead; pavement ends at Andrews Creek. The Forest Service closes the West Chewuch roads (5100 and 5160) to wheeled vehicles from December 1 to April 1 as a winter recreation route, so the trailhead is a summer and fall start.",
+    "hasSafetyNote": true,
+    "safetyNote": "The Chewuch ford at the Coleman Ridge Trail #505 junction has no bridge; it ran knee- to thigh-deep in late June 2012 and is easy in some years by August, so cross early in the day during runoff. Look for the faint lookout trail at the top of the #505 switchbacks above Four Point Lake rather than climbing the basin lower down.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Forest Service: Thirtymile Trailhead",
+        "description": "Directions, facilities, fees and the free wilderness permit at the Chewuch Trail #510 start, from the Okanogan-Wenatchee National Forest.",
+        "href": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/thirtymile-trailhead"
+      },
+      {
+        "section": "route-details",
+        "label": "SummitPost: Remmel Mountain",
+        "description": "Approaches via the Chewuch and Four Point Creek, Fire Creek and Andrews Creek, with notes on the lookout trail.",
+        "href": "https://www.summitpost.org/remmel-mountain/153242"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Pasayten Wilderness",
+        "description": "Wilderness permit, stock feed and Leave No Trace guidance from the Forest Service.",
+        "href": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Food Storage Order (Forestwide)",
+        "description": "Food and refuse storage rules for the Okanogan-Wenatchee National Forest, in effect through June 30, 2029.",
+        "href": "https://fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide"
+      }
+    ]
   }
 ]
