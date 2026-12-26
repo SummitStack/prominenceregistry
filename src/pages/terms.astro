@@ -1,6 +1,8 @@
 ---
 import SiteFooter from '../components/SiteFooter.astro';
 import FathomAnalytics from '../components/FathomAnalytics.astro';
+import AdSenseHead from '../components/AdSenseHead.astro';
+import SiteNav from '../components/SiteNav.astro';
 import SeoMeta from '../components/SeoMeta.astro';
 import { SITE_URL } from '../lib/constants';
 
@@ -82,6 +84,7 @@ const sections = [
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <FathomAnalytics />
+    <AdSenseHead />
     <SeoMeta
       title="Terms of Service | Prominence Registry"
       description="Terms of Service for Prominence Registry. Read our terms and conditions for using the site."
@@ -217,17 +220,7 @@ const sections = [
     </style>
   </head>
   <body>
-    <nav class="page-nav alpine-blur">
-      <div class="page-nav-inner">
-        <a href="/" class="page-nav-brand">Prominence Registry</a>
-        <div class="page-nav-links">
-          <a href="/#database">Directory</a>
-          <a href="/map/">Maps</a>
-          <a href="/glossary/">Glossary</a>
-          <a href="/about/">About</a>
-        </div>
-      </div>
-    </nav>
+    <SiteNav />
 
     <main>
       <div class="container">

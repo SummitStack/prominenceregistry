@@ -39,8 +39,8 @@ function urlEntry({
  * data the page routes use, so a newly published peak or list lands here on
  * the next build. scripts/validateSitemap.ts (postbuild) fails the build if a
  * built page without noindex is missing from this file, or if a URL here has
- * no built page. Pages marked noindex (image-review, unpublished
- * peaks) stay out on purpose.
+ * no built page. Pages marked noindex (unpublished
+ * peaks) stay out on purpose. The image-review tool only exists under astro dev.
  */
 export async function GET() {
   const publishedPeaks = peaksData.filter((peak) => peak.published === true);

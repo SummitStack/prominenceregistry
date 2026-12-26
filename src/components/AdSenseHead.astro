@@ -1,0 +1,21 @@
+---
+/**
+ * Google AdSense site connection: the google-adsense-account meta tag and the
+ * AdSense code snippet. The publisher ID is read from public/ads.txt at build
+ * time so the two never drift apart. Ads only serve once AdSense approves the
+ * site; until then the script loads and shows nothing.
+ */
+import adsTxt from '../../public/ads.txt?raw';
+
+const match = adsTxt.match(/^\s*google\.com\s*,\s*(pub-\d+)\s*,/m);
+if (!match) {
+  throw new Error('AdSenseHead: no google.com pub- line found in public/ads.txt');
+}
+const client = `ca-${match[1]}`;
+---
+
+<meta name="google-adsense-account" content={client} />
+<script
+  async
+  src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}`}
+  crossorigin="anonymous"></script>
