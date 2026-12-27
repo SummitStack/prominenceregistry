@@ -495,8 +495,8 @@ for (const definition of peakListDefinitions) {
   }
 }
 
-// Other pages with a visible breadcrumb: /lists/, the New England Fifty Finest
-// and Ultras by jut. Their BreadcrumbList must match the visible trail.
+// Other pages with a visible breadcrumb: /lists/, the New England Fifty Finest,
+// Colorado's Fifty Finest and Ultras by jut. Their BreadcrumbList must match the visible trail.
 const extraBreadcrumbPages: { label: string; file: string; crumbs: { name: string; item: string }[] }[] = [
   {
     label: 'lists',
@@ -513,6 +513,15 @@ const extraBreadcrumbPages: { label: string; file: string; crumbs: { name: strin
       { name: 'Prominence Registry', item: `${SITE_URL}/` },
       { name: 'Lists', item: `${SITE_URL}/lists/` },
       { name: 'New England Fifty Finest', item: `${SITE_URL}/lists/new-england-fifty-finest/` },
+    ],
+  },
+  {
+    label: 'lists/colorado-fifty-finest',
+    file: path.join(DIST_DIR, 'lists', 'colorado-fifty-finest', 'index.html'),
+    crumbs: [
+      { name: 'Prominence Registry', item: `${SITE_URL}/` },
+      { name: 'Lists', item: `${SITE_URL}/lists/` },
+      { name: "Colorado's Fifty Finest", item: `${SITE_URL}/lists/colorado-fifty-finest/` },
     ],
   },
   {

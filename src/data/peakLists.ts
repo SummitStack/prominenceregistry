@@ -6,6 +6,13 @@ import {
   NEW_ENGLAND_FIFTY_FINEST_TITLE,
   newEnglandFiftyFinest,
 } from './lists/newEnglandFiftyFinest';
+import {
+  COLORADO_FIFTY_FINEST_DATA_CHECKED,
+  COLORADO_FIFTY_FINEST_DESCRIPTION,
+  COLORADO_FIFTY_FINEST_SLUG,
+  COLORADO_FIFTY_FINEST_TITLE,
+  coloradoFiftyFinest,
+} from './lists/coloradoFiftyFinest';
 import { buildTop100Copy, getListLastChecked, type ListCopy } from './lists/top100Method';
 import {
   ULTRAS_BY_JUT_DATA_CHECKED,
@@ -139,6 +146,12 @@ export const curatedPeakLists: CuratedPeakList[] = [
     peakCount: newEnglandFiftyFinest.length,
   },
   {
+    slug: COLORADO_FIFTY_FINEST_SLUG,
+    title: COLORADO_FIFTY_FINEST_TITLE,
+    description: COLORADO_FIFTY_FINEST_DESCRIPTION,
+    peakCount: coloradoFiftyFinest.length,
+  },
+  {
     slug: ULTRAS_BY_JUT_SLUG,
     title: ULTRAS_BY_JUT_TITLE,
     description: ULTRAS_BY_JUT_DESCRIPTION,
@@ -191,6 +204,10 @@ export function getPeakListLastModified(slug: string): string | null {
   if (slug === NEW_ENGLAND_FIFTY_FINEST_SLUG) {
     const linked = getPublishedPeaksBySlugs(newEnglandFiftyFinest.map((row) => row.registrySlug));
     return newestDate([NEW_ENGLAND_FIFTY_FINEST_DATA_CHECKED, getListLastChecked(linked)]);
+  }
+  if (slug === COLORADO_FIFTY_FINEST_SLUG) {
+    const linked = getPublishedPeaksBySlugs(coloradoFiftyFinest.map((row) => row.registrySlug));
+    return newestDate([COLORADO_FIFTY_FINEST_DATA_CHECKED, getListLastChecked(linked)]);
   }
   if (slug === ULTRAS_BY_JUT_SLUG) {
     const linked = getPublishedPeaksBySlugs(ultrasByJut.map((row) => row.slug));
