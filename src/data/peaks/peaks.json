@@ -2497,5 +2497,20 @@
     "easiestYdsClass": "1",
     "published": true,
     "lidar": true
+  },
+  {
+    "slug": "killington-peak",
+    "name": "Killington Peak",
+    "state": "VT",
+    "elevation": 4230,
+    "prominence": 3317,
+    "latitude": 43.60479,
+    "longitude": -72.82013,
+    "isolation": 57.01,
+    "lineParent": "Sugarloaf Mountain (ME)",
+    "mountainRange": "Green Mountains",
+    "easiestYdsClass": "2",
+    "published": true,
+    "lidar": true
   }
 ]
