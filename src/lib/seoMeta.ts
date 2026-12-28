@@ -59,9 +59,12 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'copper-butte': 'Copper Butte Hiking Guide: Old Stage Trail, Kettle Crest & Lookout Site',
   'round-mountain-washington': 'Round Mountain Hiking Guide: Darrington Trail, Coney Pass & Winter Route',
   'granite-peak-nevada': 'Granite Peak (Nevada) Hiking Guide: Hinkey Summit Route & Difficulty',
+  'killington-peak': 'Killington Peak Hike: Bucklin Trail, Cooper Lodge & Summit Spur',
 };
 
 const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
+  'killington-peak':
+    "Killington Peak, Vermont's second-highest summit: Bucklin Trail from Brewers Corners, 7.2 miles round-trip, Class 2 spur, camping rules and season.",
   'granite-peak-nevada':
     'Granite Peak, the Santa Rosa Range and Humboldt County high point in Nevada: East Ridge route from Hinkey Summit, Class 2+, access, camping and season.',
   'mount-rainier':

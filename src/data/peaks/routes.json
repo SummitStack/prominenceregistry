@@ -7705,5 +7705,83 @@
         "href": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/santa-rosa-ranger-district"
       }
     ]
+  },
+  {
+    "slug": "killington-peak",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "4–6 hours",
+    "distance": 7.2,
+    "distanceMin": 7.2,
+    "distanceMax": 8.0,
+    "distanceDisplay": "7.2 miles round-trip",
+    "gain": 2500,
+    "gainMin": 2400,
+    "gainMax": 2525,
+    "gainDisplay": "2,500 ft",
+    "season": "June-October",
+    "bestRoute": "Bucklin Trail",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. Vermont closes some high-elevation trails during spring mud season, typically until Memorial Day, so most parties hike from June through October.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/killington-peak.jpg",
+    "hazards": [
+      "wind-extreme-weather",
+      "hypothermia",
+      "lightning-exposure"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "trekking_poles",
+      "waterproof_shell",
+      "insulating_layer",
+      "insulating_hat"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "shell-jacket",
+        "insulating-layer",
+        "insulating-hat"
+      ],
+      "secondary": [
+        "microspikes",
+        "gloves"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Rutland, take US 4 east toward Sherburne Pass and turn south on Wheelerville Road, 4.3 miles west of the pass. Follow the winding gravel road 4.0 miles to Brewers Corners, a sharp bend, and park in the lot just west of the corner. Do not block the gate on the old Killington Carriage Road, which leads south from the corner. Wheelerville Road can also be reached from Rutland by Killington Avenue and Notch Road.",
+    "hasSafetyNote": true,
+    "safetyNote": "The 0.2-mile spur above Cooper Lodge is steep rock that is often wet and can hold snow and ice from late fall into spring. Carry traction outside summer, and treat the lodge as the turnaround point if the rock is glazed.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Green Mountain Club: Killington via the Bucklin Trail",
+        "description": "Directions, mileage and trail notes for the standard route.",
+        "href": "https://greenmountainclub.org/hikes/killington-summit-via-bucklin-trail/"
+      },
+      {
+        "section": "route-details",
+        "label": "Trailfinder: Vermont mud season",
+        "description": "Weekly spring trail closures from GMC and Vermont Forests, Parks and Recreation.",
+        "href": "https://www.trailfinder.info/vermont-mud-season"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Green Mountain Club trail updates",
+        "description": "Current closures, including Cooper Lodge.",
+        "href": "https://greenmountainclub.org/hike/plan-and-prepare/trail-updates/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Primitive camping on Vermont state land",
+        "description": "Where primitive camping is allowed and the 2,500-foot limit.",
+        "href": "https://fpr.vermont.gov/content/primitive-camping-allowed-state-land"
+      }
+    ]
   }
 ]
