@@ -1211,6 +1211,21 @@
     "published": true
   },
   {
+    "slug": "longs-peak",
+    "name": "Longs Peak",
+    "state": "CO",
+    "elevation": 14259,
+    "prominence": 2947,
+    "latitude": 40.25502,
+    "longitude": -105.61507,
+    "isolation": 43.74,
+    "lineParent": "Torreys Peak",
+    "mountainRange": "Front Range",
+    "easiestYdsClass": "3",
+    "published": true,
+    "lidar": true
+  },
+  {
     "slug": "swasey-peak",
     "name": "Swasey Peak",
     "state": "UT",

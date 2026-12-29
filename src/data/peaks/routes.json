@@ -5491,6 +5491,96 @@
     ]
   },
   {
+    "slug": "longs-peak",
+    "difficulty": 6,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 2,
+    "daysDisplay": "10–15 hours",
+    "distance": 14.5,
+    "distanceMin": 13.6,
+    "distanceMax": 15,
+    "distanceDisplay": "14.5 miles round-trip",
+    "gain": 5100,
+    "gainMin": 5100,
+    "gainMax": 5300,
+    "gainDisplay": "5,100 ft",
+    "season": "July-September",
+    "bestRoute": "Keyhole Route",
+    "ydsClass": "3",
+    "permitRequired": false,
+    "permitSeason": "No climbing permit is needed for a day climb. Rocky Mountain National Park requires an entrance pass 24 hours a day, including at Longs Peak ($30 per vehicle for one day, $35 for seven days, $70 annual). In 2026 timed entry was also required from 9 a.m. to 2 p.m., May 22 to October 12; overnight stays need a wilderness permit.",
+    "permitFee": "$30 per vehicle (1 day)",
+    "permitStatus": "fee",
+    "heroImage": "/images/peaks/longs-peak.jpg",
+    "hazards": [
+      "exposure",
+      "scrambling-exposed",
+      "lightning-exposure",
+      "rockfall",
+      "loose-rock-scree",
+      "wind-extreme-weather",
+      "altitude-sickness"
+    ],
+    "technicalRequirements": [
+      "exposed-scrambling",
+      "alpine-start",
+      "altitude-acclimatization"
+    ],
+    "gear": [
+      "helmet",
+      "trekking_poles",
+      "insulating_layer",
+      "waterproof_shell",
+      "water_capacity"
+    ],
+    "requiredGear": {
+      "priority": [
+        "helmet",
+        "trekking-poles",
+        "insulating-layer",
+        "shell-jacket",
+        "gloves"
+      ],
+      "secondary": [
+        "microspikes",
+        "ice-axe",
+        "crampons",
+        "emergency-comm"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Estes Park, drive south on Colorado Highway 7 for about 9 miles and turn west on Longs Peak Road, then follow it 1 mile to the Longs Peak Ranger Station, trailhead and campground. From the south, the turnoff is about 10 miles north of the junction of Highway 7 and Highway 72. The lot often fills before 3 a.m. on summer weekends; park only where signs allow along the road below it. Car camping in the lot is not allowed.",
+    "hasSafetyNote": true,
+    "safetyNote": "Start by 3 a.m., as the park advises, and treat the Keyhole as the decision point, since afternoon thunderstorms are common from June through August and the climbing above it is committing. On the way down, watch for the point where the route leaves the Trough for the Ledges; the park notes that some climbers have had trouble finding it.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "NPS: The Keyhole Route",
+        "description": "Route description, season, hazards and preparation for Longs Peak from Rocky Mountain National Park.",
+        "href": "https://www.nps.gov/romo/planyourvisit/longspeak.htm"
+      },
+      {
+        "section": "route-details",
+        "label": "NPS: Longs Peak conditions report",
+        "description": "Current snow, ice and route conditions on the Keyhole Route from park rangers.",
+        "href": "https://www.nps.gov/romo/planyourvisit/longs_peak_conditions_report.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "NPS: Timed entry permit system",
+        "description": "Which areas and hours need a timed-entry reservation, including Longs Peak.",
+        "href": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"
+      },
+      {
+        "section": "permits-camping",
+        "label": "NPS: Wilderness camping",
+        "description": "Wilderness permits, fees, reservations and food storage rules, including the Boulder Field sites.",
+        "href": "https://www.nps.gov/romo/planyourvisit/wilderness-overnight-backpacking.htm"
+      }
+    ]
+  },
+  {
     "slug": "copper-butte",
     "difficulty": 1,
     "days": 1,

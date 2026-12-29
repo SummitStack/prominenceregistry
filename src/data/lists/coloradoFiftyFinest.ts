@@ -63,7 +63,7 @@ export const coloradoFiftyFinest: ColoradoFiftyFinestPeak[] = [
   },
   { rank: 20, name: 'Mount Sneffels', range: 'Sneffels Range', elevation: 14155, prominence: 3030 },
   { rank: 21, name: 'Mount Powell', range: 'Gore Range', elevation: 13556, prominence: 2956 },
-  { rank: 22, name: 'Longs Peak', range: 'Front Range', elevation: 14259, prominence: 2947 },
+  { rank: 22, name: 'Longs Peak', range: 'Front Range', elevation: 14259, prominence: 2947, registrySlug: 'longs-peak' },
   { rank: 23, name: 'Hesperus Mountain', range: 'La Plata Mountains', elevation: 13238, prominence: 2844 },
   { rank: 24, name: 'Diamond Peak', range: 'Green River Basin', elevation: 9666, prominence: 2839 },
   { rank: 25, name: 'Treasure Mountain', range: 'Elk Mountains', elevation: 13535, prominence: 2818 },

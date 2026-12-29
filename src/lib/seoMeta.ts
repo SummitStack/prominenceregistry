@@ -38,6 +38,7 @@ export const ABOUT_META_DESCRIPTION =
 const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'mount-rainier': 'Mount Rainier Climbing Guide: Permits, Route, Gear & Hazards',
   'mount-whitney': 'Mount Whitney Hiking Guide: Permits, Route, Elevation & Difficulty',
+  'longs-peak': 'Longs Peak Keyhole Route Guide: Permits, Timed Entry & Hazards',
   'mount-shasta': 'Mount Shasta Climbing Guide: Permits, Route, Gear & Hazards',
   'grand-teton': 'Grand Teton Climbing Guide: Route, Permits, Gear & Hazards',
   'mount-olympus': 'Mount Olympus Climbing Guide: Route, Permits, Gear & Hazards',
@@ -63,6 +64,8 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
 };
 
 const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
+  'longs-peak':
+    "Longs Peak, Rocky Mountain National Park's high point: Keyhole Route, 14.5 miles round-trip, Class 3, entrance pass and timed entry, camping and season.",
   'killington-peak':
     "Killington Peak, Vermont's second-highest summit: Bucklin Trail from Brewers Corners, 7.2 miles round-trip, Class 2 spur, camping rules and season.",
   'granite-peak-nevada':
