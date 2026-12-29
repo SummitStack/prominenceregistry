@@ -55,7 +55,8 @@ export const PeakSchema = z.object({
   name: z.string().min(1),
   state: z.string().length(2),
   elevation: z.number().positive(),
-  prominence: z.number().min(3000), // P3k prominence threshold for registry/list records
+  // P3k peaks, plus curated-list members (New England and Colorado Fifty Finest) down to 2,000 ft
+  prominence: z.number().min(2000),
   latitude: z.number().optional().nullable(),
   longitude: z.number().optional().nullable(),
   isolation: z.number().optional().nullable(),
