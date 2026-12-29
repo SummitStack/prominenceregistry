@@ -1152,6 +1152,25 @@
     }
   },
   {
+    "slug": "longs-peak",
+    "dataSource": "National Park Service, Recreation.gov, ListsOfJohn, 14ers.com, SummitPost, Hiking Project, Wikipedia, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-28",
+      "checkedAgainst": [
+        "National Park Service",
+        "Recreation.gov",
+        "ListsOfJohn",
+        "14ers.com",
+        "SummitPost",
+        "Hiking Project",
+        "Wikipedia",
+        "route documentation"
+      ],
+      "notes": "Pick: Chris chose Longs Peak (Colorado's Fifty Finest No. 22) and asked for the page to be built from 14ers.com and personal trip reports. New record. Elevation 14,259 ft LiDAR (ListsOfJohn 19; map 14,255; NPS 14,259; 14ers 14,259 LiDAR). Prominence 2,947 LiDAR (map 2,940; Wikipedia 2,940); key col 11,312 LiDAR (location not given by LoJ); isolation 43.74 mi; line and proximate parent Torreys Peak; CO elevation rank 15, CO prominence rank 22; Boulder County, RMNP and RMNP Wilderness high point. Route: Longs Peak Trailhead 40.27223, -105.55679 (14ers), 9,400 ft (NPS map 9,406). Segment mileages from Hiking Project and 14ers.com (left at 0.5 mi; Chasm Junction ~3.3 mi, 11,540 NPS; Granite Pass ~4.3 mi, 12,080 NPS, stay left; Boulder Field sites 12,760, ~6 mi NPS; Keyhole 13,160 NPS). Ledges/Trough/Narrows/Homestretch per NPS site bulletin and 14ers; Trough ~600 ft (14ers, HP), Homestretch ~300 ft (14ers). Totals 14.5 mi / 5,100 ft (14ers); NPS about 15 mi; GPS Hiking Project 14.0 / 5,241, onX 13.57 / 5,296; NPS average 10-15 h, start by 3 a.m. Trip reports used (route and direction checked): 14ers.com reports 2023-2026 (Keyhole up/down unless noted), Steph Abegg (2014/2022/2024), dismal wilderness (2024), Adam Holz (2025). Parking fill times from 14ers.com user reports (no official lot capacity). Entrance pass 24/7 incl. Longs Peak (fees.htm); $30/$35/$70, $100 nonresident fee; 2026 timed entry 9-2, May 22-Oct 12, covers Longs Peak; wilderness permit serves as timed entry; 2027 rules not announced as of Dec 29, 2026. Wilderness permits $36 May-Oct (Recreation.gov from Mar 1, 8 a.m. MT, in-person pickup), $10 winter; Boulderfield 9 sites, Goblins Forest 6 at 10,120, privies; canister Apr 1-Oct 31. Campground 26 tent sites, $30, first come. History: Long 1820 sighting; Two Guides (Colorado Encyclopedia, AAJ 1930); first ascent Aug 23, 1868 (Toll 1919, NPS timeline); Bird 1873 (NPS); Vaille Jan 12, 1925 and shelter (NRHP); Diamond 1960 (Kamps and Rearick); Silver Plume Granite ~1.4 Ga (NPS stratotype inventory); Diamond more than 900 ft (Wikipedia citing guidebook, no NPS figure). No NPS death total found; none stated on page. Two independent fact checks; all flags accepted. Hero image: G. Lamar, Wikimedia Commons, CC BY 2.0, credited in the page footnote."
+    }
+  },
+  {
     "slug": "copper-butte",
     "dataSource": "Colville National Forest, USGS, ListsOfJohn, route documentation",
     "verification": {

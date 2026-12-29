@@ -503,6 +503,13 @@
       "needs_image": "no"
     },
     {
+      "slug": "longs-peak",
+      "name": "Longs Peak",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Longs_Peak_(50398574791).jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "copper-butte",
       "name": "Copper Butte",
       "primary_image_url": "",
