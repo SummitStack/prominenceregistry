@@ -705,6 +705,14 @@
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Killington_Pk_seen_from_Pico_Pk.jpg",
       "has_raw_image": true,
       "needs_image": "no"
+    },
+    {
+      "slug": "mount-monadnock",
+      "name": "Mount Monadnock",
+      "primary_image_url": "",
+      "has_raw_image": true,
+      "needs_image": "no",
+      "notes": "Site owner's own photos (2026-12-30): hero across a partly frozen lake at sunset; route photo of the summit cone in snow."
     }
   ]
 }

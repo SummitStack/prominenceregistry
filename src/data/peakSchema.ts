@@ -108,6 +108,17 @@ export const PeakRouteSchema = z.object({
   callout: z.string().optional(),
   hasSafetyNote: z.boolean().optional(),
   safetyNote: z.string().optional(),
+  /** Optional second photo shown in the route section (site owner's own photos). */
+  routePhoto: z
+    .object({
+      webp: z.string().min(1),
+      jpg: z.string().min(1),
+      width: z.number().positive(),
+      height: z.number().positive(),
+      alt: z.string().min(1),
+      caption: z.string().optional(),
+    })
+    .optional(),
   relatedLinks: z
     .array(
       z.object({
