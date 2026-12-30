@@ -71,7 +71,7 @@ export const newEnglandFiftyFinest: FiftyFinestPeak[] = [
   { rank: 30, name: 'Grass Mountain', state: 'VT', elevation: 3109, prominence: 2200 },
   { rank: 31, name: 'Baker Mountain', state: 'ME', elevation: 3520, prominence: 2190 },
   { rank: 32, name: 'Smarts Mountain', state: 'NH', elevation: 3238, prominence: 2190 },
-  { rank: 33, name: 'Mount Monadnock', state: 'NH', elevation: 3165, prominence: 2160 },
+  { rank: 33, name: 'Mount Monadnock', state: 'NH', elevation: 3165, prominence: 2160, registrySlug: 'mount-monadnock' },
   { rank: 34, name: 'Cold Hollow Mountains High Point', state: 'VT', elevation: 3330, prominence: 2160 },
   { rank: 35, name: 'Signal Mountain', state: 'VT', elevation: 3370, prominence: 2140 },
   { rank: 36, name: 'Mount Ellen', state: 'VT', elevation: 4083, prominence: 2132 },

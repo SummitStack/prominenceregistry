@@ -7873,5 +7873,91 @@
         "href": "https://fpr.vermont.gov/content/primitive-camping-allowed-state-land"
       }
     ]
+  },
+  {
+    "slug": "mount-monadnock",
+    "difficulty": 2,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "3–4 hours",
+    "distance": 4,
+    "distanceMin": 3.4,
+    "distanceMax": 4.2,
+    "distanceDisplay": "4 miles round-trip",
+    "gain": 1800,
+    "gainMin": 1700,
+    "gainMax": 1860,
+    "gainDisplay": "1,800 ft",
+    "season": "April–November",
+    "bestRoute": "White Dot Trail",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No hiking permit. Parking at Monadnock State Park costs $15 per vehicle plus a $1 reservation fee, and weekend days sell out from April through November, so reserve ahead.",
+    "permitFee": "$15 per vehicle + $1 reservation fee",
+    "permitStatus": "limited",
+    "heroImage": "/images/peaks/mount-monadnock.jpg",
+    "hazards": [
+      "wind-extreme-weather",
+      "hypothermia",
+      "lightning-exposure"
+    ],
+    "technicalRequirements": [],
+    "gear": [
+      "microspikes",
+      "trekking_poles",
+      "waterproof_shell",
+      "insulating_layer"
+    ],
+    "requiredGear": {
+      "priority": [
+        "microspikes",
+        "trekking-poles",
+        "shell-jacket",
+        "insulating-layer"
+      ],
+      "secondary": [
+        "gloves",
+        "insulating-hat"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "Prominence Registry's founder has climbed Monadnock nearly a dozen times, and both photos on this page are the founder's own.",
+    "hasSafetyNote": true,
+    "safetyNote": "The Chute is slick when wet, and from late fall into spring the ledges ice up; on November 14, 2021, icy conditions injured three hikers on the mountain in a single day. Carry traction outside summer; the White Cross Trail bypasses the Chute but shares the open summit slabs above the upper junction.",
+    "routePhoto": {
+      "webp": "/images/peaks/optimized/mount-monadnock-route-1200.webp",
+      "jpg": "/images/peaks/optimized/mount-monadnock-route-1200.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Bare rock ledges of Mount Monadnock's summit cone with patches of snow and scattered spruce, hikers small on the skyline at left",
+      "caption": "The open summit cone in late-winter snow. Photo: Prominence Registry founder."
+    },
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Monadnock State Park",
+        "description": "Trailheads, trail conditions, rules and the park hiking map from NH State Parks.",
+        "href": "https://www.nhstateparks.org/find-parks-trails/monadnock-state-park"
+      },
+      {
+        "section": "route-details",
+        "label": "Monadnock hiking map",
+        "description": "Official trail map with summit routes, distances and trailhead elevations (revised March 2026).",
+        "href": "https://www.nhstateparks.org/NHStateParks/media/NHStateParks/PDFs/Maps/monadnock-hiking-map_info_3-2026-combined.pdf"
+      },
+      {
+        "section": "permits-camping",
+        "label": "NH State Parks day-use reservations",
+        "description": "How parking reservations work, fees, and booking up to 30 days ahead.",
+        "href": "https://www.nhstateparks.org/planning/day-use-reservations"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Hike Safe card",
+        "description": "New Hampshire's hiker card and rescue cost rules from NH Fish and Game.",
+        "href": "https://www.wildlife.nh.gov/get-outside/hiking-safety"
+      }
+    ]
   }
 ]

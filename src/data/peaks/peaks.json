@@ -2527,5 +2527,21 @@
     "easiestYdsClass": "2",
     "published": true,
     "lidar": true
+  },
+  {
+    "slug": "mount-monadnock",
+    "name": "Mount Monadnock",
+    "state": "NH",
+    "elevation": 3170,
+    "prominence": 2151,
+    "latitude": 42.86141,
+    "longitude": -72.10807,
+    "isolation": 41.27,
+    "lineParent": "Smarts Mountain",
+    "mountainRange": "Monadnock Region",
+    "easiestYdsClass": "2",
+    "heroImageAlt": "Mount Monadnock's bare summit ridge at sunset, seen across a partly frozen lake with dark spruce along the far shore",
+    "published": true,
+    "lidar": true
   }
 ]

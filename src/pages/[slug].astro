@@ -70,6 +70,11 @@ const hasCallout = peak.hasCallout === true;
 const calloutText = hasCallout && typeof peak.callout === 'string' ? peak.callout : '';
 const hasSafetyNote = peak.hasSafetyNote === true;
 const safetyNoteText = hasSafetyNote && typeof peak.safetyNote === 'string' ? peak.safetyNote : '';
+type RoutePhoto = { webp: string; jpg: string; width: number; height: number; alt: string; caption?: string };
+const routePhoto: RoutePhoto | null =
+  'routePhoto' in peak && peak.routePhoto && typeof (peak.routePhoto as RoutePhoto).jpg === 'string'
+    ? (peak.routePhoto as RoutePhoto)
+    : null;
 
 type PeakContent = {
   overview?: string[];
@@ -881,6 +886,9 @@ const peakStructuredData =
         border-radius: 12px;
         margin-top: 24px;
       }
+      .route-photo { margin: 24px 0 0; }
+      .route-photo img { display: block; width: 100%; height: auto; border-radius: 12px; }
+      .route-photo figcaption { margin-top: 8px; font-size: 13px; color: #8a9199; }
       .safety-note .material-symbols-outlined { color: #ffb4ab; font-size: 20px; flex-shrink: 0; margin-top: 2px; }
       .safety-note p { font-size: 14px; color: #ffb4ab; font-weight: 500; }
       .safety-grid {
@@ -1140,6 +1148,15 @@ const peakStructuredData =
                       ))}
                     </ul>
                   </>
+                )}
+                {routePhoto && (
+                  <figure class="route-photo">
+                    <picture>
+                      <source type="image/webp" srcset={routePhoto.webp} />
+                      <img src={routePhoto.jpg} alt={routePhoto.alt} width={routePhoto.width} height={routePhoto.height} loading="lazy" decoding="async" />
+                    </picture>
+                    {routePhoto.caption && <figcaption>{routePhoto.caption}</figcaption>}
+                  </figure>
                 )}
                 {hasSafetyNote && safetyNoteText && (
                   <div class="safety-note">
