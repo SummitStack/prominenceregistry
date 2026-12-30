@@ -1488,15 +1488,16 @@
     "slug": "remmel-mountain",
     "name": "Remmel Mountain",
     "state": "WA",
-    "elevation": 8691,
-    "prominence": 4385,
+    "elevation": 8688,
+    "prominence": 4328,
     "latitude": 48.9234,
     "longitude": -120.1968,
-    "isolation": 16.83,
+    "isolation": 16.81,
     "lineParent": "Mount Lago",
     "mountainRange": "Okanogan Range",
     "easiestYdsClass": "2",
-    "published": false
+    "published": true,
+    "lidar": true
   },
   {
     "slug": "steens-mountain",
