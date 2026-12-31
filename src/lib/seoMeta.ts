@@ -62,6 +62,7 @@ const PEAK_TITLE_OVERRIDES: Record<string, string> = {
   'granite-peak-nevada': 'Granite Peak (Nevada) Hiking Guide: Hinkey Summit Route & Difficulty',
   'killington-peak': 'Killington Peak Hike: Bucklin Trail, Cooper Lodge & Summit Spur',
   'mount-monadnock': 'Mount Monadnock Hike: White Dot Trail, White Cross Loop & Parking Reservations',
+  'sugarloaf-mountain-maine': 'Sugarloaf Mountain (Maine) Hike: Appalachian Trail from Caribou Valley Road',
 };
 
 const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
@@ -69,6 +70,8 @@ const PEAK_DESCRIPTION_OVERRIDES: Record<string, string> = {
     "Longs Peak, Rocky Mountain National Park's high point: Keyhole Route, 14.5 miles round-trip, Class 3, entrance pass and timed entry, camping and season.",
   'killington-peak':
     "Killington Peak, Vermont's second-highest summit: Bucklin Trail from Brewers Corners, 7.2 miles round-trip, Class 2 spur, camping rules and season.",
+  'sugarloaf-mountain-maine':
+    "Sugarloaf Mountain, Maine's second-highest mountain: Appalachian Trail from Caribou Valley Road, 6.4 to 6.8 miles round-trip, Class 2, no permit, camping.",
   'mount-monadnock':
     'Mount Monadnock, Cheshire County high point in Jaffrey, NH: White Dot and White Cross loop, 4 miles round-trip, Class 2 slabs, parking reservations, rules.',
   'granite-peak-nevada':

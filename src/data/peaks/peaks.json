@@ -2544,5 +2544,21 @@
     "heroImageAlt": "Mount Monadnock's bare summit ridge at sunset, seen across a partly frozen lake with dark spruce along the far shore",
     "published": true,
     "lidar": true
+  },
+  {
+    "slug": "sugarloaf-mountain-maine",
+    "name": "Sugarloaf Mountain",
+    "state": "ME",
+    "elevation": 4238,
+    "prominence": 3172,
+    "latitude": 45.03161,
+    "longitude": -70.31325,
+    "isolation": 65.64,
+    "lineParent": "Mount Adams (NH)",
+    "mountainRange": "Longfellow Mountains",
+    "easiestYdsClass": "2",
+    "heroImageAlt": "Sugarloaf Mountain's open summit above spruce forest, seen in fall from the Appalachian Trail above Crocker Cirque",
+    "published": true,
+    "lidar": true
   }
 ]

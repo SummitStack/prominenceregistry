@@ -715,6 +715,13 @@
       "notes": "Site owner's own photos (2026-12-30): hero across a partly frozen lake at sunset; route photo of the summit cone in snow."
     },
     {
+      "slug": "sugarloaf-mountain-maine",
+      "name": "Sugarloaf Mountain",
+      "primary_image_url": "https://commons.wikimedia.org/wiki/File:Sugarloaf_Mt_seen_from_AT_above_Crocker_Cirque.jpg",
+      "has_raw_image": true,
+      "needs_image": "no"
+    },
+    {
       "slug": "remmel-mountain",
       "name": "Remmel Mountain",
       "primary_image_url": "https://commons.wikimedia.org/wiki/File:Remmel_Mtn._from_Apex_Mtn.jpg",

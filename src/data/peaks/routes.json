@@ -7961,6 +7961,88 @@
     ]
   },
   {
+    "slug": "sugarloaf-mountain-maine",
+    "difficulty": 3,
+    "days": 1,
+    "daysMin": 1,
+    "daysMax": 1,
+    "daysDisplay": "3.5–5.5 hours",
+    "distance": 6.4,
+    "distanceMin": 6.4,
+    "distanceMax": 6.8,
+    "distanceDisplay": "6.4–6.8 miles round-trip",
+    "gain": 2250,
+    "gainMin": 2100,
+    "gainMax": 2270,
+    "gainDisplay": "2,250 ft",
+    "season": "June-October",
+    "bestRoute": "Appalachian Trail and Sugarloaf Side Trail",
+    "ydsClass": "2",
+    "permitRequired": false,
+    "permitSeason": "No permit or fee is required. Caribou Valley Road is not plowed in winter, which adds the full 4.3-mile road walk each way, so most parties hike from June through October.",
+    "permitFee": "Free",
+    "permitStatus": "none",
+    "heroImage": "/images/peaks/sugarloaf-mountain-maine.jpg",
+    "hazards": [
+      "wind-extreme-weather",
+      "hypothermia",
+      "lightning-exposure",
+      "water-crossing"
+    ],
+    "technicalRequirements": [
+      "water-crossings"
+    ],
+    "gear": [
+      "trekking_poles",
+      "waterproof_shell",
+      "insulating_layer",
+      "insulating_hat",
+      "microspikes"
+    ],
+    "requiredGear": {
+      "priority": [
+        "trekking-poles",
+        "shell-jacket",
+        "insulating-layer",
+        "insulating-hat"
+      ],
+      "secondary": [
+        "microspikes",
+        "gloves"
+      ]
+    },
+    "hasCallout": true,
+    "callout": "From Route 27 in Carrabassett Valley, turn south onto Caribou Valley Road about 1 mile west of the Sugarloaf access road. The unpaved logging road is rough in places and best driven with high clearance. Park at the yellow gate 3.8 to 3.9 miles in without blocking it, then walk the road 0.4 to 0.5 mile to the Appalachian Trail crossing, marked by a cairn. The road is not plowed in winter.",
+    "hasSafetyNote": true,
+    "safetyNote": "The South Branch crossing at the start can become a dangerous ford after rain or snowmelt, and the steep ledges below the side trail junction are slick when wet or icy. Turn back at the river if it is running high, and carry traction outside summer.",
+    "relatedLinks": [
+      {
+        "section": "route-details",
+        "label": "Maine Trail Finder: Appalachian Trail to Sugarloaf Mountain",
+        "description": "Route notes, road access and the river crossing for the Caribou Valley Road approach.",
+        "href": "https://www.mainetrailfinder.com/trails/trail/appalachian-trail-sugarloaf-mountain"
+      },
+      {
+        "section": "route-details",
+        "label": "Sugarloaf uphill access",
+        "description": "The resort's rules, hours and routes for winter uphill travel on the ski trails.",
+        "href": "https://www.sugarloaf.com/uphill-access"
+      },
+      {
+        "section": "permits-camping",
+        "label": "ATC camping regulations",
+        "description": "Camping and campfire rules along the Appalachian Trail, by state.",
+        "href": "https://appalachiantrail.org/explore/hike-the-a-t/thru-hiking/camping-regulations/"
+      },
+      {
+        "section": "permits-camping",
+        "label": "Town of Carrabassett Valley: Caribou Pond Road update",
+        "description": "The town's 2023 notice on road condition and planned repairs.",
+        "href": "https://carrabassettvalley.gov/2023/05/26/caribou-pond-road-update/"
+      }
+    ]
+  },
+  {
     "slug": "remmel-mountain",
     "difficulty": 5,
     "days": 2,
