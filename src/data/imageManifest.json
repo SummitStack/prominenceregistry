@@ -1943,6 +1943,24 @@
       "jpg": "/images/peaks/optimized/mount-monadnock-card-300.jpg"
     }
   },
+  "sugarloaf-mountain-maine": {
+    "heroDesktop": {
+      "webp": "/images/peaks/optimized/sugarloaf-mountain-maine-hero-1440.webp",
+      "jpg": "/images/peaks/optimized/sugarloaf-mountain-maine-hero-1440.jpg"
+    },
+    "heroMobile": {
+      "webp": "/images/peaks/optimized/sugarloaf-mountain-maine-hero-768.webp",
+      "jpg": "/images/peaks/optimized/sugarloaf-mountain-maine-hero-768.jpg"
+    },
+    "cardDesktop": {
+      "webp": "/images/peaks/optimized/sugarloaf-mountain-maine-card-400.webp",
+      "jpg": "/images/peaks/optimized/sugarloaf-mountain-maine-card-400.jpg"
+    },
+    "cardMobile": {
+      "webp": "/images/peaks/optimized/sugarloaf-mountain-maine-card-300.webp",
+      "jpg": "/images/peaks/optimized/sugarloaf-mountain-maine-card-300.jpg"
+    }
+  },
   "remmel-mountain": {
     "heroDesktop": {
       "webp": "/images/peaks/optimized/remmel-mountain-hero-1440.webp",

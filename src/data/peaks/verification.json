@@ -1711,6 +1711,32 @@
     }
   },
   {
+    "slug": "sugarloaf-mountain-maine",
+    "dataSource": "Maine Appalachian Trail Club, Appalachian Trail Conservancy, Maine Bureau of Parks and Lands, Maine Natural Areas Program, Maine Department of Inland Fisheries and Wildlife, Town of Carrabassett Valley, Sugarloaf, ListsOfJohn, USGS GNIS, AMC Four Thousand Footer Committee, Maine Trail Finder, onX, SummitPost, New England Ski History, route documentation",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-31",
+      "checkedAgainst": [
+        "Maine Appalachian Trail Club",
+        "Appalachian Trail Conservancy",
+        "Maine Bureau of Parks and Lands",
+        "Maine Natural Areas Program",
+        "Maine Department of Inland Fisheries and Wildlife",
+        "Town of Carrabassett Valley",
+        "Sugarloaf",
+        "ListsOfJohn",
+        "USGS GNIS",
+        "AMC Four Thousand Footer Committee",
+        "Maine Trail Finder",
+        "onX",
+        "SummitPost",
+        "New England Ski History",
+        "route documentation"
+      ],
+      "notes": "Pick: NE50 rows 1-5 live; Sugarloaf is No. 6, the highest unlinked row (NE50 row keeps 4,250/3,180). Elevation: published 4,238 ft (LiDAR, ListsOfJohn 16957) = GNIS 576507 4,238; map 4,250 (LoJ; AMC list, estimated); resort/SummitPost/Trail Finder 4,237; Wikipedia 4,226. Prominence: published 3,172 ft (LiDAR; key col 1,066 ft, saddle near Gorham NH by coordinates); map 3,180; Wikipedia 3,168. Isolation 65.64 mi (Peakbagger 64.79, so 'about 65'). Line parent Mount Adams (NH), proximate Middle Carter. Franklin County high point. ME elevation rank 3 counting Hamlin, so the page says second-highest mountain after Katahdin; ME prominence rank 2. Class 2 consensus (ledges, short scrambles; LoJ unrated). Route: Caribou Valley Road from ME 27 ~1 mi W of the Sugarloaf access road; yellow gate and lot at 3.8 (Maine by Foot 2026) to 3.9 mi (Northeast Hikes 2026); 0.4-0.5 mi road walk to the AT crossing at ~4.3 mi; crossing coords from Backpacker (45.03953,-70.34462), WhiteBlaze 2021 parking list (45.03961,-70.34466) and onX (45.03960,-70.34468); gate approx 45.0459,-70.3462 (unlabeled hiiker pin, not printed). AT southbound; South Branch rock-hop/ford at 0.1 mi (Trail Finder, onX); ~800 ft in 0.75 mi (onX, Northeast Hikes); side trail junction 2.3 mi from the road (signs; older guide 1.9; onX 2.0); side trail 0.6 mi (signs 0.5). 6.4 mi RT / 2,229 ft (Northeast Hikes GPS) to 6.8 mi / 2,100 ft (Maine by Foot); 3.5-5.5 h. Landmark elevations estimated (junction ~3,600 from side-trail gain 600-750 ft; crossing ~2,150 from onX low 2,135 and GPS 2,220; gate ~2,000 from one GPS point). Road: Town of Carrabassett Valley June 2023 notice (rough, high clearance, repairs agreed); BPL Crocker Mountain plan 2015 (gate before the state unit, road past it closed to vehicles, gate opened for winter snowmobiles); no post-2023 official status. Crockers route ~10.6 mi from ME 27 to the junction per 2016 sign. Uphill rules per sugarloaf.com/uphill-access (retrieved Dec 30, 2026); summer no trail fee per sugarloaf.com hiking page. Camping: no camping above treeline (ATC, MATC); MATC group guidance 10 incl. leaders; fires only at designated sites; Spaulding Mountain Lean-to ~2.9 mi S of the junction, ~3,140 ft (SummitPost only); Crocker Cirque Campsite 0.2 mi off the AT, 1.0 mi N of CVR, platforms, privy (Trail Finder). Deer firearms season Nov 2-28, 2026 (IF&W), worded as evergreen. History: CCC final AT link Aug 14, 1937 on the Sugarloaf-Spaulding ridge (ATC Trail Years; BDN 2012); AT moved off the summit 1971-76 (Trail Finder, NESH), worded as 1970s; Winter's Way laid out 1950, finished Jan 1951 (NESH, resort timeline); Timberline chairlift to the summit (resort blog 2021; replacement in permitting per Unofficial Networks Oct 2026); towers leased (Sun Journal 2019); Snowfields claim attributed to the resort (resort-stats). Name: Pinkham, BDN 2015. Ecology: MNAP Subalpine Fir Forest example site (S3 vulnerable; status not printed); Bicknell's thrush 'likely' per MNAP and the resort's 2022 DEP filing (no detections). Bedrock: Devonian turbidites per Hanson (SERC 2008). No fire tower (FFLA registry). Rescues: IF&W release July 15, 2021; BDN Jan 26, 2022. Rime ice by Columbus Day per SummitPost photo caption. Hero image: petersent, Wikimedia Commons, public domain (PD-self), credited in the page footnote."
+    }
+  },
+  {
     "slug": "remmel-mountain",
     "dataSource": "Okanogan-Wenatchee National Forest, ListsOfJohn, USGS, SummitPost, Washington Trails Association, route documentation",
     "verification": {

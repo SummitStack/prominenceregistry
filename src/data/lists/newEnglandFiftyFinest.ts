@@ -37,7 +37,7 @@ export const newEnglandFiftyFinest: FiftyFinestPeak[] = [
   { rank: 3, name: 'Mount Mansfield', state: 'VT', elevation: 4393, prominence: 3640, registrySlug: 'mount-mansfield' },
   { rank: 4, name: 'Mount Lafayette', state: 'NH', elevation: 5249, prominence: 3360, registrySlug: 'mount-lafayette' },
   { rank: 5, name: 'Killington Peak', state: 'VT', elevation: 4241, prominence: 3320, registrySlug: 'killington-peak' },
-  { rank: 6, name: 'Sugarloaf Mountain', state: 'ME', elevation: 4250, prominence: 3180 },
+  { rank: 6, name: 'Sugarloaf Mountain', state: 'ME', elevation: 4250, prominence: 3180, registrySlug: 'sugarloaf-mountain-maine' },
   { rank: 7, name: 'Equinox Mountain', state: 'VT', elevation: 3850, prominence: 3060 },
   { rank: 8, name: 'Jay Peak', state: 'VT', elevation: 3858, prominence: 2975 },
   { rank: 9, name: 'Mount Moosilauke', state: 'NH', elevation: 4802, prominence: 2932 },
