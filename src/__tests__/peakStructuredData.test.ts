@@ -90,6 +90,8 @@ describe('buildPeakPageStructuredData', () => {
     const schema = buildPeakPageStructuredData({
       peak: {
         ...publishedPeakWithImage,
+        // A slug with no publish date or git history, so dateModified = lastChecked.
+        slug: 'fixture-peak-without-history',
         verification: { status: 'verified', lastChecked: '2026-06-24' },
       } as Peak,
       peakPageUrl,

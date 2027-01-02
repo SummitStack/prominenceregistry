@@ -1,5 +1,6 @@
 import type { Peak } from '../peaks';
 import { getStateName } from '../../utils/stateNames';
+import { getPeakLastModified } from '../../lib/pageDates';
 
 /**
  * Intro and method copy for the Lower 48 Top 100 Prominence list.
@@ -16,7 +17,7 @@ export type ListCopySection = {
 export type ListCopy = {
   intro: string[];
   sections: ListCopySection[];
-  /** ISO date (YYYY-MM-DD): the newest verification.lastChecked among the list's peaks. */
+  /** ISO date (YYYY-MM-DD): the newest content-change date among the list's peaks. */
   lastChecked: string | null;
 };
 
@@ -59,9 +60,10 @@ function stateSentence(peaks: Peak[]): string | null {
   return `${lead}, followed by ${joinNames(runnersUp)} with ${distinct[1]}${each}.`;
 }
 
+/** Newest content-change date among the list's peaks (see src/lib/pageDates.ts). */
 export function getListLastChecked(peaks: Peak[]): string | null {
   const dates = peaks
-    .map((peak) => peak.verification?.lastChecked)
+    .map((peak) => getPeakLastModified(peak))
     .filter((date): date is string => typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date))
     .sort();
   return dates.length > 0 ? dates[dates.length - 1] : null;

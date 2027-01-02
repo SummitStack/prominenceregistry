@@ -43,3 +43,7 @@ Do not put long article prose in `peaks.json`.
 Do not put source or fact-check workflow notes in `peaks.json`.
 
 Keep `peaks.json` for structured data only.
+
+## Page dates
+
+After any change to peak data (`src/data/peaks/*.json`) or to the glossary, methodology or about page, run `node scripts/updatePageDates.mjs` (needs full git history; `git fetch --unshallow` first if the clone is shallow) and commit `src/data/pageDates.json`. It feeds the sitemap `lastmod` and Article `dateModified`. Preview builds fail if it is out of date.
