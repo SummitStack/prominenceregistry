@@ -5,6 +5,7 @@ import {
   getRegistryLastModified,
 } from '../data/peakLists';
 import { SITE_URL } from '../lib/constants';
+import { getPeakLastModified, getStaticPageLastModified } from '../lib/pageDates';
 
 function escapeXml(value: string): string {
   return value
@@ -63,6 +64,7 @@ export async function GET() {
     }),
     urlEntry({
       loc: `${SITE_URL}/about/`,
+      lastmod: getStaticPageLastModified('about'),
       changefreq: 'monthly',
       priority: '0.6',
     }),
@@ -74,11 +76,13 @@ export async function GET() {
     }),
     urlEntry({
       loc: `${SITE_URL}/glossary/`,
+      lastmod: getStaticPageLastModified('glossary'),
       changefreq: 'monthly',
       priority: '0.6',
     }),
     urlEntry({
       loc: `${SITE_URL}/methodology/`,
+      lastmod: getStaticPageLastModified('methodology'),
       changefreq: 'monthly',
       priority: '0.6',
     }),
@@ -109,7 +113,7 @@ export async function GET() {
     ...publishedPeaks.map((peak) =>
       urlEntry({
         loc: `${SITE_URL}/${peak.slug}/`,
-        lastmod: peak.verification?.lastChecked ?? null,
+        lastmod: getPeakLastModified(peak),
         changefreq: 'monthly',
         priority: '0.8',
       }),

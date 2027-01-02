@@ -1,6 +1,6 @@
 import { ORGANIZATION_NAME, SITE_URL } from './constants';
 import { getOrganizationId, getWebSiteId } from './schema-generator';
-import publishDates from '../data/peaks/publishDates.json';
+import { getPeakLastModified, getPeakPublishDate } from './pageDates';
 import type { Peak } from '../types/peak';
 import { buildPeakHeroAlt } from '../utils/imageHelpers';
 
@@ -28,26 +28,16 @@ type ImageObject = {
   representativeOfPage: true;
 };
 
-const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
-
-const publishDateBySlug = publishDates as Record<string, string>;
-
 /**
- * Article dates. dateModified is the peak's verification.lastChecked (also the
- * sitemap lastmod). datePublished is the day the page went live, from
+ * Article dates. dateModified is the day the page's content last changed
+ * (src/lib/pageDates.ts; also the sitemap lastmod), never before the go-live
+ * day. datePublished is the day the page went live, from
  * src/data/peaks/publishDates.json (taken from git history); the 57 founding
  * ultras predate the repo's history, so they carry no datePublished.
  */
 export function getPeakArticleDates(peak: Peak): { datePublished?: string; dateModified?: string } {
-  const published = publishDateBySlug[peak.slug];
-  const lastChecked = peak.verification?.lastChecked;
-  const datePublished = typeof published === 'string' && ISO_DATE.test(published) ? published : undefined;
-  let dateModified =
-    typeof lastChecked === 'string' && ISO_DATE.test(lastChecked) ? lastChecked : undefined;
-  // A page can be checked before it goes live; dateModified never precedes datePublished.
-  if (datePublished && (!dateModified || dateModified < datePublished)) {
-    dateModified = datePublished;
-  }
+  const datePublished = getPeakPublishDate(peak.slug) ?? undefined;
+  const dateModified = getPeakLastModified(peak) ?? undefined;
   return {
     ...(datePublished ? { datePublished } : {}),
     ...(dateModified ? { dateModified } : {}),
